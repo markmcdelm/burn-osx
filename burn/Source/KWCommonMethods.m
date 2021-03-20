@@ -867,6 +867,10 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
 + (DRDevice *)savedDevice
 {
     NSArray *devices = [DRDevice devices];
+    if ([devices count] == 0)
+    {
+		return nil;
+    }	
     
     NSInteger i;
     for (i=0;i< [devices count];i++)
