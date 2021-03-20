@@ -93,7 +93,7 @@
     
     if ([currentKey isEqualTo:DRCDTextGenreCodeKey])
     {
-	    [currentCDTextBlock setObject:[NSNumber numberWithInt:[sender indexOfSelectedItem]] forKey:currentKey ofTrack:0];
+	    [currentCDTextBlock setObject:[NSNumber numberWithInteger:[sender indexOfSelectedItem]] forKey:currentKey ofTrack:0];
     }
     else if ([currentKey isEqualTo:DRCDTextMCNISRCKey])
     {

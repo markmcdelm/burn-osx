@@ -148,9 +148,9 @@ static NSArray* filesystemNameTagMappings = nil;
     {
 	    // The ISO level needs special handling since the objectValue of a popup menu is the index of the
 	    // menu item, which starts at zero. We need it to start at 1.
-	    if ([NSNumber numberWithInt:[sender indexOfSelectedItem] + 1])
+	    if ([NSNumber numberWithInteger:[sender indexOfSelectedItem] + 1])
 	    {
-    	    [fsProperties setObject:[NSNumber numberWithInt:[sender indexOfSelectedItem] + 1] forKey:DRISOLevel];
+    	    [fsProperties setObject:[NSNumber numberWithInteger:[sender indexOfSelectedItem] + 1] forKey:DRISOLevel];
     	    [[NSNotificationCenter defaultCenter] postNotificationName:@"KWDiscPropertiesChanged" object:fsProperties];
 	    }
     }
@@ -499,9 +499,9 @@ static NSArray* filesystemNameTagMappings = nil;
             DRFile *icon = [DRFile fileWithPath:path];
             [icon setBaseName:@".VolumeIcon.icns"];
             [icon setExplicitFilesystemMask:DRFilesystemInclusionMaskHFSPlus];
-            [filesystemRoot addChild:icon];
-            [filesystemRoot setProperty:[NSNumber numberWithUnsignedShort:1024] forKey:DRMacFinderFlags inFilesystem:DRHFSPlus];
-            [iconView setImage:[[NSImage alloc] initWithContentsOfFile:path]];
+            [self->filesystemRoot addChild:icon];
+            [self->filesystemRoot setProperty:[NSNumber numberWithUnsignedShort:1024] forKey:DRMacFinderFlags inFilesystem:DRHFSPlus];
+            [self->iconView setImage:[[NSImage alloc] initWithContentsOfFile:path]];
         }
     }];
 }

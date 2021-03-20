@@ -111,7 +111,7 @@
 
         if (!status || [string rangeOfString:@"<key>mount-point</key>"].length == 0)
         {
-            [progressPanel endSheetWithCompletion:^
+            [self->progressPanel endSheetWithCompletion:^
             {
                 NSAlert *alert = [[NSAlert alloc] init];
                 [alert addButtonWithTitle:NSLocalizedString(@"OK", nil)];
@@ -119,19 +119,19 @@
                 [alert setInformativeText:NSLocalizedString(@"There was a problem mounting the image", nil)];
                 [alert setAlertStyle:NSWarningAlertStyle];
                 
-                [alert beginSheetModalForWindow:mainWindow modalDelegate:self didEndSelector:nil contextInfo:nil];
+                [alert beginSheetModalForWindow:self->mainWindow modalDelegate:self didEndSelector:nil contextInfo:nil];
             }];
         }
         else
         {
-            [progressPanel endSheet];
+            [self->progressPanel endSheet];
             
-            if (imageMountedPath)
+            if (self->imageMountedPath)
             {
-                imageMountedPath = nil;
+                self->imageMountedPath = nil;
             }
 
-            imageMountedPath = [[[[[[[string componentsSeparatedByString:@"<key>mount-point</key>"] objectAtIndex:1] componentsSeparatedByString:@"<string>"] objectAtIndex:1] componentsSeparatedByString:@"</string>"] objectAtIndex:0] copy];
+            self->imageMountedPath = [[[[[[[string componentsSeparatedByString:@"<key>mount-point</key>"] objectAtIndex:1] componentsSeparatedByString:@"<string>"] objectAtIndex:1] componentsSeparatedByString:@"</string>"] objectAtIndex:0] copy];
         }
     }];
 }

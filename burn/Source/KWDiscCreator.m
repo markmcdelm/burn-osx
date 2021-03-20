@@ -172,7 +172,7 @@
         
         KWSVCDImager *SVCDImager = [[KWSVCDImager alloc] init];
         NSString *anErrorString;
-        success = [SVCDImager createSVCDImage:[path stringByDeletingPathExtension] withFiles:[[self videoController] files] withLabel:[self name] createVCD:[[self fileSystem] isEqualTo:@"-vcd"] hideExtension:@(hideExtension) errorString:&anErrorString];
+        success = [SVCDImager createSVCDImage:[path stringByDeletingPathExtension] withFiles:[[self videoController] files] withLabel:[self name] createVCD:[[self fileSystem] isEqualTo:@"-vcd"] hideExtension:hideExtension errorString:&anErrorString];
         [self setErrorString:anErrorString];
         
         if (success == 0)

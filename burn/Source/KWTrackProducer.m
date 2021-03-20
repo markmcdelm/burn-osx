@@ -200,7 +200,7 @@
 	    if (![scanner scanInteger:&f]) break;
 	    
 	    NSInteger startTime = (m * 60 + s) * 75 + f;
-	    unsigned location = [scanner scanLocation];
+	    NSUInteger location = [scanner scanLocation];
 	    
 	    if ([scanner skipPastString:@"INDEX 00"])
 	    {
@@ -234,13 +234,13 @@
 	    
 	    DRTrack *track = [[DRTrack alloc] initWithProducer:self];
 	    NSMutableDictionary *dict  = [NSMutableDictionary dictionary];
-	    [dict setObject:[DRMSF msfWithFrames:length] forKey:DRTrackLengthKey];
-	    [dict setObject:[DRMSF msfWithFrames:pregap] forKey:DRPreGapLengthKey];
-	    [dict setObject:[NSNumber numberWithInt:blockSize] forKey:DRBlockSizeKey];
-	    [dict setObject:[NSNumber numberWithInt:blockType] forKey:DRBlockTypeKey];
-	    [dict setObject:[NSNumber numberWithInt:dataForm] forKey:DRDataFormKey];
-	    [dict setObject:[NSNumber numberWithInt:sessionFormat] forKey:DRSessionFormatKey];
-	    [dict setObject:[NSNumber numberWithInt:trackMode] forKey:DRTrackModeKey];
+	    [dict setObject:[DRMSF msfWithFrames:(UInt32)length] forKey:DRTrackLengthKey];
+	    [dict setObject:[DRMSF msfWithFrames:(UInt32)pregap] forKey:DRPreGapLengthKey];
+	    [dict setObject:[NSNumber numberWithInt:(UInt32)blockSize] forKey:DRBlockSizeKey];
+	    [dict setObject:[NSNumber numberWithInt:(UInt32)blockType] forKey:DRBlockTypeKey];
+	    [dict setObject:[NSNumber numberWithInt:(UInt32)dataForm] forKey:DRDataFormKey];
+	    [dict setObject:[NSNumber numberWithInt:(UInt32)sessionFormat] forKey:DRSessionFormatKey];
+	    [dict setObject:[NSNumber numberWithInt:(UInt32)trackMode] forKey:DRTrackModeKey];
 	    [dict setObject:DRSCMSCopyrightFree forKey:DRSerialCopyManagementStateKey];
 	    //[dict setObject:DRVerificationTypeProduceAgain forKey:DRVerificationTypeKey];
     
@@ -356,7 +356,7 @@
                 [dict setObject:[DRMSF msfWithFrames:0] forKey:DRPreGapLengthKey];
             }
 	    
-    	    [dict setObject:[DRMSF msfWithFrames:size] forKey:DRTrackLengthKey];
+    	    [dict setObject:[DRMSF msfWithFrames:(UInt32)size] forKey:DRTrackLengthKey];
     	    [dict setObject:[NSNumber numberWithInt:2352] forKey:DRBlockSizeKey];
     	    [dict setObject:[NSNumber numberWithInt:0] forKey:DRBlockTypeKey];
     	    [dict setObject:[NSNumber numberWithInt:0] forKey:DRDataFormKey];
@@ -386,7 +386,7 @@
     NSMutableDictionary *properties = [NSMutableDictionary dictionary];
     
     NSUInteger frames = [self audioTrackSizeAtPath:path];
-    [properties setObject:[DRMSF msfWithFrames:frames] forKey:DRTrackLengthKey];
+    [properties setObject:[DRMSF msfWithFrames:(UInt32)frames] forKey:DRTrackLengthKey];
     [properties setObject:[NSNumber numberWithInt:2352] forKey:DRBlockSizeKey];
     [properties setObject:[NSNumber numberWithInt:0] forKey:DRBlockTypeKey];
     [properties setObject:[NSNumber numberWithInt:0] forKey:DRDataFormKey];
@@ -604,7 +604,7 @@
     DRTrack *track = [[DRTrack alloc] initWithProducer:self];
     NSMutableDictionary *dict = [NSMutableDictionary dictionary];
 	    
-    [dict setObject:[DRMSF msfWithFrames:size] forKey:DRTrackLengthKey];
+    [dict setObject:[DRMSF msfWithFrames:(UInt32)size] forKey:DRTrackLengthKey];
     [dict setObject:[NSNumber numberWithInt:kDRBlockSizeMode1Data] forKey:DRBlockSizeKey];
     [dict setObject:[NSNumber numberWithInt:kDRBlockTypeMode1Data] forKey:DRBlockTypeKey];
     [dict setObject:[NSNumber numberWithInt:kDRDataFormMode1Data] forKey:DRDataFormKey];

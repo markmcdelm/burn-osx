@@ -66,7 +66,7 @@
         CMTime time = [[[self playerView] player] currentTime];
         int seconds = CMTimeGetSeconds(time);
         NSString *formatedTime = [KWCommonMethods formatTime:seconds];
-        [currentTimeField setStringValue:formatedTime];
+        [self->currentTimeField setStringValue:formatedTime];
         [[self addButton] setEnabled:[self dictionaryForSeconds:(NSInteger)seconds] == nil];
     }];
     [[self playerView] setPlayer:player];
@@ -231,8 +231,8 @@
     
     if (error == nil)
     {
-        int width = CGImageGetWidth(cgImage);
-        int height = CGImageGetHeight(cgImage);
+        size_t width = CGImageGetWidth(cgImage);
+        size_t height = CGImageGetHeight(cgImage);
         NSImage *image = [[NSImage alloc] initWithCGImage:cgImage size:NSMakeSize(width, height)];
         CGImageRelease(cgImage);
         return image;

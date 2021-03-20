@@ -200,7 +200,7 @@
 	    }
     }
     
-    NSInteger i;
+    NSInteger i = 0;
     for (DRDevice *device in [DRDevice devices])
     {
 	    if ([[[device info] objectForKey:DRDeviceLoadingMechanismCanOpenKey] boolValue] && [[[device status] objectForKey:DRDeviceIsTrayOpenKey] boolValue] && (!i) == [[self burnerPopup] indexOfSelectedItem])

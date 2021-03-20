@@ -492,7 +492,7 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
 - (IBAction)newVirtualFolder:(id)sender 
 {    
     KWDRFolder *folderObj = [[KWDRFolder alloc] initWithName:NSLocalizedString(@"Untitled Folder", nil)];
-    [folderObj setFolderSize:[NSString localizedStringWithFormat:NSLocalizedString(@"%.0f KB", nil), 0]];
+    [folderObj setFolderSize:[NSString localizedStringWithFormat:NSLocalizedString(@"%.0f KB", nil), 0.0f]];
     
     id nodeData = [[FSFolderNodeData alloc] initWithFSObject:folderObj];
     if (nodeData)
@@ -905,7 +905,7 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
             }
             else
             {
-                [KWCommonMethods standardAlertWithMessageText:NSLocalizedString(@"Failed to save Burn file", nil) withInformationText:errorString withParentWindow:mainWindow];
+                [KWCommonMethods standardAlertWithMessageText:NSLocalizedString(@"Failed to save Burn file", nil) withInformationText:errorString withParentWindow:self->mainWindow];
             }
         }
     }];
@@ -1024,26 +1024,36 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
     [object setSpecificName:[dict objectForKey:@"JolietSpecificName"] forFilesystem:DRJoliet];
     [object setSpecificName:[dict objectForKey:@"UDFSpecificName"] forFilesystem:DRUDF];
 
-    DRFilesystemInclusionMask hfs;
+    DRFilesystemInclusionMask hfs = 0;
     if ([[dict objectForKey:@"HFSEnabled"] boolValue])
+    {
 	    hfs = DRFilesystemInclusionMaskHFSPlus;
+	}
     
-    DRFilesystemInclusionMask iso;
+    DRFilesystemInclusionMask iso = 0;
     if ([[dict objectForKey:@"ISOEnabled"] boolValue])
+    {
 	    iso = DRFilesystemInclusionMaskISO9660;
+	}
     
-    DRFilesystemInclusionMask joliet;
+    DRFilesystemInclusionMask joliet = 0;
     if ([[dict objectForKey:@"JolietEnabled"] boolValue])
+    {
 	    joliet = DRFilesystemInclusionMaskJoliet;
+	}
     
-    DRFilesystemInclusionMask udf;
+    DRFilesystemInclusionMask udf = 0;
     if ([[dict objectForKey:@"UDFEnabled"] boolValue])
+    {
 	    udf = DRFilesystemInclusionMaskUDF;
+	}
     
     [object setExplicitFilesystemMask:(hfs || iso || joliet || udf)];
 
     if ([dict objectForKey:@"Folder Icon"])
+    {
 	    [(KWDRFolder *)object setFolderIcon:[[NSImage alloc] initWithData:[dict objectForKey:@"Folder Icon"]]];
+	}
 }
 
 ///////////////////
@@ -1209,16 +1219,20 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
 {
     [[NSOperationQueue mainQueue] addOperationWithBlock:^
     {
-        [outlineView reloadData];
+        [self->outlineView reloadData];
     }];
 }
 
 - (void)setOutlineViewState:(NSNotification *)notif
 {
     if ([[notif object] boolValue] == YES)
+    {
 	    [outlineView registerForDraggedTypes:[NSArray arrayWithObjects:EDBFileTreeDragPboardType, NSFilenamesPboardType,@"CorePasteboardFlavorType 0x6974756E", nil]];
+    }
     else
+    {
 	    [outlineView unregisterDraggedTypes];
+	}
 }
 
 - (IBAction)outlineViewAction:(id)sender

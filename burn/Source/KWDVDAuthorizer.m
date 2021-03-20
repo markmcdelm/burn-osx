@@ -318,7 +318,7 @@
     	    if ([[[fileArray objectAtIndex:i] objectForKey:@"Chapters"] count] > 0)
     	    {
 	    	    [titlesWithChapters addObject:[[fileArray objectAtIndex:i] objectForKey:@"Chapters"]];
-	    	    [indexes addObject:[NSNumber numberWithInt:i]];
+	    	    [indexes addObject:[NSNumber numberWithInteger:i]];
     	    }
 	    }
 
@@ -394,7 +394,7 @@
     	    	    success = [KWCommonMethods saveImage:mask toPath:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
 	    	    
     	    	    if (success)
-	    	    	    success = [self createDVDMenuFile:[[[path stringByAppendingPathComponent:outputName] stringByAppendingString:[[NSNumber numberWithInt:i + 1 + numberOfpages] stringValue]] stringByAppendingString:@".mpg"] withImage:image withMaskFile:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
+	    	    	    success = [self createDVDMenuFile:[[[path stringByAppendingPathComponent:outputName] stringByAppendingString:[[NSNumber numberWithInteger:i + 1 + numberOfpages] stringValue]] stringByAppendingString:@".mpg"] withImage:image withMaskFile:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
 	    	    }
     	    }
 
@@ -406,7 +406,7 @@
 	    	    success = [KWCommonMethods saveImage:mask toPath:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
     	    
 	    	    if (success)
-    	    	    success = [self createDVDMenuFile:[[[path stringByAppendingPathComponent:outputName] stringByAppendingString:[[NSNumber numberWithInt:pages + numberOfpages] stringValue]] stringByAppendingString:@".mpg"] withImage:image withMaskFile:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
+    	    	    success = [self createDVDMenuFile:[[[path stringByAppendingPathComponent:outputName] stringByAppendingString:[[NSNumber numberWithInteger:pages + numberOfpages] stringValue]] stringByAppendingString:@".mpg"] withImage:image withMaskFile:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
     	    }
 	    }
 	    else
@@ -421,7 +421,7 @@
     	    success = [KWCommonMethods saveImage:mask toPath:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
 	    
     	    if (success)
-	    	    success = [self createDVDMenuFile:[path stringByAppendingPathComponent:[[outputName stringByAppendingString:[[NSNumber numberWithInt:1 + numberOfpages] stringValue]] stringByAppendingString:@".mpg"]] withImage:image withMaskFile:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
+	    	    success = [self createDVDMenuFile:[path stringByAppendingPathComponent:[[outputName stringByAppendingString:[[NSNumber numberWithInteger:1 + numberOfpages] stringValue]] stringByAppendingString:@".mpg"]] withImage:image withMaskFile:[path stringByAppendingPathComponent:@"Mask.png"] errorString:&*error];
 	    }
 
 	    numberOfpages = numberOfpages + pages;
@@ -689,7 +689,7 @@
     
 	    if ([chapters count] > 0)
 	    {
-    	    [titlesWithChapters addObject:[NSNumber numberWithInt:i]];
+    	    [titlesWithChapters addObject:[NSNumber numberWithInteger:i]];
     	    [titlesWithChaptersNames addObject:[[[fileDictionary objectForKey:@"Path"] lastPathComponent] stringByDeletingPathExtension]];
 	    }
     }
@@ -868,7 +868,7 @@
 	    if ([string rangeOfString:@"Processing /"].length > 0)
 	    {
     	    NSString *fileName = [defaultManager displayNameAtPath:[[[[string componentsSeparatedByString:@"Processing "] objectAtIndex:1] componentsSeparatedByString:@"..."] objectAtIndex:0]];
-            NSString *statusString = [NSString stringWithFormat:NSLocalizedString(@"Processing: %@ (%i of %i)", nil), fileName, currentFile, [fileArray count]];
+            NSString *statusString = [NSString stringWithFormat:NSLocalizedString(@"Processing: %@ (%li of %li)", nil), fileName, currentFile, [fileArray count]];
             [[KWProgressManager sharedManager] setStatus:statusString];
     	    
     	    currentFile = currentFile + 1;

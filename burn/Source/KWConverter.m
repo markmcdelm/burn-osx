@@ -59,7 +59,7 @@
 	    {
     	    number = i;
 	        
-            NSString *task = [NSString stringWithFormat:NSLocalizedString(@"Encoding file %i of %i to %@", nil), i + 1, [files count], options[@"KWConvertExtension"]];
+            NSString *task = [NSString stringWithFormat:NSLocalizedString(@"Encoding file %li of %li to %@", nil), i + 1, [files count], options[@"KWConvertExtension"]];
             [[KWProgressManager sharedManager] setTask:task];
 	    
     	    //Test the file on how to encode it
@@ -1218,7 +1218,7 @@
 {
     // TODO: Change after ffmpeg is updated, used version produces grey images
     //NSArray *arguments = [NSArray arrayWithObjects:@"-ss",[[NSNumber numberWithInt:0] stringValue],@"-i",path,@"-vframes",@"1" ,@"-f",@"image2",@"-", nil];
-    NSArray *arguments = @[@"-i", path, @"-ss", [[NSNumber numberWithInt:time] stringValue], @"-vframes", @"1", @"-f", @"image2", @"-"];
+    NSArray *arguments = @[@"-i", path, @"-ss", [[NSNumber numberWithInteger:time] stringValue], @"-vframes", @"1", @"-f", @"image2", @"-"];
     NSData *data;
     NSImage *image;
     BOOL result = [KWCommonMethods launchNSTaskAtPath:[KWCommonMethods ffmpegPath] withArguments:arguments outputError:NO outputString:NO output:&data];

@@ -158,7 +158,7 @@
 
     NSFileManager *defaultManager = [NSFileManager defaultManager];
     NSDictionary *attributes = [defaultManager attributesOfItemAtPath:path error:nil];
-    NSString *fileType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] longValue]);
+    NSString *fileType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] unsignedIntValue]);
 
     if (selectedTypeIndex == 1 && ![[[path pathExtension] lowercaseString] isEqualTo:@"mp3"] && ![fileType isEqualTo:@"'MPG3'"] && ![fileType isEqualTo:@"'Mp3 '"] && ![fileType isEqualTo:@"'MP3 '"])
     {
@@ -255,7 +255,7 @@
               
                     [[NSOperationQueue mainQueue] addOperationWithBlock:^
                     {
-    	    	        [nameTextField setStringValue:album];
+    	    	        [self->nameTextField setStringValue:album];
                     }];
                 }
 	    	    else
@@ -276,7 +276,7 @@
                
                         [[NSOperationQueue mainQueue] addOperationWithBlock:^
                         {
-                            [nameTextField setStringValue:NSLocalizedString(@"Untitled", nil)];
+                            [self->nameTextField setStringValue:NSLocalizedString(@"Untitled", nil)];
                         }];
     	    	    }
 	    	    }
@@ -724,15 +724,15 @@
         
         [[NSOperationQueue mainQueue] addOperationWithBlock:^
         {
-            if ([playButton isPlaying])
+            if ([self->playButton isPlaying])
             {
-                [displayTimer invalidate];
+                [self->displayTimer invalidate];
             }
 
-            display = 2;
-            pause = NO;
-            [playButton setPlaying:NO];
-            playingSong = 0;
+            self->display = 2;
+            self->pause = NO;
+            [self->playButton setPlaying:NO];
+            self->playingSong = 0;
             
             [self setDisplay:self];
         }];
@@ -1030,7 +1030,7 @@
     	    size = size + [[properties objectForKey:DRPreGapLengthKey] intValue];
 	    }
 	    
-	    return [NSNumber numberWithInt:size];
+	    return [NSNumber numberWithInteger:size];
     }
 }
 
@@ -1163,13 +1163,13 @@
     	    
 	    if (pregap > 0)
 	    {
-    	    NSString *time = [[DRMSF msfWithFrames:size] description];
+    	    NSString *time = [[DRMSF msfWithFrames:(UInt32)size] description];
     	    cueFile = [NSString stringWithFormat:@"%@\n    INDEX 00 %@", cueFile, time];
     	    size = size + pregap;
 	    }
 	    
 	    NSInteger trackSize = [[trackProperties objectForKey:DRTrackLengthKey] intValue];
-	    NSString *time = [[DRMSF msfWithFrames:size] description];
+	    NSString *time = [[DRMSF msfWithFrames:(UInt32)size] description];
 	    cueFile = [NSString stringWithFormat:@"%@\n    INDEX 01 %@", cueFile, time];
 	    size = size + trackSize;
     }

@@ -45,7 +45,7 @@
                                 KWDefaultMP3Mode: @(1),
                                 KWCreateArtistFolders: @(YES),
                                 KWCreateAlbumFolders: @(YES),
-                                KWDefaultVideoType: @(0),
+                                KWDefaultVideoType: @(2),
                                 KWDefaultDVDSoundType: @(0),
                                 KWCustomDVDVideoBitrate: @(NO),
                                 KWDefaultDVDVideoBitrate: @(6000),

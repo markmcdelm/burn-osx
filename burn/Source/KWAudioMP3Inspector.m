@@ -201,9 +201,9 @@
     {
         if (result == NSModalResponseOK)
         {
-            KWAudioController *controller = (KWAudioController *)[currentTableView delegate];
+            KWAudioController *controller = (KWAudioController *)[self->currentTableView delegate];
             NSArray *tableData = [controller myDataSource];
-            NSArray *currentObjects = [KWCommonMethods allSelectedItemsInTableView:currentTableView fromArray:tableData];
+            NSArray *currentObjects = [KWCommonMethods allSelectedItemsInTableView:self->currentTableView fromArray:tableData];
         
             NSMutableArray *pictures = [self getObjectWithSelector:@selector(getTagImage) fromObjects:currentObjects];
         
@@ -223,8 +223,8 @@
                 
                 if ([currentObjects count] == 1)
                 {
-                    [pictures insertObject:image atIndex:currentIndex + 1];
-                    currentIndex = currentIndex + 1;
+                    [pictures insertObject:image atIndex:self->currentIndex + 1];
+                    self->currentIndex = self->currentIndex + 1;
                 }
                 else
                 {

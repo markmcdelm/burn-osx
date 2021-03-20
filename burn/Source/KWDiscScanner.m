@@ -57,13 +57,17 @@
 	    NSDictionary *information = nil;
 	    
 	    if (success)
+	    {
     	    information = [KWCommonMethods getDictionaryFromString:string];
+		}
 	    
 	    if (information)
 	    {
     	    rootName = [@"/dev/rdisk" stringByAppendingString:[[[information objectForKey:@"Device Node"] componentsSeparatedByString:@"/dev/disk"] objectAtIndex:1]];
 	    
-    	    if ([[information objectForKey:@"Read Only"] boolValue] == YES || [[information objectForKey:@"Read-Only Media"] boolValue] == YES )
+    	    if ([[information objectForKey:@"Read Only"] boolValue] == YES || 
+				[[information objectForKey:@"Read-Only Media"] boolValue] == YES ||
+				[[information objectForKey:@"Media Read-Only"] boolValue] == YES)
     	    { 
 	    	    NSMutableDictionary *rowData = [NSMutableDictionary dictionary];
 	    
@@ -78,25 +82,25 @@
           
                 [[NSOperationQueue mainQueue] addOperationWithBlock:^
                 {
-                    [tableView reloadData];
+                    [self->tableView reloadData];
                 }];
     	    }
 	    }
      
         [[NSOperationQueue mainQueue] addOperationWithBlock:^
         {
-            [cancelScan setEnabled:YES];
-            [progressScan setHidden:YES];
+            [self->cancelScan setEnabled:YES];
+            [self->progressScan setHidden:YES];
         
             if (![rootName isEqualTo:@""])
             {
-                [progressTextScan setHidden:YES];
-                [chooseScan setEnabled:YES];
+                [self->progressTextScan setHidden:YES];
+                [self->chooseScan setEnabled:YES];
             }
             else
             {
-                [progressTextScan setStringValue:NSLocalizedString(@"No discs, try inserting a cd/dvd.", nil)];
-                [chooseScan setEnabled:NO];
+                [self->progressTextScan setStringValue:NSLocalizedString(@"No discs, try inserting a cd/dvd.", nil)];
+                [self->chooseScan setEnabled:NO];
             }
         }];
     }
@@ -105,13 +109,13 @@
     {
         if ([mountedRemovableMedia count] == 0)
         {
-            [progressTextScan setStringValue:NSLocalizedString(@"No discs, try inserting a cd/dvd.", nil)];
-            [chooseScan setEnabled:NO];
-            [cancelScan setEnabled:YES];
-            [progressScan setHidden:YES];
+            [self->progressTextScan setStringValue:NSLocalizedString(@"No discs, try inserting a cd/dvd.", nil)];
+            [self->chooseScan setEnabled:NO];
+            [self->cancelScan setEnabled:YES];
+            [self->progressScan setHidden:YES];
         }
         
-        [progressScan stopAnimation:self];
+        [self->progressScan stopAnimation:self];
     }];
 }
 

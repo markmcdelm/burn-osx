@@ -785,7 +785,7 @@
     {
 	    [[sessions cellWithTag:i] setState:NSOffState];
 	    
-	    if (![[self combinableTypes] containsObject:[NSNumber numberWithInt:i]])
+	    if (![[self combinableTypes] containsObject:[NSNumber numberWithInteger:i]])
     	    [[sessions cellWithTag:i] setEnabled:NO];
     }
     
@@ -964,7 +964,7 @@
     }
     else
     {
-        return [NSArray arrayWithObject:[NSNumber numberWithInt:[self type]]];
+        return [NSArray arrayWithObject:[NSNumber numberWithInteger:[self type]]];
     }
 }
 

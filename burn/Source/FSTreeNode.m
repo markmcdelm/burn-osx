@@ -78,10 +78,10 @@
     	    
     	    if ([atributes objectForKey:NSFileHFSCreatorCode])
     	    {
-	    	    OSType type = [[atributes objectForKey:NSFileHFSCreatorCode] unsignedLongValue];
+	    	    OSType type = [[atributes objectForKey:NSFileHFSCreatorCode] unsignedIntValue];
 	    	    NSData *data = [NSData dataWithBytes:&type length:4];
 	    	    [fsObj setProperty:data forKey:DRMacFileCreator inFilesystem:DRHFSPlus];
-	    	    type = [[atributes objectForKey:NSFileHFSTypeCode] unsignedLongValue];
+	    	    type = [[atributes objectForKey:NSFileHFSTypeCode] unsignedIntValue];
 	    	    data = [NSData dataWithBytes:&type length:4];
 	    	    [fsObj setProperty:data forKey:DRMacFileType inFilesystem:DRHFSPlus];
     	    }
@@ -283,7 +283,7 @@
 	    {
     	    NSString *folderSize = [(KWDRFolder *)childObj folderSize];
     	    
-    	    if (folderSize && [folderSize isEqualTo:[NSString localizedStringWithFormat:NSLocalizedString(@"%.0f KB", nil), 0]])
+    	    if (folderSize && [folderSize isEqualTo:[NSString localizedStringWithFormat:NSLocalizedString(@"%.0f KB", nil), 0.0f]])
 	    	    emptyFolder = YES;
 	    }
     

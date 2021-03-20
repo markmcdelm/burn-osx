@@ -251,7 +251,7 @@
 	    return NO;
     
     // Check the length.
-    unsigned length = [data length];
+    NSInteger length = [data length];
     if (length > 12)
 	    return NO;
     if (length != 12)

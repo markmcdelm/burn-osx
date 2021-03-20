@@ -75,7 +75,7 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
     if (size < blockSize)
     {
 	    if (size > 0)
-    	    return [NSString localizedStringWithFormat: NSLocalizedString(@"%.0f KB", nil), 4];
+    	    return [NSString localizedStringWithFormat: NSLocalizedString(@"%.0f KB", nil), 4.0f];
 	    else
     	    return [NSString localizedStringWithFormat: NSLocalizedString(@"%.0f KB", nil), size];
     }
@@ -124,7 +124,7 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
 	    return [NSString localizedStringWithFormat: NSLocalizedString(@"%@ TB", nil), sizeString];
     }    
 
-    return [NSString localizedStringWithFormat: NSLocalizedString(@"%.0f KB", nil), 0];
+    return [NSString localizedStringWithFormat: NSLocalizedString(@"%.0f KB", nil), 0.0f];
 }
 
 //////////////////
@@ -239,7 +239,7 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
     	    if (containsHFS)
             {   
                 NSDictionary *attributes = [[NSFileManager defaultManager] attributesOfItemAtPath:[fsObj sourcePath] error:nil];
-	    	    fileType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] longValue]);
+	    	    fileType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] unsignedIntValue]);
             }
             
     	    if (![KWCommonMethods isBundleExtension:pathExtension] && ![pathExtension isEqualTo:@""])
@@ -426,9 +426,9 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
     	    	    newPathExtension = [@"." stringByAppendingString:pathExtension];
 
     
-	    	    unsigned int fileLength = 31 - [newPathExtension length];
+	    	    NSUInteger fileLength = 31 - [newPathExtension length];
 
-	    	    baseName = [[baseName substringWithRange:NSMakeRange(0,fileLength)] stringByAppendingString:newPathExtension];
+	    	    baseName = [[baseName substringWithRange:NSMakeRange(0, fileLength)] stringByAppendingString:newPathExtension];
     	    }
 	    }
 	    
@@ -649,7 +649,7 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
     NSFileManager *defaultManager = [NSFileManager defaultManager];
     BOOL fileExists = [defaultManager fileExistsAtPath:path];
     NSError *dataError;
-    BOOL success = [[NSData data] writeToFile:path options:nil error:&dataError];
+    BOOL success = [[NSData data] writeToFile:path options:0 error:&dataError];
         
     if (!success)
     {
@@ -953,7 +953,7 @@ BOOL isAppearanceIsDark(NSAppearance * appearance)
     NSUInteger current_index = [indexSet lastIndex];
     while (current_index != NSNotFound)
     {
-	    [selectedRows addObject:[NSNumber numberWithUnsignedInt:current_index]];
+	    [selectedRows addObject:[NSNumber numberWithUnsignedInteger:current_index]];
 	    current_index = [indexSet indexLessThanIndex: current_index];
     }
     

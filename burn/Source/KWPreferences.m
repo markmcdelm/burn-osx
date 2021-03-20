@@ -413,7 +413,7 @@
         if (result == NSModalResponseOK)
         {
             NSString *path = [[sheet URL] path];
-            [[advancedView viewWithTag:53] setStringValue:path];
+            [[self->advancedView viewWithTag:53] setStringValue:path];
             [[NSUserDefaults standardUserDefaults] setObject:path forKey:@"KWCustomFFMPEG"];
         }
     }];

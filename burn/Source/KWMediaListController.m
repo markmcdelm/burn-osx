@@ -167,7 +167,7 @@
 - (BOOL)isProtected:(NSString *)path
 {
     NSDictionary *attributes = [[NSFileManager defaultManager] attributesOfItemAtPath:path error:nil];
-    return ([knownProtectedFiles containsObject:[[path pathExtension] lowercaseString]] || [knownProtectedFiles containsObject:NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] longValue])]);
+    return ([knownProtectedFiles containsObject:[[path pathExtension] lowercaseString]] || [knownProtectedFiles containsObject:NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] unsignedIntValue])]);
 }
 
 //Check if the file is folder or file, if it is folder scan it, when a file
@@ -210,7 +210,7 @@
     	    if (audioCD)
     	    {
 	    	    NSString *fileName = [defaultManager displayNameAtPath:file];
-	    	    [[KWProgressManager sharedManager] setStatus:[NSString stringWithFormat:NSLocalizedString(@"Processing: %@ (%i of %i)", nil), fileName, i + 1, numberOfFiles]];
+	    	    [[KWProgressManager sharedManager] setStatus:[NSString stringWithFormat:NSLocalizedString(@"Processing: %@ (%li of %li)", nil), fileName, i + 1, numberOfFiles]];
     	    }
 	    	    
             [self addFile:file isSelfEncoded:NO];
@@ -260,7 +260,7 @@
                 if (![self isProtected:realPathName])
                 {
                     NSDictionary *attributes = [[NSFileManager defaultManager] attributesOfItemAtPath:realPathName error:nil];
-                    NSString *hfsType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] longValue]);
+                    NSString *hfsType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] unsignedIntValue]);
                     
                     if ([allowedFileTypes containsObject:[[realPathName pathExtension] lowercaseString]] || [allowedFileTypes containsObject:hfsType])
                     {
@@ -277,7 +277,7 @@
             if (![self isProtected:realPath])
             {
                 NSDictionary *attributes = [[NSFileManager defaultManager] attributesOfItemAtPath:realPath error:nil];
-                NSString *hfsType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] longValue]);
+                NSString *hfsType = NSFileTypeForHFSTypeCode([attributes[NSFileHFSTypeCode] unsignedIntValue]);
                 
                 if ([allowedFileTypes containsObject:[[realPath pathExtension] lowercaseString]] || [allowedFileTypes containsObject:hfsType])
                 {
@@ -332,21 +332,21 @@
     
         NSMutableArray *filePaths = [[NSMutableArray alloc] init];
         
-        for (NSDictionary *fileDictionary in incompatibleFiles)
+        for (NSDictionary *fileDictionary in self->incompatibleFiles)
         {
             [filePaths addObject:fileDictionary[@"Path"]];
         }
 
-        [incompatibleFiles removeAllObjects];
+        [self->incompatibleFiles removeAllObjects];
 
-        converter = [[KWConverter alloc] init];
+        self->converter = [[KWConverter alloc] init];
         
-        NSDictionary *options = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:path, convertExtension, [[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultRegion"], [NSNumber numberWithInt:convertKind], nil]  forKeys:[NSArray arrayWithObjects:@"KWConvertDestination", @"KWConvertExtension", @"KWConvertRegion", @"KWConvertKind", nil]];
+        NSDictionary *options = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:path, self->convertExtension, [[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultRegion"], [NSNumber numberWithInteger:self->convertKind], nil]  forKeys:[NSArray arrayWithObjects:@"KWConvertDestination", @"KWConvertExtension", @"KWConvertRegion", @"KWConvertKind", nil]];
         NSString *errorString;
         
-        NSInteger result = [converter batchConvert:filePaths withOptions:options errorString:&errorString];
+        NSInteger result = [self->converter batchConvert:filePaths withOptions:options errorString:&errorString];
 
-        NSArray *succeededFiles = [NSArray arrayWithArray:[converter succesArray]];
+        NSArray *succeededFiles = [NSArray arrayWithArray:[self->converter succesArray]];
         
         for (NSString *filePath in succeededFiles)
         {
@@ -370,7 +370,7 @@
             
             NSString *firstPath = filePaths[0];
             NSImage *image = [[NSWorkspace sharedWorkspace] iconForFile:firstPath];
-            [windowController showNotificationWithTitle:NSLocalizedString(@"Finished converting", nil) withMessage:finishMessage withImage:image];
+            [self->windowController showNotificationWithTitle:NSLocalizedString(@"Finished converting", nil) withMessage:finishMessage withImage:image];
         }
         else if (result == 1)
         {
@@ -470,23 +470,23 @@
         {
             if (result == NSModalResponseOK) 
             {
-                if (useRegion)
+                if (self->useRegion)
                 {
-                    [[NSUserDefaults standardUserDefaults] setObject:[regionPopup objectValue] forKey:@"KWDefaultRegion"];
+                    [[NSUserDefaults standardUserDefaults] setObject:[self->regionPopup objectValue] forKey:@"KWDefaultRegion"];
                 }
                 
                 KWProgressManager *progressManager = [KWProgressManager sharedManager];
                 [progressManager setTask:NSLocalizedString(@"Preparing to encode", nil)];
                 [progressManager setStatus:NSLocalizedString(@"Checking file...", nil)];
-                [progressManager setIconImage:[[NSWorkspace sharedWorkspace] iconForFileType:convertExtension]];
-                [progressManager setMaximumValue:100.0 * [incompatibleFiles count]];
-                [progressManager beginSheetForWindow:mainWindow];
+                [progressManager setIconImage:[[NSWorkspace sharedWorkspace] iconForFileType:self->convertExtension]];
+                [progressManager setMaximumValue:100.0 * [self->incompatibleFiles count]];
+                [progressManager beginSheetForWindow:self->mainWindow];
                 
                 [self convertFiles:[[sheet URL] path]];
             }
             else
             {
-                [incompatibleFiles removeAllObjects];
+                [self->incompatibleFiles removeAllObjects];
             }
         }];
     }
@@ -611,7 +611,7 @@
     {
         if (result == NSModalResponseOK) 
         {
-            NSMutableArray *tempArray = [NSMutableArray arrayWithArray:tableData];
+            NSMutableArray *tempArray = [NSMutableArray arrayWithArray:self->tableData];
             NSMutableDictionary *tempDict;
         
             NSInteger i;
@@ -623,14 +623,14 @@
                 [tempArray replaceObjectAtIndex:i withObject:tempDict];
             }
         
-            NSDictionary *burnFileProperties = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:tempArray,[nameTextField stringValue], nil] forKeys:[NSArray arrayWithObjects:@"Files",@"Name", nil]];
+            NSDictionary *burnFileProperties = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:tempArray,[self->nameTextField stringValue], nil] forKeys:[NSArray arrayWithObjects:@"Files",@"Name", nil]];
             
-            NSInteger type = currentType;
+            NSInteger type = self->currentType;
             
-                if (currentType == 4)
+                if (self->currentType == 4)
                 type = 2;
             
-            NSDictionary *burnFile = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:[NSNumber numberWithInt:type],[NSNumber numberWithInt:[tableViewPopup indexOfSelectedItem]],burnFileProperties, nil] forKeys:[NSArray arrayWithObjects:@"KWType",@"KWSubType",@"KWProperties", nil]];
+            NSDictionary *burnFile = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:[NSNumber numberWithInteger:type],[NSNumber numberWithInteger:[self->tableViewPopup indexOfSelectedItem]],burnFileProperties, nil] forKeys:[NSArray arrayWithObjects:@"KWType",@"KWSubType",@"KWProperties", nil]];
             NSString *errorString;
             
             if ([KWCommonMethods writeDictionary:burnFile toFile:[[sheet URL] path] errorString:&errorString])
@@ -642,7 +642,7 @@
             }
             else
             {
-                [KWCommonMethods standardAlertWithMessageText:NSLocalizedString(@"Failed to save Burn file", nil) withInformationText:errorString withParentWindow:mainWindow];
+                [KWCommonMethods standardAlertWithMessageText:NSLocalizedString(@"Failed to save Burn file", nil) withInformationText:errorString withParentWindow:self->mainWindow];
             }
         }
     }];
