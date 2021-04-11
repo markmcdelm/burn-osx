@@ -771,10 +771,21 @@
     inputTotalTime = 0;
     inputAspect = 0;
     inputFormat = 0;
+    CGFloat rotation = 0;
+    BOOL rotate = false;
 
     //Calculate the aspect ratio width / height    
     if ([[[inputString componentsSeparatedByString:@"Output"] objectAtIndex:0] rangeOfString:@"Video:"].length > 0)
     {
+        NSString *strippedString = [[inputString componentsSeparatedByCharactersInSet:[NSCharacterSet whitespaceCharacterSet]] componentsJoinedByString:@""];
+        if ([strippedString rangeOfString:@"rotate:"].length > 0)
+        {
+            NSString *rotationString = [[strippedString componentsSeparatedByString:@"rotate:"][1] componentsSeparatedByString:@"\n"][0];
+            rotation = fabs([rotationString doubleValue]);
+        }
+        rotate = rotation == 90;
+        
+    
         // TODO: make this stuff a lot safer!!!!!!
 	    //NSString *resolution;
         NSString *videoInfo = [[[inputString componentsSeparatedByString:@"Output"][0] componentsSeparatedByString:@"Video:"][1] componentsSeparatedByString:@"\n"][0];
@@ -813,6 +824,7 @@
         NSArray *resolutionComponents = [resolutionString componentsSeparatedByString:@"x"];
 	    inputWidth = [resolutionComponents[0] intValue];
 	    inputHeight = [resolutionComponents[1] intValue];
+
 	    inputFps = [fpsString floatValue];
     
 	    if (inputFps == 25 && [inputString rangeOfString:@"Video: dvvideo"].length > 0)
@@ -821,12 +833,12 @@
     	    inputHeight = 576;
 	    }
 	    
-	    inputAspect = (float)inputWidth / (float)inputHeight;
+	    inputAspect = rotate ? (float)inputHeight / (float)inputWidth : (float)inputWidth / (float)inputHeight;
 	    
 	    
 	    if (inputWidth == 352 && (inputHeight == 288 || inputHeight == 240))
         {
-    	    inputAspect = (float)4 / (float)3;
+    	    inputAspect = rotate ? (float)3 / (float)4 : (float)4 / (float)3;
         }
 
 	    //Check if the iMovie project is 4:3 or 16:9
@@ -843,20 +855,20 @@
     	    	    if ([[KWCommonMethods stringWithContentsOfFile:projectSettings] rangeOfString:@"WIDE"].length > 0)
     	    	    {
 	    	    	    inputWidth = 1024;
-	    	    	    inputAspect = (float)16 / (float)9;
+                        inputAspect = rotate ? (float)9 / (float)16 : (float)16 / (float)9;
     	    	    }
     	    	    else
     	    	    {
-	    	    	    inputAspect = (float)4 / (float)3;
+	    	    	    inputAspect = rotate ? (float)3 / (float)4 : (float)4 / (float)3;
     	    	    }
 	    	    }
     	    }
     	    else 
     	    {
 	    	    if ([inputString rangeOfString:@"[PAR 59:54 DAR 295:216]"].length > 0 || [inputString rangeOfString:@"[PAR 10:11 DAR 15:11]"].length)
-    	    	    inputAspect = (float)4 / (float)3;
+    	    	    inputAspect = rotate ? (float)3 / (float)4 : (float)4 / (float)3;
 	    	    else if ([inputString rangeOfString:@"[PAR 118:81 DAR 295:162]"].length > 0 || [inputString rangeOfString:@"[PAR 40:33 DAR 20:11]"].length)
-    	    	    inputAspect = (float)16 / (float)9;
+    	    	    inputAspect = rotate ? (float)9 / (float)16 : (float)16 / (float)9;
     	    }
 	    
     	    inputFormat = 1;
@@ -864,7 +876,7 @@
 
 	    if ([inputString rangeOfString:@"DAR 16:9"].length > 0)
 	    {
-    	    inputAspect = (float)16 / (float)9;
+    	    inputAspect = rotate ? (float)9 / (float)16 : (float)16 / (float)9;
     	    
     	    if ([inputString rangeOfString:@"mpeg2video"].length > 0)
     	    {
@@ -892,7 +904,7 @@
 							CGFloat inputAspectHeight = [darNumberComponents[1] doubleValue];
 							if (inputAspectWidth > 0 && inputAspectHeight > 0)
 							{
-								inputAspect = inputAspectWidth / inputAspectHeight;
+								inputAspect = rotate ? inputAspectHeight / inputAspectWidth : inputAspectWidth / inputAspectHeight;
 							}
 						}
 					}
@@ -905,7 +917,7 @@
 	    {
     	    //if ([file rangeOfString:@".iMovieProject"].length > 0)
     	    //{
-	    	    inputAspect = (float)16 / (float)9;
+	    	    inputAspect = rotate ? (float)9 / (float)16 : (float)16 / (float)9;
 	    	    inputWidth = 1024;
 	    	    inputHeight = 576;
     	    //}
@@ -925,6 +937,14 @@
     	    
     	    inputTotalTime  = (hour * 60 * 60) + (minute * 60) + second;
 	    }
+    }
+    
+    if (rotate)
+    {
+        CGFloat width = inputWidth;
+        CGFloat height = inputHeight;
+        inputWidth = height;
+        inputHeight = width;
     }
     
     BOOL hasOutput = YES;
