@@ -466,15 +466,13 @@
         [progressManager setMaximumValue:maximumSize];
     
         NSMutableArray *files = [NSMutableArray array];
-
-        NSInteger i;
-        for (i=0;i<[tableData count];i++)
+        for (NSInteger i = 0; i < [tableData count]; i ++)
         {
             [files addObject:[[tableData objectAtIndex:i] objectForKey:@"Path"]];
         }
         
-        [progressManager setTask:NSLocalizedString(@"Authoring DVD...",nil)];
-        [progressManager setStatus:NSLocalizedString(@"Generating DVD folder",nil)];
+        [progressManager setTask:NSLocalizedString(@"Authoring DVD...", nil)];
+        [progressManager setStatus:NSLocalizedString(@"Generating DVD folder", nil)];
     
         DVDAuthorizer = [[KWDVDAuthorizer alloc] init];
         succes = [DVDAuthorizer createStandardDVDAudioFolderAtPath:path withFiles:files errorString:&*error];
@@ -526,7 +524,7 @@
     {
 	    tableData = audioTableData;
 
-	    allowedFileTypes = [KWCommonMethods quicktimeTypes];
+	    allowedFileTypes = [KWCommonMethods mediaTypes];
     }
     else
     {

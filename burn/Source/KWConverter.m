@@ -394,12 +394,11 @@
     {
         if ([self isTwentyFourBitsAudio:path])
         {
-            [args addObject:@"-acodec"];
-            [args addObject:@"pcm_s24le"];
+            [args addObjectsFromArray:@[@"-acodec", @"pcm_s24le"]];
         }
         
-        [args addObject:@"-map_metadata"];
-        [args addObject:@"-1"];
+        [args addObjectsFromArray:@[@"-map_metadata", @"-1"]];
+        [args addObject:@"-vn"]; // Some m4a files embed png as a video stream
     }
 
     //Fix for DV to mpeg2 conversion
