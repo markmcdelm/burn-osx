@@ -102,8 +102,6 @@
     [tableView setDoubleAction:@selector(play:)];
     [tableView setTarget:self];
     
-    [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(movieEnded:) name:AVPlayerItemDidPlayToEndTimeNotification object:nil];
-    
     //Set save popup title
     selectedTypeIndex = [[[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultAudioType"] intValue];
     [tableViewPopup selectItemAtIndex:selectedTypeIndex];

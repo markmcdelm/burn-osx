@@ -346,14 +346,15 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
 	    }
 	    else
 	    {
-    	    NSInteger i;
-    	    for (i=0;i<[advancedCheckboxes numberOfRows] - 1;i++)
+    	    for (NSInteger i = 0; i < [advancedCheckboxes numberOfRows] - 1; i ++)
     	    {
 	    	    NSNumber *filesystemMask = [advancedFilesystems objectAtIndex:i];
 	    	    id control = [advancedCheckboxes cellAtRow:i column:0];
     	    
 	    	    if ([control state] == NSOnState)
-    	    	    mask = (mask || [filesystemMask unsignedIntValue]);
+                {
+    	    	    mask = mask | [filesystemMask unsignedIntValue];
+                }
     	    }
 	    }
 	    
@@ -425,15 +426,16 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
     if (returnCode == NSOKButton)
     {
 	    NSMutableArray *saveFilesystems = [NSMutableArray array];
-    
-	    NSInteger i;
-	    for (i=0;i<[advancedCheckboxes numberOfRows];i++)
+        
+	    for (NSInteger i = 0; i < [advancedCheckboxes numberOfRows]; i++)
 	    {
     	    NSNumber *filesystemMask = [advancedFilesystems objectAtIndex:i];
     	    id control = [advancedCheckboxes cellAtRow:i column:0];
     	    
     	    if ([control state] == NSOnState)
+            {
 	    	    [saveFilesystems addObject:filesystemMask];
+            }
 	    }
     
 	    [[NSUserDefaults standardUserDefaults] setObject:saveFilesystems forKey:@"KWAdvancedFilesystems"];

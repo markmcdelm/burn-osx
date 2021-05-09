@@ -341,7 +341,13 @@
 
         self->converter = [[KWConverter alloc] init];
         
-        NSDictionary *options = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:path, self->convertExtension, [[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultRegion"], [NSNumber numberWithInteger:self->convertKind], nil]  forKeys:[NSArray arrayWithObjects:@"KWConvertDestination", @"KWConvertExtension", @"KWConvertRegion", @"KWConvertKind", nil]];
+        NSDictionary *options = @{
+            @"KWConvertDestination": path,
+            @"KWConvertExtension": self->convertExtension,
+            @"KWConvertRegion": [[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultRegion"],
+            @"KWConvertKind": [NSNumber numberWithInteger:self->convertKind]
+        };
+        
         NSString *errorString;
         
         NSInteger result = [self->converter batchConvert:filePaths withOptions:options errorString:&errorString];
@@ -835,6 +841,9 @@ return YES;
 
 #pragma mark -
 #pragma mark •• Other actions
+
+// Stub
+- (void)volumeLabelSelected:(NSNotification *)notif {}
 
 //Check for rows
 - (NSInteger)numberOfRows

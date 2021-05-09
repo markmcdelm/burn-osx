@@ -100,7 +100,6 @@
 
 //Outline actions
 - (void)reloadOutlineView;
-- (NSArray *)selectedDRFSObjects;
 - (void)setOutlineViewState:(NSNotification *)notif;
 - (IBAction)outlineViewAction:(id)sender;
 - (NSInteger)numberOfRows;

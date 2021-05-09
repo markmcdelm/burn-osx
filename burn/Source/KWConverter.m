@@ -268,7 +268,7 @@
 
     if (convertKind == 1 || convertKind == 2)
     {
-	    [args addObjectsFromArray:[NSArray arrayWithObjects:@"-target",ffmpegFormat,@"-ac",@"2",@"-aspect",aspect, nil]];
+	    [args addObjectsFromArray:[NSArray arrayWithObjects:@"-target", ffmpegFormat, @"-ac", @"2", @"-aspect", aspect, nil]];
     }
     else if (convertKind == 4)
     {
@@ -385,12 +385,10 @@
     }
     else if (convertKind == 5)
     {
-	    [args addObject:@"-b:a"];
-	    [args addObject:[NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultMP3Bitrate"] intValue] * 1000]];
-	    [args addObject:@"-ac"];
-	    [args addObject:[[defaults objectForKey:@"KWDefaultMP3Mode"] stringValue]];
-	    [args addObject:@"-ar"];
-	    [args addObject:@"44100"];
+        [args addObjectsFromArray:@[@"-b:a", [NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultMP3Bitrate"] intValue] * 1000]]];
+        [args addObjectsFromArray:@[@"-ac", [[defaults objectForKey:@"KWDefaultMP3Mode"] stringValue]]];
+        [args addObjectsFromArray:@[@"-ar", @"44100"]];
+        [args addObject:@"-vn"]; // Some m4a files embed png as a video stream
     }
     else if (convertKind == 6)
     {

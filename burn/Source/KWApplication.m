@@ -46,6 +46,7 @@
                                 KWCreateArtistFolders: @(YES),
                                 KWCreateAlbumFolders: @(YES),
                                 KWDefaultVideoType: @(2),
+                                KWDefaultRegion: @(0),
                                 KWDefaultDVDSoundType: @(0),
                                 KWCustomDVDVideoBitrate: @(NO),
                                 KWDefaultDVDVideoBitrate: @(6000),
