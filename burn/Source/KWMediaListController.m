@@ -110,13 +110,22 @@
 //Delete the selected row(s)
 - (IBAction)deleteFiles:(id)sender
 {    
-    //Remove rows
+    // Remove rows
     NSIndexSet *selectedRowIndexes = [tableView selectedRowIndexes];
     [tableData removeObjectsAtIndexes:selectedRowIndexes];
     
-    //Update the tableview
-    [tableView deselectAll:nil];
+    // Update the tableview
     [tableView reloadData];
+    
+    NSInteger lastIndex = [selectedRowIndexes lastIndex];
+    if (lastIndex != NSNotFound && lastIndex < [tableView numberOfRows])
+    {
+        [tableView selectRowIndexes:[NSIndexSet indexSetWithIndex:lastIndex] byExtendingSelection:NO];
+    }
+    else if ([tableView numberOfRows] > 0)
+    {
+        [tableView selectRowIndexes:[NSIndexSet indexSetWithIndex:[tableView numberOfRows] - 1] byExtendingSelection:NO];
+    }
     
     //Reset the total size
     [self setTotal];
@@ -791,19 +800,18 @@ return YES;
 
 - (NSView *)tableView:(NSTableView *)tableView viewForTableColumn:(NSTableColumn *)tableColumn row:(NSInteger)row
 {
-    NSString *identifier = [tableColumn identifier];
-    
+    NSString *tableColumnIdentifier = [tableColumn identifier];
     NSDictionary *rowData = [tableData objectAtIndex:row];
-    id objectValue = [rowData objectForKey:[tableColumn identifier]];
-
-    NSTableCellView *cellView = [tableView makeViewWithIdentifier:[tableColumn identifier] owner:self];
-    if ([identifier isEqualToString:@"Icon"])
+    
+    NSTableCellView *cellView = [tableView makeViewWithIdentifier:tableColumnIdentifier owner:self];
+    if ([tableColumnIdentifier isEqualToString:@"Size"])
     {
-        [[cellView imageView] setImage:objectValue];
+        [[cellView textField] setStringValue:rowData[@"Size"]];
     }
     else
     {
-        [[cellView textField] setStringValue:objectValue];
+        [[cellView imageView] setImage:rowData[@"Icon"]];
+        [[cellView textField] setStringValue:rowData[@"Name"]];
     }
     
     return cellView;

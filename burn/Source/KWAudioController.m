@@ -25,19 +25,19 @@
 {
     self = [super init];
     
-    //Set the current type to audio
+    // Set the current type to audio
     currentType = 1;
     
-    //No regions for audio discs
+    // No regions for audio discs
     useRegion = NO;
     
-    //Set current filesystemtype to @"" >> not needed for audio
+    // Set current filesystemtype to @"" >> not needed for audio
     currentFileSystem = @"";
     
-    //Set the dvd folder name (different for audio and video)
+    // Set the dvd folder name (different for audio and video)
     dvdFolderName = @"AUDIO_TS";
 
-    //Setup our arrays for the options menus
+    // Setup our arrays for the options menus
     audioOptionsMappings = [[NSArray alloc] initWithObjects:    @"KWUseCDText",    //0
 	    	    	    	    	    	    	    	    nil];
     	    	    	    	    	    	    	    
@@ -45,19 +45,19 @@
 	    	    	    	    	    	    	    	    @"KWCreateAlbumFolders",    //1
 	    	    	    	    	    	    	    	    nil];
 
-    //Here are our tableviews data stored
+    // Here are our tableviews data stored
     audioTableData = [[NSMutableArray alloc] init];
     mp3TableData = [[NSMutableArray alloc] init];
     dvdTableData = [[NSMutableArray alloc] init];
     
     trackDictionary = [[NSMutableDictionary alloc] init];
     
-    //Our tracks to burn
+    // Our tracks to burn
     
     display = 0;
     pause = NO;
     
-    //Map track options to cue strings
+    // Map track options to cue strings
     NSArray *cueStrings = [NSArray arrayWithObjects:    	    @"TITLE",
                                                                 @"PERFORMER",
                                                                 @"COMPOSER",
@@ -85,10 +85,10 @@
 
 - (void)dealloc
 {
-    //Stop listening to notifications from the default notification center
+    // Stop listening to notifications from the default notification center
     [[NSNotificationCenter defaultCenter] removeObserver:self];
 
-    //Stop the music
+    // Stop the music
     [self stop:self];
 }
 
@@ -98,16 +98,16 @@
     
     [popupIcon setImage:[[NSWorkspace sharedWorkspace] iconForFileType:NSFileTypeForHFSTypeCode(kGenericCDROMIcon)]];
 
-    //Double clicking will start a song
+    // Double clicking will start a song
     [tableView setDoubleAction:@selector(play:)];
     [tableView setTarget:self];
     
-    //Set save popup title
+    // Set save popup title
     selectedTypeIndex = [[[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultAudioType"] intValue];
     [tableViewPopup selectItemAtIndex:selectedTypeIndex];
     [self tableViewPopup:self];
 
-    //Set the Inspector window to empty
+    // Set the Inspector window to empty
     [[NSNotificationCenter defaultCenter] postNotificationName:@"KWChangeInspector" object:nil userInfo:[NSDictionary dictionaryWithObjectsAndKeys:@"KWEmpty",@"Type", nil]];
 }
 
@@ -118,7 +118,7 @@
 #pragma mark -
 #pragma mark •• Main actions
 
-//Delete tracks from tracks array (Audio-CD only)
+// Delete tracks from tracks array (Audio-CD only)
 - (IBAction)deleteFiles:(id)sender
 {    
     NSInteger selrow = [tableViewPopup indexOfSelectedItem];

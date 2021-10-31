@@ -275,29 +275,42 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
         return;
     }
     
+    NSIndexSet *selectedRowIndexes = [outlineView selectedRowIndexes];
     NSMutableArray *icons = [NSMutableArray array];
     
     [outlineView abortEditing];
   
-    NSInteger x;
-    for (x=0;x<[selection count];x++)
+    for (NSInteger x = 0; x < [selection count]; x ++)
     {
 	    TreeNode *selectedItem = [selection objectAtIndex:x];
     
 	    if ([[[NODE_DATA(selectedItem) fsObject] baseName] isEqualTo:@"Icon\r"])
+        {
     	    [icons addObject:selectedItem];
+        }
 	    else
+        {
     	    [selectedItem removeFromParent];
+        }
     }
     
-    for (x=0;x<[icons count];x++)
+    for (NSInteger x = 0; x < [icons count]; x ++)
     {
 	    [[icons objectAtIndex:x] removeFromParent];
     }
     
     [selection makeObjectsPerformSelector: @selector(removeFromParent)];
-    [outlineView deselectAll:nil];
     [outlineView reloadData];
+    
+    NSInteger lastIndex = [selectedRowIndexes lastIndex];
+    if (lastIndex != NSNotFound && lastIndex < [outlineView numberOfRows])
+    {
+        [outlineView selectRowIndexes:[NSIndexSet indexSetWithIndex:lastIndex] byExtendingSelection:NO];
+    }
+    else if ([outlineView numberOfRows] > 0)
+    {
+        [outlineView selectRowIndexes:[NSIndexSet indexSetWithIndex:[outlineView numberOfRows] - 1] byExtendingSelection:NO];
+    }
 }
 
 - (void)setTotalSize
