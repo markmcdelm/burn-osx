@@ -1,5 +1,5 @@
 /* Basic info */
-NSHumanReadableCopyright = "Kiwi Fruitware 2021";
+NSHumanReadableCopyright = "Kiwi Fruitware 2022";
 CFBundleName = "Burn";
 CFBundleDisplayName = "Burn";
 CFBundleHelpBookName = "Aide de Burn";

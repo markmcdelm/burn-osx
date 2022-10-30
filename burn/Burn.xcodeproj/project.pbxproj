@@ -42,6 +42,7 @@
 		FE6AE64422E4A1A0005DDE39 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE6AE64322E4A1A0005DDE39 /* AVKit.framework */; };
 		FE71451122D22B0D00D58FA1 /* KWAutoLayoutTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = FE71451022D22B0D00D58FA1 /* KWAutoLayoutTextField.m */; };
 		FE84913E2319261A0021E01C /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = FE84913C2319261A0021E01C /* Credits.rtf */; };
+		FE8531372825154200DFD08B /* KWMixedButtonCell.m in Sources */ = {isa = PBXBuildFile; fileRef = FE8531362825154200DFD08B /* KWMixedButtonCell.m */; };
 		FE89096522C391CB007E793B /* mkisofs in Resources */ = {isa = PBXBuildFile; fileRef = FE89095F22C391CA007E793B /* mkisofs */; };
 		FE89096622C391CB007E793B /* spumux in Resources */ = {isa = PBXBuildFile; fileRef = FE89096022C391CB007E793B /* spumux */; };
 		FE89096722C391CB007E793B /* vcdimager in Resources */ = {isa = PBXBuildFile; fileRef = FE89096122C391CB007E793B /* vcdimager */; };
@@ -396,6 +397,8 @@
 		FE849144231927BA0021E01C /* es */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; name = es; path = es.lproj/Credits.rtf; sourceTree = "<group>"; };
 		FE849145231927BF0021E01C /* de */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; name = de; path = de.lproj/Credits.rtf; sourceTree = "<group>"; };
 		FE849146231927C20021E01C /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; name = nl; path = nl.lproj/Credits.rtf; sourceTree = "<group>"; };
+		FE8531352825154200DFD08B /* KWMixedButtonCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = KWMixedButtonCell.h; path = Source/KWMixedButtonCell.h; sourceTree = "<group>"; };
+		FE8531362825154200DFD08B /* KWMixedButtonCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = KWMixedButtonCell.m; path = Source/KWMixedButtonCell.m; sourceTree = "<group>"; };
 		FE89095F22C391CA007E793B /* mkisofs */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; name = mkisofs; path = Binaries/mkisofs; sourceTree = "<group>"; };
 		FE89096022C391CB007E793B /* spumux */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; name = spumux; path = Binaries/spumux; sourceTree = "<group>"; };
 		FE89096122C391CB007E793B /* vcdimager */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; name = vcdimager; path = Binaries/vcdimager; sourceTree = "<group>"; };
@@ -794,6 +797,8 @@
 				FE31516422CCB61800692452 /* KWSmallSquareButton.h */,
 				FE31516522CCB61800692452 /* KWSmallSquareButton.m */,
 				FE31517322CCB91D00692452 /* Dark Mode */,
+				FE8531352825154200DFD08B /* KWMixedButtonCell.h */,
+				FE8531362825154200DFD08B /* KWMixedButtonCell.m */,
 			);
 			name = Controls;
 			sourceTree = "<group>";
@@ -1436,6 +1441,7 @@
 				FEF8A87112D9D2BF00FE302C /* KWWindow.m in Sources */,
 				FEF8A87212D9D2BF00FE302C /* KWWindowController.m in Sources */,
 				FEF8A87412D9D2BF00FE302C /* KWMediaListController.m in Sources */,
+				FE8531372825154200DFD08B /* KWMixedButtonCell.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1819,7 +1825,7 @@
 				CODE_SIGN_IDENTITY = "Developer ID Application";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 64;
+				CURRENT_PROJECT_VERSION = 65;
 				DEVELOPMENT_TEAM = 5M4D5N9TXW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = (
@@ -1837,7 +1843,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@loader_path/../Frameworks";
 				LIBRARY_SEARCH_PATHS = "";
 				MACOSX_DEPLOYMENT_TARGET = 10.9;
-				MARKETING_VERSION = 3.1.5;
+				MARKETING_VERSION = 3.1.6;
 				OTHER_LDFLAGS = "";
 				PRODUCT_BUNDLE_IDENTIFIER = com.kiwifruitware.Burn;
 				PRODUCT_NAME = Burn;
@@ -1858,7 +1864,7 @@
 				CODE_SIGN_IDENTITY = "Developer ID Application";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 64;
+				CURRENT_PROJECT_VERSION = 65;
 				DEVELOPMENT_TEAM = 5M4D5N9TXW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = (
@@ -1875,7 +1881,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@loader_path/../Frameworks";
 				LIBRARY_SEARCH_PATHS = "";
 				MACOSX_DEPLOYMENT_TARGET = 10.9;
-				MARKETING_VERSION = 3.1.5;
+				MARKETING_VERSION = 3.1.6;
 				OTHER_LDFLAGS = "";
 				PRODUCT_BUNDLE_IDENTIFIER = com.kiwifruitware.Burn;
 				PRODUCT_NAME = Burn;
