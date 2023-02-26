@@ -17,7 +17,7 @@
     IBOutlet id iconView;
     IBOutlet id nameField;
     IBOutlet id sizeField;
-    IBOutlet id    myView;
+    IBOutlet id myView;
     
     BOOL shouldChangeTab;
 }

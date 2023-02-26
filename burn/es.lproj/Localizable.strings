@@ -372,8 +372,8 @@ Monta la imagen y arrástrala sobre la ventana de Burn.</string>
 	<string>Hay un problema creando la imagen</string>
 	<key>No</key>
 	<string>No</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>En curso: %@ (%i de %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>En curso: %@ (%li de %li)</string>
 	<key>Unsupported Image</key>
 	<string>Imagen no soportada</string>
 	<key>Unknown disk image</key>
@@ -394,8 +394,8 @@ Monta la imagen y arrástrala sobre la ventana de Burn.</string>
 	<string>Imagen de iPod</string>
 	<key>Still try to burn the disc?</key>
 	<string>¿Deseas grabar el disco?</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>Codificando el archivo %i de %i a %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Codificando el archivo %li de %li a %@</string>
 	<key>Preparing...</key>
 	<string>Preparando...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

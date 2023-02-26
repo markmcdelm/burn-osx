@@ -356,8 +356,8 @@ Mounte das Image und wirf das gemountete Image auf dieses Fenster.</string>
 	<string>Es gab ein Problem beim erstellen des Image</string>
 	<key>No</key>
 	<string>Nein</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>Fortschritt: %@ (%i von %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Fortschritt: %@ (%li von %li)</string>
 	<key>Unsupported Image</key>
 	<string>Imageformat wird nicht unterstütz</string>
 	<key>Unknown disk image</key>
@@ -376,8 +376,8 @@ Mounte das Image und wirf das gemountete Image auf dieses Fenster.</string>
 	<string>iPod image</string>
 	<key>Still try to burn the disc?</key>
 	<string>Soll versucht werden die Disk zu brennen?</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>Encode Datei %i von %i als %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Encode Datei %li von %li als %@</string>
 	<key>Preparing...</key>
 	<string>Vorbereiten...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

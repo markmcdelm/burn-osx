@@ -3,7 +3,7 @@
 "Unmount" = "Ejecter";
 "Some files are to large" = "Certains fichiers sont trop volumineux";
 "There was a problem creating the image" = "Il y a eu un problème durant la création de l'image";
-"Processing: %@ (%i of %i)" = "En cours: %@ (%i de %i)";
+"Processing: %@ (%li of %li)" = "En cours: %@ (%li de %li)";
 "Unsupported Image" = "Image disque non supportée";
 "Failed to install theme in the 'Application Support' folder" = "Impossible d'installer le thème dans le dossier 'Application Support'";
 "UDBZ" = "Image disque compressée (UDBZ)";
@@ -71,7 +71,7 @@
 "Failed to create temporary folder" = "Impossible de créer un dossier temporaire";
 "ROCo" = "Image disque compressée (ROCo)";
 "%@ free" = "%@ disponible";
-"Encoding file %i of %i to %@" = "Encodage du fichier %i de %i vers %@";
+"Encoding file %li of %li to %@" = "Encodage du fichier %li de %li vers %@";
 "Verifying..." = "Vérification...";
 "Choose a location to save the image file" = "Choisissez un emplacement pour enregistrer le fichier image";
 "Maximum Possible" = "Maximum Possible";

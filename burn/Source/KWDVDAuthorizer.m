@@ -723,7 +723,7 @@
     	    	    addNumber = 2;
     	        
 	    	    if (numberOfChapters > y * number + o)
-    	    	    xmlContent = [NSString stringWithFormat:@"%@<button>jump title %i chapter %li;</button>\n", xmlContent, [[titlesWithChapters objectAtIndex:i] intValue] + 1, y * number + o + addNumber];
+    	    	    xmlContent = [NSString stringWithFormat:@"%@<button>jump title %li chapter %li;</button>\n", xmlContent, [[titlesWithChapters objectAtIndex:i] integerValue] + 1, y * number + o + addNumber];
     	    }
 	    
 	    if (y > 0)

@@ -356,8 +356,8 @@ Activeer het schijfkopie bestand en sleep de schijf in het venster.</string>
 	<string>Er was een probleem bij het maken van het schijfkopie bestand</string>
 	<key>No</key>
 	<string>Nee</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>Verwerkt: %@ (%i van %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Verwerkt: %@ (%li van %li)</string>
 	<key>Unsupported Image</key>
 	<string>Niet ondersteund schijfkopie bestand</string>
 	<key>Unknown disk image</key>
@@ -376,8 +376,8 @@ Activeer het schijfkopie bestand en sleep de schijf in het venster.</string>
 	<string>iPod schijfkopie</string>
 	<key>Still try to burn the disc?</key>
 	<string>Wilt u alsnog proberen de schijf te branden</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>Converteert bestand %i van %i naar %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Converteert bestand %li van %li naar %@</string>
 	<key>Preparing...</key>
 	<string>Voorbereiden...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

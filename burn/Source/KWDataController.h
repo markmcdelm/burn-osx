@@ -12,26 +12,28 @@
 {    
     //Main Window
     IBOutlet KWWindowController *windowController;
-    IBOutlet id    mainWindow;
-    IBOutlet NSOutlineView    *outlineView;
-    IBOutlet id    fileSystemPopup;
-    IBOutlet id    discName;
-    IBOutlet id    totalSizeText;
-    IBOutlet id    iconView;
+    IBOutlet id mainWindow;
+    IBOutlet NSOutlineView *outlineView;
+    IBOutlet id fileSystemPopup;
+    IBOutlet id discName;
+    IBOutlet id totalSizeText;
+    IBOutlet id iconView;
+    IBOutlet NSButton *addButton;
+    IBOutlet NSButton *deleteButton;
     
     //Options menu
     IBOutlet id optionsPopup;
     
     //New folder sheet
-    IBOutlet id    newFolderSheet;
-    IBOutlet id    folderName;
+    IBOutlet id newFolderSheet;
+    IBOutlet id folderName;
     //Add to local
     IBOutlet id folderIcon;
     
     //Advanced Sheet
-    IBOutlet id    advancedSheet;
+    IBOutlet id advancedSheet;
     IBOutlet NSMatrix *advancedCheckboxes;
-    IBOutlet id    okSheet;
+    IBOutlet id okSheet;
     
     //Disc creation
     IBOutlet id myDiscCreationController;

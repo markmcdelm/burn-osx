@@ -356,8 +356,8 @@ Mount the image and drop the mounted image in the window.</key>
 	<string>Υπήρξε ένα πρόβλημα κατά τη δημιουργία της εικόνας</string>
 	<key>No</key>
 	<string>Όχι</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>Επεξεργασία: %@ (%i από %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Επεξεργασία: %@ (%li από %li)</string>
 	<key>Unsupported Image</key>
 	<string>Μη υποστηριζόμενη εικόνα</string>
 	<key>Unknown disk image</key>
@@ -376,8 +376,8 @@ Mount the image and drop the mounted image in the window.</key>
 	<string>Εικόνα iPod</string>
 	<key>Still try to burn the disc?</key>
 	<string>Ακόμα προσπαθείτε να γράψετε το δίσκο;</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>Κωδικοποίηση αρχείου %i από %i σε %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Κωδικοποίηση αρχείου %li από %li σε %@</string>
 	<key>Preparing...</key>
 	<string>Προετοιμασία...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

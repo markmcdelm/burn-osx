@@ -356,8 +356,8 @@ Monte a imagem e jogue a imagem montada na janela.</string>
 	<string>Houve um problema criando a imagem</string>
 	<key>No</key>
 	<string>Não</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>Processando: %@ (%i de %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Processando: %@ (%li de %li)</string>
 	<key>Unsupported Image</key>
 	<string>Imagem Não Suportada</string>
 	<key>Unknown disk image</key>
@@ -376,8 +376,8 @@ Monte a imagem e jogue a imagem montada na janela.</string>
 	<string>Imagem iPod</string>
 	<key>Still try to burn the disc?</key>
 	<string>Continuar tentando queimar o disco?</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>Codificando arquivo %i de %i para %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Codificando arquivo %li de %li para %@</string>
 	<key>Preparing...</key>
 	<string>Preparando...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

@@ -288,13 +288,13 @@
 	    if ([defaults boolForKey:@"KWCustomDivXVideoBitrate"])
 	    {
     	    [args addObject:@"-b:v"];
-    	    [args addObject:[NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultDivXVideoBitrate"] intValue] * 1000]];
+    	    [args addObject:[NSString stringWithFormat:@"%li", [[defaults objectForKey:@"KWDefaultDivXVideoBitrate"] integerValue] * 1000]];
 	    }
     	    	    
 	    if ([defaults boolForKey:@"KWCustomDivXSoundBitrate"])
 	    {
     	    [args addObject:@"-b:a"];
-    	    [args addObject:[NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultDivxSoundBitrate"] intValue] * 1000]];
+    	    [args addObject:[NSString stringWithFormat:@"%li", [[defaults objectForKey:@"KWDefaultDivxSoundBitrate"] integerValue] * 1000]];
 	    }
     	    	    
 	    if ([defaults boolForKey:@"KWCustomDivXSize"])
@@ -336,7 +336,7 @@
     	    if ([defaults boolForKey:@"KWCustomDVDSoundBitrate"])
     	    {
 	    	    [args addObject:@"-b:a"];
-	    	    [args addObject:[NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultDVDSoundBitrate"] intValue] * 1000]];
+	    	    [args addObject:[NSString stringWithFormat:@"%li", [[defaults objectForKey:@"KWDefaultDVDSoundBitrate"] integerValue] * 1000]];
     	    }
     	    else if ([[defaults objectForKey:@"KWDefaultDVDSoundType"] intValue] == 0)
     	    {
@@ -352,7 +352,7 @@
 	    if ([defaults boolForKey:@"KWCustomDVDVideoBitrate"])
 	    {
     	    [args addObject:@"-b:v"];
-    	    [args addObject:[NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultDVDVideoBitrate"] intValue] * 1000]];
+    	    [args addObject:[NSString stringWithFormat:@"%li", [[defaults objectForKey:@"KWDefaultDVDVideoBitrate"] integerValue] * 1000]];
 	    }
      
 //        [args addObject:@"-qscale:v"];
@@ -385,7 +385,7 @@
     }
     else if (convertKind == 5)
     {
-        [args addObjectsFromArray:@[@"-b:a", [NSString stringWithFormat:@"%i", [[defaults objectForKey:@"KWDefaultMP3Bitrate"] intValue] * 1000]]];
+        [args addObjectsFromArray:@[@"-b:a", [NSString stringWithFormat:@"%li", [[defaults objectForKey:@"KWDefaultMP3Bitrate"] integerValue] * 1000]]];
         [args addObjectsFromArray:@[@"-ac", [[defaults objectForKey:@"KWDefaultMP3Mode"] stringValue]]];
         [args addObjectsFromArray:@[@"-ar", @"44100"]];
         [args addObject:@"-vn"]; // Some m4a files embed png as a video stream

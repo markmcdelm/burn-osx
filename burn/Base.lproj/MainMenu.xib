@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="20037" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="21507" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="20037"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="21507"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -399,11 +399,11 @@ CA
             <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1415"/>
             <value key="minSize" type="size" width="430" height="380"/>
             <view key="contentView" autoresizesSubviews="NO" misplaced="YES" id="389">
-                <rect key="frame" x="0.0" y="0.0" width="215" height="324"/>
+                <rect key="frame" x="0.0" y="0.0" width="155" height="249"/>
                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                 <subviews>
                     <tabView type="noTabsBezelBorder" translatesAutoresizingMaskIntoConstraints="NO" id="390">
-                        <rect key="frame" x="-12" y="51" width="682" height="172"/>
+                        <rect key="frame" x="-12" y="51" width="682" height="166"/>
                         <font key="font" metaFont="system"/>
                         <tabViewItems>
                             <tabViewItem label="Data" identifier="Data" id="475" customClass="KWTabViewItem">
@@ -659,11 +659,11 @@ CA
                             </tabViewItem>
                             <tabViewItem label="Audio" identifier="Audio" id="442" customClass="KWTabViewItem">
                                 <view key="view" autoresizesSubviews="NO" id="443">
-                                    <rect key="frame" x="10" y="7" width="183" height="205"/>
+                                    <rect key="frame" x="10" y="7" width="163" height="180"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                     <subviews>
                                         <textField horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="469" customClass="KWAutoLayoutTextField">
-                                            <rect key="frame" x="121" y="-1" width="61" height="28"/>
+                                            <rect key="frame" x="121" y="-1" width="41" height="28"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Total time: 00:00:00" id="942">
                                                 <font key="font" metaFont="smallSystem"/>
                                                 <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -671,7 +671,7 @@ CA
                                             </textFieldCell>
                                         </textField>
                                         <imageView translatesAutoresizingMaskIntoConstraints="NO" id="468">
-                                            <rect key="frame" x="20" y="167" width="32" height="32"/>
+                                            <rect key="frame" x="20" y="142" width="32" height="32"/>
                                             <constraints>
                                                 <constraint firstAttribute="width" constant="32" id="0sG-wE-FQw"/>
                                                 <constraint firstAttribute="height" constant="32" id="LTK-eT-zkT"/>
@@ -679,7 +679,7 @@ CA
                                             <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" id="941"/>
                                         </imageView>
                                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="wWt-QS-1JG">
-                                            <rect key="frame" x="185" y="6" width="0.0" height="14"/>
+                                            <rect key="frame" x="165" y="6" width="0.0" height="14"/>
                                             <subviews>
                                                 <button ambiguous="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="446" customClass="KWMediaBackButton">
                                                     <rect key="frame" x="0.0" y="0.0" width="14" height="14"/>
@@ -744,7 +744,7 @@ CA
                                             </constraints>
                                         </customView>
                                         <button horizontalHuggingPriority="249" verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="467">
-                                            <rect key="frame" x="115" y="-4" width="72" height="32"/>
+                                            <rect key="frame" x="115" y="-4" width="52" height="32"/>
                                             <buttonCell key="cell" type="push" title="Change Display Time" bezelStyle="rounded" alignment="center" borderStyle="border" transparent="YES" inset="2" id="940">
                                                 <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                                 <font key="font" metaFont="system"/>
@@ -787,7 +787,7 @@ CA
                                             </connections>
                                         </button>
                                         <popUpButton verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="457">
-                                            <rect key="frame" x="96" y="171" width="91" height="22"/>
+                                            <rect key="frame" x="76" y="146" width="91" height="22"/>
                                             <popUpButtonCell key="cell" type="push" title="Audio CD" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="460" id="937">
                                                 <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                                 <font key="font" metaFont="smallSystem"/>
@@ -808,13 +808,13 @@ CA
                                             </connections>
                                         </popUpButton>
                                         <scrollView autohidesScrollers="YES" horizontalLineScroll="19" horizontalPageScroll="10" verticalLineScroll="19" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="449">
-                                            <rect key="frame" x="0.0" y="32" width="198" height="127"/>
+                                            <rect key="frame" x="0.0" y="32" width="178" height="102"/>
                                             <clipView key="contentView" id="axL-lh-3qG">
-                                                <rect key="frame" x="1" y="1" width="196" height="125"/>
+                                                <rect key="frame" x="1" y="1" width="176" height="100"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <tableView focusRingType="exterior" verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="firstColumnOnly" alternatingRowBackgroundColors="YES" columnReordering="NO" autosaveName="Audio TableView" rowSizeStyle="automatic" headerView="979" viewBased="YES" id="450" customClass="KWTableView">
-                                                        <rect key="frame" x="0.0" y="0.0" width="422" height="100"/>
+                                                        <rect key="frame" x="0.0" y="0.0" width="422" height="75"/>
                                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                         <size key="intercellSpacing" width="3" height="2"/>
                                                         <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
@@ -995,7 +995,7 @@ CA
                                             </connections>
                                         </button>
                                         <textField verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="824" customClass="KWTextField">
-                                            <rect key="frame" x="60" y="172" width="12" height="22"/>
+                                            <rect key="frame" x="60" y="147" width="0.0" height="22"/>
                                             <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" title="Untitled" bezelStyle="round" id="944">
                                                 <font key="font" metaFont="system"/>
                                                 <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -1046,7 +1046,7 @@ CA
                             </tabViewItem>
                             <tabViewItem label="Video" identifier="Video" id="408" customClass="KWTabViewItem">
                                 <view key="view" autoresizesSubviews="NO" id="409">
-                                    <rect key="frame" x="10" y="7" width="662" height="152"/>
+                                    <rect key="frame" x="10" y="7" width="662" height="146"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                     <subviews>
                                         <popUpButton hidden="YES" verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="437">
@@ -1144,7 +1144,7 @@ CA
                                             </connections>
                                         </button>
                                         <popUpButton verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="421">
-                                            <rect key="frame" x="555" y="118" width="91" height="22"/>
+                                            <rect key="frame" x="555" y="112" width="91" height="22"/>
                                             <popUpButtonCell key="cell" type="push" title="VCD" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="426" id="924">
                                                 <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                                 <font key="font" metaFont="smallSystem"/>
@@ -1164,7 +1164,7 @@ CA
                                             </connections>
                                         </popUpButton>
                                         <textField verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="441" customClass="KWTextField">
-                                            <rect key="frame" x="60" y="119" width="491" height="22"/>
+                                            <rect key="frame" x="60" y="113" width="491" height="22"/>
                                             <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" title="Untitled" bezelStyle="round" id="930">
                                                 <font key="font" metaFont="system"/>
                                                 <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -1180,7 +1180,7 @@ CA
                                             </connections>
                                         </textField>
                                         <imageView translatesAutoresizingMaskIntoConstraints="NO" id="433">
-                                            <rect key="frame" x="20" y="114" width="32" height="32"/>
+                                            <rect key="frame" x="20" y="108" width="32" height="32"/>
                                             <constraints>
                                                 <constraint firstAttribute="width" constant="32" id="UBh-HT-a0T"/>
                                                 <constraint firstAttribute="height" constant="32" id="acv-7z-WIO"/>
@@ -1197,13 +1197,13 @@ CA
                                             <accessibility help="Total size used on the video disc"/>
                                         </textField>
                                         <scrollView autohidesScrollers="YES" horizontalLineScroll="19" horizontalPageScroll="10" verticalLineScroll="19" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="427">
-                                            <rect key="frame" x="0.0" y="32" width="657" height="74"/>
+                                            <rect key="frame" x="0.0" y="32" width="657" height="68"/>
                                             <clipView key="contentView" id="Jcw-XI-HEq">
-                                                <rect key="frame" x="1" y="1" width="655" height="72"/>
+                                                <rect key="frame" x="1" y="1" width="655" height="66"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="firstColumnOnly" alternatingRowBackgroundColors="YES" columnReordering="NO" autosaveName="Video TableView" rowSizeStyle="automatic" headerView="976" viewBased="YES" id="428" customClass="KWTableView">
-                                                        <rect key="frame" x="0.0" y="0.0" width="655" height="47"/>
+                                                        <rect key="frame" x="0.0" y="0.0" width="655" height="41"/>
                                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                         <size key="intercellSpacing" width="3" height="2"/>
                                                         <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
@@ -1719,8 +1719,10 @@ CA
         </window>
         <customObject id="540" userLabel="KWDataController" customClass="KWDataController">
             <connections>
+                <outlet property="addButton" destination="493" id="kZk-Qe-CrQ"/>
                 <outlet property="advancedCheckboxes" destination="746" id="751"/>
                 <outlet property="advancedSheet" destination="544" id="647"/>
+                <outlet property="deleteButton" destination="495" id="aeC-ND-zIm"/>
                 <outlet property="discName" destination="492" id="637"/>
                 <outlet property="fileSystemPopup" destination="485" id="638"/>
                 <outlet property="iconView" destination="484" id="636"/>
@@ -1979,6 +1981,8 @@ DQ
         <customObject id="758" userLabel="KWVideoController" customClass="KWVideoController">
             <connections>
                 <outlet property="accessOptions" destination="435" id="778"/>
+                <outlet property="addButton" destination="436" id="2Qb-cr-R7x"/>
+                <outlet property="deleteButton" destination="434" id="tle-LR-O6X"/>
                 <outlet property="discLabel" destination="441" id="yAc-72-Gvf"/>
                 <outlet property="divxOptionsPopup" destination="437" id="776"/>
                 <outlet property="dvdOptionsPopup" destination="411" id="777"/>
@@ -1998,7 +2002,9 @@ DQ
         <customObject id="793" userLabel="KWAudioController" customClass="KWAudioController">
             <connections>
                 <outlet property="accessOptions" destination="455" id="809"/>
+                <outlet property="addButton" destination="447" id="Y8s-wv-DlL"/>
                 <outlet property="audioOptionsPopup" destination="462" id="810"/>
+                <outlet property="deleteButton" destination="448" id="cSw-Gz-Krk"/>
                 <outlet property="discLabel" destination="824" id="GAF-em-eoI"/>
                 <outlet property="mainWindow" destination="388" id="813"/>
                 <outlet property="mp3OptionsPopup" destination="470" id="814"/>

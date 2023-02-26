@@ -16,7 +16,7 @@
 
 @interface KWMediaListController : NSObject <NSTableViewDelegate, NSTableViewDataSource>
 {    
-    //Main Window
+    // Main Window
     IBOutlet KWWindowController *windowController;
     IBOutlet id mainWindow;
     IBOutlet id popupIcon;
@@ -26,15 +26,17 @@
     IBOutlet id tableViewPopup;
     IBOutlet NSTableView *tableView;
     IBOutlet id accessOptions;
+    IBOutlet NSButton *addButton;
+    IBOutlet NSButton *deleteButton;
     
-    //Disc creation
+    // Disc creation
     IBOutlet id myDiscCreationController;
     
-    //Save View
+    // Save View
     IBOutlet id saveView;
     IBOutlet id regionPopup;
     
-    //Variables
+    // Variables
     NSMutableArray *tableData;
     NSMutableArray *incompatibleFiles;
     NSMutableArray *protectedFiles;

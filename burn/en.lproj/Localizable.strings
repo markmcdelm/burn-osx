@@ -356,8 +356,8 @@ Mount the image and drop the mounted image in the window.</string>
 	<string>There was a problem creating the image</string>
 	<key>No</key>
 	<string>No</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>Processing: %1$@ (%2$i of %3$i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Processing: %1$@ (%2$li of %3$li)</string>
 	<key>Unsupported Image</key>
 	<string>Unsupported Image</string>
 	<key>Unknown disk image</key>
@@ -376,7 +376,7 @@ Mount the image and drop the mounted image in the window.</string>
 	<string>iPod image</string>
 	<key>Still try to burn the disc?</key>
 	<string>Still try to burn the disc?</string>
-	<key>Encoding file %i of %i to %@</key>
+	<key>Encoding file %li of %li to %@</key>
 	<string>Encoding file %1$i of %2$i to %3$@</string>
 	<key>Preparing...</key>
 	<string>Preparing...</string>

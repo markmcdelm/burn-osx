@@ -352,8 +352,8 @@ Mount the image and drop the mounted image in the window.</key>
 	<string>有一個問題在建立映像檔</string>
 	<key>No</key>
 	<string>否</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>處理中: %@ (%i 的 %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>處理中: %@ (%li 的 %li)</string>
 	<key>Unsupported Image</key>
 	<string>未支援的影像檔</string>
 	<key>Unknown disk image</key>
@@ -372,8 +372,8 @@ Mount the image and drop the mounted image in the window.</key>
 	<string>iPod 影像</string>
 	<key>Still try to burn the disc?</key>
 	<string>依然嘗試燒錄光碟?</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>檔案編碼中 %i 的 %i 到 %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>檔案編碼中 %li 的 %li 到 %@</string>
 	<key>Preparing...</key>
 	<string>準備中...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

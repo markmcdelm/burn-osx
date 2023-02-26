@@ -356,8 +356,8 @@ Mount the image and drop the mounted image in the window.</key>
 	<string>Возникли проблемы с подготовкой образа</string>
 	<key>No</key>
 	<string>Нет</string>
-	<key>Processing: %@ (%i of %i)</key>
-	<string>Обрабатывается: %@ (%i из %i)</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Обрабатывается: %@ (%li из %li)</string>
 	<key>Unsupported Image</key>
 	<string>Формат не поддерживается</string>
 	<key>Unknown disk image</key>
@@ -376,8 +376,8 @@ Mount the image and drop the mounted image in the window.</key>
 	<string>Образ iPod</string>
 	<key>Still try to burn the disc?</key>
 	<string>Пытаться записать?</string>
-	<key>Encoding file %i of %i to %@</key>
-	<string>Кодирование файла %i из %i в %@</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Кодирование файла %li из %li в %@</string>
 	<key>Preparing...</key>
 	<string>Готовлю...</string>
 	<key>After canceling the disc can&apos;t be used anymore</key>

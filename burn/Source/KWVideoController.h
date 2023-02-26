@@ -11,15 +11,15 @@
 #import "KWDVDAuthorizer.h"
 
 @interface KWVideoController : KWMediaListController
-{    
-    //Options menu
+{
+    // Options menu
     IBOutlet id dvdOptionsPopup;
     IBOutlet id divxOptionsPopup;
 
     // Region Pop Up
     IBOutlet NSPopUpButton *videoRegionPopUp;
     
-    //Variables
+    // Variables
     NSMutableArray *vcdTableData;
     NSMutableArray *svcdTableData;
     NSMutableArray *dvdTableData;

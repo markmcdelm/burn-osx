@@ -75,6 +75,10 @@
     [tableView registerForDraggedTypes:[NSArray arrayWithObjects:NSFilenamesPboardType,@"NSGeneralPboardType",
                                                                                        @"CorePasteboardFlavorType 0x6974756E", // "CorePasteboardFlavorType ITUN"
                                                                                        nil]];
+                                                                                       
+    // Workaround broken accessibility (cells with title, ignore the accessibility description)
+    [[deleteButton cell] accessibilitySetOverrideValue:[deleteButton accessibilityLabel] forAttribute:NSAccessibilityTitleAttribute];
+    [[addButton cell] accessibilitySetOverrideValue:[addButton accessibilityLabel] forAttribute:NSAccessibilityTitleAttribute];
 }
 
 //////////////////
