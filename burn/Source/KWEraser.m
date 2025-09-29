@@ -49,7 +49,7 @@
     }
     
     NSString *displayName = [[self savedDevice] displayName];
-    if ([burnerPopup indexOfItemWithTitle:displayName] > -1)
+    if (displayName != nil && [burnerPopup indexOfItemWithTitle:displayName] > -1)
     {
 	    [burnerPopup selectItemAtIndex:[burnerPopup indexOfItemWithTitle:displayName]];
     }
@@ -369,21 +369,36 @@
 
 - (DRDevice *)currentDevice
 {
-    return [[DRDevice devices] objectAtIndex:[[self burnerPopup] indexOfSelectedItem]];
+	NSArray *devices = [DRDevice devices];
+	if ([devices count] > 0)
+	{
+		return [[DRDevice devices] objectAtIndex:[[self burnerPopup] indexOfSelectedItem]];
+    }
+    else
+    {
+		return nil;
+    }
 }
 
 - (DRDevice *)savedDevice
 {
-    NSArray *devices = [DRDevice devices];
-    for (DRDevice *device in devices)
-    {
-        if ([[[device info] objectForKey:@"DRDeviceProductNameKey"] isEqualTo:[[[NSUserDefaults standardUserDefaults] dictionaryForKey:@"KWDefaultDeviceIdentifier"] objectForKey:@"Product"]])
-	    {
-    	    return device;
-	    }
-    }
-    
-    return devices[0];
+	NSArray *devices = [DRDevice devices];
+	if ([devices count] > 0)
+	{
+		for (DRDevice *device in devices)
+		{
+			if ([[[device info] objectForKey:@"DRDeviceProductNameKey"] isEqualTo:[[[NSUserDefaults standardUserDefaults] dictionaryForKey:@"KWDefaultDeviceIdentifier"] objectForKey:@"Product"]])
+			{
+				return device;
+			}
+		}
+		
+		return devices[0];
+	}
+	else
+	{
+		return nil;
+	}
 }
 
 @end

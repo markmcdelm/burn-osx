@@ -229,29 +229,37 @@
 
 - (IBAction)eraseRecorder:(id)sender
 {
-    eraser = [[KWEraser alloc] init];
-    [eraser beginEraseSheetForWindow:mainWindow completion:^(NSDictionary *response)
-    {
-        NSString *returnCode = response[@"ReturnCode"];
-        if ([returnCode isEqualTo:@"KWFailure"])
-        {
-            NSImage *image = [[NSWorkspace sharedWorkspace] iconForFileType:NSFileTypeForHFSTypeCode(kGenericCDROMIcon)];
-            [self showNotificationWithTitle:NSLocalizedString(@"Erasing failed", nil) withMessage:NSLocalizedString(@"There was a problem erasing the disc", nil) withImage:image];
-            
-            NSAlert *alert = [[NSAlert alloc] init];
-            [alert addButtonWithTitle:NSLocalizedString(@"OK", nil)];
-            [alert setMessageText:NSLocalizedString(@"Erasing failed", nil)];
-            [alert setInformativeText:NSLocalizedString(@"There was a problem erasing the disc", nil)];
-            [alert setAlertStyle:NSWarningAlertStyle];
-        
-            [alert beginSheetModalForWindow:self->mainWindow modalDelegate:self didEndSelector:nil contextInfo:nil];
-        }
-        else
-        {
-            NSImage *image = [[NSWorkspace sharedWorkspace] iconForFileType:NSFileTypeForHFSTypeCode(kGenericCDROMIcon)];
-            [self showNotificationWithTitle:NSLocalizedString(@"Finished erasing", nil) withMessage:NSLocalizedString(@"The disc has been succesfully erased", nil) withImage:image];
-        }
-    }];
+	if ([[DRDevice devices] count] > 0)
+	{
+		eraser = [[KWEraser alloc] init];
+		[eraser beginEraseSheetForWindow:mainWindow completion:^(NSDictionary *response)
+		 {
+			NSString *returnCode = response[@"ReturnCode"];
+			if ([returnCode isEqualTo:@"KWFailure"])
+			{
+				NSImage *image = [[NSWorkspace sharedWorkspace] iconForFileType:NSFileTypeForHFSTypeCode(kGenericCDROMIcon)];
+				[self showNotificationWithTitle:NSLocalizedString(@"Erasing failed", nil) withMessage:NSLocalizedString(@"There was a problem erasing the disc", nil) withImage:image];
+				
+				NSAlert *alert = [[NSAlert alloc] init];
+				[alert addButtonWithTitle:NSLocalizedString(@"OK", nil)];
+				[alert setMessageText:NSLocalizedString(@"Erasing failed", nil)];
+				[alert setInformativeText:NSLocalizedString(@"There was a problem erasing the disc", nil)];
+				[alert setAlertStyle:NSWarningAlertStyle];
+				
+				[alert beginSheetModalForWindow:self->mainWindow modalDelegate:self didEndSelector:nil contextInfo:nil];
+			}
+			else
+			{
+				NSImage *image = [[NSWorkspace sharedWorkspace] iconForFileType:NSFileTypeForHFSTypeCode(kGenericCDROMIcon)];
+				[self showNotificationWithTitle:NSLocalizedString(@"Finished erasing", nil) withMessage:NSLocalizedString(@"The disc has been succesfully erased", nil) withImage:image];
+			}
+		}];
+	}
+	else
+	{
+		// Probably should disable menu item
+		NSBeep();
+	}
 }
 
 - (IBAction)ejectRecorder:(id)sender
@@ -265,9 +273,14 @@
 
 	    [ejecter startEjectSheetForWindow:mainWindow forDevice:[KWCommonMethods getCurrentDevice]];
     }
-    else
+    else if ([[DRDevice devices] count] == 0)
     {
         [[[DRDevice devices] objectAtIndex:0] ejectMedia];
+    }
+    else
+    {
+		// Probably should disable menu item
+		NSBeep();
     }
 }
 
