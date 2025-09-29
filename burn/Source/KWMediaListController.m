@@ -807,7 +807,7 @@ return YES;
     NSString *tableColumnIdentifier = [tableColumn identifier];
     NSDictionary *rowData = [tableData objectAtIndex:row];
     
-    NSTableCellView *cellView = [tableView makeViewWithIdentifier:tableColumnIdentifier owner:self];
+    NSTableCellView *cellView = [tableView makeViewWithIdentifier:tableColumnIdentifier owner:nil];
     if ([tableColumnIdentifier isEqualToString:@"Size"])
     {
         [[cellView textField] setStringValue:rowData[@"Size"]];
