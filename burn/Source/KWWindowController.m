@@ -109,8 +109,6 @@
     {
         [mainWindow setTitleVisibility:NSWindowTitleHidden];
     }
-    
-//    [tabControl 
 }
 
 /////////////////////////
