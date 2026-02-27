@@ -112,7 +112,7 @@
 		</dict>
 	</dict>
 	<key>NSHumanReadableCopyright</key>
-	<string>Kiwi Fruitware 2022</string>
+	<string>Kiwi Fruitware 2026</string>
 	<key>NSMainNibFile</key>
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
@@ -120,6 +120,6 @@
 	<key>SUFeedURL</key>
 	<string>https://burn-osx.sourceforge.io/sparkle/updates.xml</string>
 	<key>SUPublicEDKey</key>
-	<string>iW0hv6Z4Ub+CYH1lef259Oe5S5gkRp/vAmpOmMfeM6g=</string>
+	<string>BHPWHuAzlZPHTRgUOItBPdvR2e+IQVbvTtjs7HVQNGI=</string>
 </dict>
 </plist>
