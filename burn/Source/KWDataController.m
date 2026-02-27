@@ -152,8 +152,14 @@ static NSString*    EDBCurrentSelection    	    	    	    = @"EDBCurrentSelectio
     [self setTotalSize];
     
     // Workaround broken accessibility (cells with title, ignore the accessibility description)
-    [[deleteButton cell] accessibilitySetOverrideValue:[deleteButton accessibilityLabel] forAttribute:NSAccessibilityTitleAttribute];
-    [[addButton cell] accessibilitySetOverrideValue:[addButton accessibilityLabel] forAttribute:NSAccessibilityTitleAttribute];
+    if ([deleteButton respondsToSelector:@selector(accessibilityLabel)])
+    {
+        [[deleteButton cell] accessibilitySetOverrideValue:[deleteButton accessibilityLabel] forAttribute:NSAccessibilityTitleAttribute];
+    }
+    if ([addButton respondsToSelector:@selector(accessibilityLabel)])
+    {
+        [[addButton cell] accessibilitySetOverrideValue:[addButton accessibilityLabel] forAttribute:NSAccessibilityTitleAttribute];
+    }
 }
 
 //////////////////
