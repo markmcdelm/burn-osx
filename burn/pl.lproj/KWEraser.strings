@@ -1,0 +1,33 @@
+
+/* Class = "NSButtonCell"; title = "Completely"; ObjectID = "16"; */
+"16.title" = "Pełne";
+
+/* Class = "NSButtonCell"; title = "Quickly"; ObjectID = "17"; */
+"17.title" = "Szybkie";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "21"; */
+"21.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Recorder"; ObjectID = "22"; */
+"22.title" = "Napęd optyczny";
+
+/* Class = "NSButtonCell"; title = "Close"; ObjectID = "37"; */
+"37.title" = "Zamknij";
+
+/* Class = "NSTextFieldCell"; title = "Waiting for a disc to be inserted..."; ObjectID = "38"; */
+"38.title" = "Oczekiwanie na włożenie płyty…";
+
+/* Class = "NSTextFieldCell"; title = "Erase Disc In:"; ObjectID = "39"; */
+"39.title" = "Wymaż płytę w:";
+
+/* Class = "NSButtonCell"; title = "Erase"; ObjectID = "40"; */
+"40.title" = "Wymaż";
+
+/* Class = "NSTextFieldCell"; title = "Erase Method:"; ObjectID = "41"; */
+"41.title" = "Metoda wymazywania:";
+
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "42"; */
+"42.title" = "Anuluj";
+
+/* Class = "NSButtonCell"; title = "Radio"; ObjectID = "45"; */
+"45.title" = "Radio";

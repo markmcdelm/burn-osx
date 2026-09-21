@@ -1,0 +1,477 @@
+
+/* Class = "NSWindow"; title = "General"; ObjectID = "735"; */
+"735.title" = "Ogólne";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "754"; */
+"754.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "PC (Joliet)"; ObjectID = "755"; */
+"755.title" = "PC (Joliet)";
+
+/* Class = "NSMenuItem"; title = "Mac (HFS+)"; ObjectID = "756"; */
+"756.title" = "Mac (HFS+)";
+
+/* Class = "NSMenuItem"; title = "DVD (UDF)"; ObjectID = "757"; */
+"757.title" = "DVD (UDF)";
+
+/* Class = "NSMenuItem"; title = "Mac + PC"; ObjectID = "761"; */
+"761.title" = "Mac + PC";
+
+/* Class = "NSTabViewItem"; label = "General"; ObjectID = "850"; */
+"850.label" = "Ogólne";
+
+/* Class = "NSTabViewItem"; label = "DVD"; ObjectID = "852"; */
+"852.label" = "DVD";
+
+/* Class = "NSTabViewItem"; label = "DivX"; ObjectID = "854"; */
+"854.label" = "DivX";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "860"; */
+"860.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "SVCD"; ObjectID = "861"; */
+"861.title" = "SVCD";
+
+/* Class = "NSMenuItem"; title = "DVD-Video"; ObjectID = "862"; */
+"862.title" = "DVD-Video";
+
+/* Class = "NSMenuItem"; title = "DivX"; ObjectID = "863"; */
+"863.title" = "DivX";
+
+/* Class = "NSMenuItem"; title = "VCD"; ObjectID = "864"; */
+"864.title" = "VCD";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "868"; */
+"868.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "MP2"; ObjectID = "870"; */
+"870.title" = "MP2";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "881"; */
+"881.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "MP3"; ObjectID = "882"; */
+"882.title" = "MP3";
+
+/* Class = "NSMenuItem"; title = "AC3"; ObjectID = "891"; */
+"891.title" = "AC3";
+
+/* Class = "NSTabViewItem"; label = "MP3 Disc"; ObjectID = "952"; */
+"952.label" = "Płyta MP3";
+
+/* Class = "NSTabViewItem"; label = "Audio CD"; ObjectID = "954"; */
+"954.label" = "Audio CD";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "967"; */
+"967.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Stereo"; ObjectID = "969"; */
+"969.title" = "Stereo";
+
+/* Class = "NSMenuItem"; title = "Mono"; ObjectID = "970"; */
+"970.title" = "Mono";
+
+/* Class = "NSTabViewItem"; label = "General"; ObjectID = "1050"; */
+"1050.label" = "Ogólne";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1061"; */
+"1061.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "MP3 Disc"; ObjectID = "1062"; */
+"1062.title" = "Płyta MP3";
+
+/* Class = "NSMenuItem"; title = "Audio CD"; ObjectID = "1063"; */
+"1063.title" = "Audio CD";
+
+/* Class = "NSMenuItem"; title = "Advanced..."; ObjectID = "1204"; */
+"1204.title" = "Zaawansowane…";
+
+/* Class = "NSMenuItem"; title = "AC3"; ObjectID = "1208"; */
+"1208.title" = "AC3";
+
+/* Class = "NSTabViewItem"; label = "Discs"; ObjectID = "1523"; */
+"1523.label" = "Płyty";
+
+/* Class = "NSTabViewItem"; label = "General"; ObjectID = "1525"; */
+"1525.label" = "Ogólne";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1542"; */
+"1542.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Item3"; ObjectID = "1543"; */
+"1543.title" = "Element 3";
+
+/* Class = "NSMenuItem"; title = "Item1"; ObjectID = "1544"; */
+"1544.title" = "Element 1";
+
+/* Class = "NSMenuItem"; title = "Item2"; ObjectID = "1545"; */
+"1545.title" = "Element 2";
+
+/* Class = "NSButtonCell"; title = "Mount on desktop"; ObjectID = "1548"; */
+"1548.title" = "Zamontuj na pulpicie";
+
+/* Class = "NSButtonCell"; title = "Eject disc"; ObjectID = "1549"; */
+"1549.title" = "Wysuń płytę";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1570"; */
+"1570.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "No disc"; ObjectID = "1571"; */
+"1571.title" = "Brak płyty";
+
+/* Class = "NSMenuItem"; title = "CD"; ObjectID = "1572"; */
+"1572.title" = "CD";
+
+/* Class = "NSMenuItem"; title = "DVD"; ObjectID = "1575"; */
+"1575.title" = "DVD";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1622"; */
+"1622.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Default"; ObjectID = "1624"; */
+"1624.title" = "Domyślne";
+
+/* Class = "NSButtonCell"; title = "-"; ObjectID = "1937"; */
+"1937.title" = "-";
+
+/* Class = "NSButtonCell"; title = "+"; ObjectID = "1936"; */
+"1936.title" = "+";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1631"; */
+"1631.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Normal"; ObjectID = "1632"; */
+"1632.title" = "Normalny";
+
+/* Class = "NSMenuItem"; title = "Wide"; ObjectID = "1633"; */
+"1633.title" = "Szeroki";
+
+/* Class = "NSWindow"; title = "Preview"; ObjectID = "1647"; */
+"1647.title" = "Podgląd";
+
+/* Class = "NSBox"; title = "Box"; ObjectID = "1655"; */
+"1655.title" = "Pudełko";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1660"; */
+"1660.title" = "Pozostałe widoki";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1692"; */
+"1692.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "NTSC"; ObjectID = "1693"; */
+"1693.title" = "NTSC";
+
+/* Class = "NSMenuItem"; title = "PAL"; ObjectID = "1694"; */
+"1694.title" = "PAL";
+
+/* Class = "NSMenuItem"; title = "Title Menu"; ObjectID = "1851"; */
+"1851.title" = "Menu tytułowe";
+
+/* Class = "NSMenuItem"; title = "Chapter Menu"; ObjectID = "1852"; */
+"1852.title" = "Menu rozdziałów";
+
+/* Class = "NSMenuItem"; title = "Title Selection Menu"; ObjectID = "1853"; */
+"1853.title" = "Menu wyboru tytułów";
+
+/* Class = "NSMenuItem"; title = "Chapter Selection Menu"; ObjectID = "1854"; */
+"1854.title" = "Menu wyboru rozdziału";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1858"; */
+"1858.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "DVD R(W) DL (2.8 GB)"; ObjectID = "1859"; */
+"1859.title" = "DVD R(W) DL (2.8 GB)";
+
+/* Class = "NSMenuItem"; title = "DVD R(W) (4.8 GB)"; ObjectID = "1860"; */
+"1860.title" = "DVD R(W) (4.8 GB)";
+
+/* Class = "NSMenuItem"; title = "Normal (12 cm):"; ObjectID = "1861"; */
+"1861.title" = "Normalna (12 cm):";
+
+/* Class = "NSMenuItem"; title = "DVD R(W) DL (9.4 GB)"; ObjectID = "1862"; */
+"1862.title" = "DVD R(W) DL (9.4 GB)";
+
+/* Class = "NSMenuItem"; title = "Small (8 cm):"; ObjectID = "1863"; */
+"1863.title" = "Mała (8 cm):";
+
+/* Class = "NSMenuItem"; title = "DVD R(W) (1.4 GB)"; ObjectID = "1864"; */
+"1864.title" = "DVD R(W) (1.4 GB)";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "1866"; */
+"1866.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "700 MB (80 minutes)"; ObjectID = "1867"; */
+"1867.title" = "700 MB (80 minut)";
+
+/* Class = "NSMenuItem"; title = "158 MB (18 minutes)"; ObjectID = "1868"; */
+"1868.title" = "158 MB (18 minut)";
+
+/* Class = "NSMenuItem"; title = "900 MB (99 minutes)"; ObjectID = "1869"; */
+"1869.title" = "900 MB (99 minut)";
+
+/* Class = "NSMenuItem"; title = "Normal (12 cm):"; ObjectID = "1870"; */
+"1870.title" = "Normalna (12 cm):";
+
+/* Class = "NSMenuItem"; title = "185 MB (21 minutes)"; ObjectID = "1871"; */
+"1871.title" = "185 MB (21 minut)";
+
+/* Class = "NSMenuItem"; title = "640 MB (74 minutes)"; ObjectID = "1872"; */
+"1872.title" = "640 MB (74 minut)";
+
+/* Class = "NSMenuItem"; title = "540 MB (63 minutes)"; ObjectID = "1873"; */
+"1873.title" = "540 MB (63 minut)";
+
+/* Class = "NSMenuItem"; title = "800 MB (90 minutes)"; ObjectID = "1875"; */
+"1875.title" = "800 MB (90 minut)";
+
+/* Class = "NSMenuItem"; title = "Small (8 cm):"; ObjectID = "1876"; */
+"1876.title" = "Mała (8 cm):";
+
+/* Class = "NSButtonCell"; title = "Remember last tab in main window"; ObjectID = "1891"; */
+"1891.title" = "Zapamiętaj ostatnią zakładkę w oknie głównym";
+
+/* Class = "NSButtonCell"; title = "Remember last popup items"; ObjectID = "1892"; */
+"1892.title" = "Zapamiętuj ostatnio wybrane pozycje";
+
+/* Class = "NSTextFieldCell"; title = "Default data type:"; ObjectID = "1898"; */
+"1898.title" = "Domyślny typ danych:";
+
+/* Class = "NSButtonCell"; title = "Calculate total size"; ObjectID = "1900"; */
+"1900.title" = "Oblicz całkowity rozmiar";
+
+/* Class = "NSTextFieldCell"; title = "Turning this off will speed up things on slower computers"; ObjectID = "1901"; */
+"1901.title" = "Wyłączenie tej opcji przyspieszy pracę na wolniejszych komputerach";
+
+/* Class = "NSButtonCell"; title = "Calculate folder sizes"; ObjectID = "1902"; */
+"1902.title" = "Oblicz rozmiary folderów";
+
+/* Class = "NSButtonCell"; title = "Calculate filepackage sizes"; ObjectID = "1903"; */
+"1903.title" = "Oblicz rozmiary pakietów plików";
+
+/* Class = "NSButtonCell"; title = "Show filepackages as folder"; ObjectID = "1904"; */
+"1904.title" = "Pokazuj pakiety plików jako foldery";
+
+/* Class = "NSTextFieldCell"; title = "Audio bitrate:"; ObjectID = "1905"; */
+"1905.title" = "Przepływność audio:";
+
+/* Class = "NSTextFieldCell"; title = "128"; ObjectID = "1906"; */
+"1906.title" = "128";
+
+/* Class = "NSTextFieldCell"; title = "Mode:"; ObjectID = "1907"; */
+"1907.title" = "Tryb:";
+
+/* Class = "NSTextFieldCell"; title = "Kbit/s"; ObjectID = "1909"; */
+"1909.title" = "Kbit/s";
+
+/* Class = "NSButtonCell"; title = "Create folders for artists"; ObjectID = "1910"; */
+"1910.title" = "Twórz foldery dla artystów";
+
+/* Class = "NSButtonCell"; title = "Create folders for albums"; ObjectID = "1911"; */
+"1911.title" = "Twórz foldery dla albumów";
+
+/* Class = "NSTextFieldCell"; title = "Pregap:"; ObjectID = "1912"; */
+"1912.title" = "Przerwa wstępna:";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "1913"; */
+"1913.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "Seconds"; ObjectID = "1914"; */
+"1914.title" = "Sekundy";
+
+/* Class = "NSButtonCell"; title = "Create CD-Text discs"; ObjectID = "1915"; */
+"1915.title" = "Twórz płyty CD-Text";
+
+/* Class = "NSTextFieldCell"; title = "Default format:"; ObjectID = "1916"; */
+"1916.title" = "Domyślny format:";
+
+/* Class = "NSTextFieldCell"; title = "Default format:"; ObjectID = "1918"; */
+"1918.title" = "Domyślny format:";
+
+/* Class = "NSTextFieldCell"; title = "Region:"; ObjectID = "1921"; */
+"1921.title" = "Region:";
+
+/* Class = "NSTextFieldCell"; title = "Audio codec:"; ObjectID = "1923"; */
+"1923.title" = "Kodek audio:";
+
+/* Class = "NSButtonCell"; title = "Video bitrate"; ObjectID = "1924"; */
+"1924.title" = "Przepływność wideo";
+
+/* Class = "NSTextFieldCell"; title = "6000"; ObjectID = "1925"; */
+"1925.title" = "6000";
+
+/* Class = "NSButtonCell"; title = "Audio bitrate"; ObjectID = "1926"; */
+"1926.title" = "Przepływność audio";
+
+/* Class = "NSTextFieldCell"; title = "448"; ObjectID = "1927"; */
+"1927.title" = "448";
+
+/* Class = "NSTextFieldCell"; title = "Kbit/s"; ObjectID = "1928"; */
+"1928.title" = "Kbit/s";
+
+/* Class = "NSTextFieldCell"; title = "Kbit/s"; ObjectID = "1929"; */
+"1929.title" = "Kbit/s";
+
+/* Class = "NSButtonCell"; title = "Re-mux external MPEG2 streams"; ObjectID = "1930"; */
+"1930.title" = "Ponownie zmultipleksuj zewnętrzne strumienie MPEG-2";
+
+/* Class = "NSButtonCell"; title = "Mux separate audio and video files"; ObjectID = "1931"; */
+"1931.title" = "Multipleksuj oddzielne pliki audio i wideo";
+
+/* Class = "NSButtonCell"; title = "Force MPEG2 encoding"; ObjectID = "1932"; */
+"1932.title" = "Wymuś kodowanie MPEG-2";
+
+/* Class = "NSButtonCell"; title = "Force 4:3 aspect"; ObjectID = "1933"; */
+"1933.title" = "Wymuś proporcje 4:3";
+
+/* Class = "NSButtonCell"; title = "Use DVD theme:"; ObjectID = "1934"; */
+"1934.title" = "Użyj motywu DVD:";
+
+/* Class = "NSTextFieldCell"; title = "Theme:"; ObjectID = "1938"; */
+"1938.title" = "Motyw:";
+
+/* Class = "NSTextFieldCell"; title = "Format:"; ObjectID = "1939"; */
+"1939.title" = "Format:";
+
+/* Class = "NSButtonCell"; title = "Preview"; ObjectID = "1941"; */
+"1941.title" = "Podgląd";
+
+/* Class = "NSButtonCell"; title = "Loop DVD-Video discs"; ObjectID = "1942"; */
+"1942.title" = "Zapętlaj płyty DVD-Video";
+
+/* Class = "NSTextFieldCell"; title = "Audio codec:"; ObjectID = "1944"; */
+"1944.title" = "Kodek audio:";
+
+/* Class = "NSButtonCell"; title = "Video bitrate"; ObjectID = "1945"; */
+"1945.title" = "Przepływność wideo";
+
+/* Class = "NSTextFieldCell"; title = "768"; ObjectID = "1946"; */
+"1946.title" = "768";
+
+/* Class = "NSButtonCell"; title = "Audio bitrate"; ObjectID = "1947"; */
+"1947.title" = "Przepływność audio";
+
+/* Class = "NSTextFieldCell"; title = "128"; ObjectID = "1948"; */
+"1948.title" = "128";
+
+/* Class = "NSTextFieldCell"; title = "Kbit/s"; ObjectID = "1949"; */
+"1949.title" = "Kbit/s";
+
+/* Class = "NSTextFieldCell"; title = "Kbit/s"; ObjectID = "1950"; */
+"1950.title" = "Kbit/s";
+
+/* Class = "NSButtonCell"; title = "Size"; ObjectID = "1951"; */
+"1951.title" = "Rozmiar";
+
+/* Class = "NSTextFieldCell"; title = "320"; ObjectID = "1952"; */
+"1952.title" = "320";
+
+/* Class = "NSButtonCell"; title = "Framerate"; ObjectID = "1953"; */
+"1953.title" = "Liczba klatek na sekundę";
+
+/* Class = "NSTextFieldCell"; title = "240"; ObjectID = "1954"; */
+"1954.title" = "240";
+
+/* Class = "NSTextFieldCell"; title = "pixels"; ObjectID = "1955"; */
+"1955.title" = "piksele";
+
+/* Class = "NSTextFieldCell"; title = "x"; ObjectID = "1956"; */
+"1956.title" = "x";
+
+/* Class = "NSTextFieldCell"; title = "25"; ObjectID = "1957"; */
+"1957.title" = "25";
+
+/* Class = "NSButtonCell"; title = "Allow MSMPEG4 on DivX discs"; ObjectID = "1958"; */
+"1958.title" = "Zezwalaj na MSMPEG4 na płytach DivX";
+
+/* Class = "NSButtonCell"; title = "Force DivX encoding"; ObjectID = "1959"; */
+"1959.title" = "Wymuś kodowanie DivX";
+
+/* Class = "NSButtonCell"; title = "Use custom ffmpeg"; ObjectID = "1960"; */
+"1960.title" = "Użyj niestandardowego programu ffmpeg";
+
+/* Class = "NSTextFieldCell"; title = "This may not work, because of syntax differences"; ObjectID = "1961"; */
+"1961.title" = "To może nie zadziałać ze względu na różnice w składni";
+
+/* Class = "NSButtonCell"; title = "Choose.."; ObjectID = "1963"; */
+"1963.title" = "Wybierz…";
+
+/* Class = "NSButtonCell"; title = "Turn on logging"; ObjectID = "1964"; */
+"1964.title" = "Włącz logowanie";
+
+/* Class = "NSButtonCell"; title = "Save borders on video discs with a size of"; ObjectID = "1965"; */
+"1965.title" = "Zapisuj obramowanie na płytach wideo o rozmiarze";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "1966"; */
+"1966.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "pixels"; ObjectID = "1967"; */
+"1967.title" = "piksele";
+
+/* Class = "NSButtonCell"; title = "Allow overburning (use with care)"; ObjectID = "1968"; */
+"1968.title" = "Zezwalaj na nagrywanie poza nominalną pojemnością (używaj ostrożnie)";
+
+/* Class = "NSButtonCell"; title = "Show overwritable space on RW media"; ObjectID = "1969"; */
+"1969.title" = "Pokaż przestrzeń nadającą się do nadpisania na nośnikach RW";
+
+/* Class = "NSTextFieldCell"; title = "Default DVD media:"; ObjectID = "1970"; */
+"1970.title" = "Domyślne nośniki DVD:";
+
+/* Class = "NSTextFieldCell"; title = "Default CD media:"; ObjectID = "1971"; */
+"1971.title" = "Domyślne nośniki CD:";
+
+/* Class = "NSTextFieldCell"; title = "Media with no disc:"; ObjectID = "1972"; */
+"1972.title" = "Nośnik przy braku płyty:";
+
+/* Class = "NSTextFieldCell"; title = "Recorder:"; ObjectID = "1976"; */
+"1976.title" = "Napęd optyczny:";
+
+/* Class = "NSTextFieldCell"; title = "Used as default recorder if available"; ObjectID = "1977"; */
+"1977.title" = "Używaj jako domyślnego napędu optycznego, jeśli dostępny";
+
+/* Class = "NSButtonCell"; title = "Verify burned data"; ObjectID = "1979"; */
+"1979.title" = "Weryfikuj nagrane dane";
+
+/* Class = "NSTextFieldCell"; title = "After burning:"; ObjectID = "1980"; */
+"1980.title" = "Po nagraniu:";
+
+/* Class = "NSButtonCell"; title = "Radio"; ObjectID = "1983"; */
+"1983.title" = "Radio";
+
+/* Class = "NSButtonCell"; title = "Automatically download and install updates "; ObjectID = "BVI-JN-KKP"; */
+"BVI-JN-KKP.title" = "Automatycznie pobieraj i instaluj aktualizacje";
+
+/* Class = "NSToolbarItem"; label = "Data"; ObjectID = "CFz-Mc-buw"; */
+"CFz-Mc-buw.label" = "Dane";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Data"; ObjectID = "CFz-Mc-buw"; */
+"CFz-Mc-buw.paletteLabel" = "Dane";
+
+/* Class = "NSToolbarItem"; label = "General"; ObjectID = "fG8-d4-Y30"; */
+"fG8-d4-Y30.label" = "Ogólne";
+
+/* Class = "NSToolbarItem"; paletteLabel = "General"; ObjectID = "fG8-d4-Y30"; */
+"fG8-d4-Y30.paletteLabel" = "Ogólne";
+
+/* Class = "NSToolbarItem"; label = "Advanced"; ObjectID = "tHy-oT-33N"; */
+"tHy-oT-33N.label" = "Zaawansowane";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Advanced"; ObjectID = "tHy-oT-33N"; */
+"tHy-oT-33N.paletteLabel" = "Zaawansowane";
+
+/* Class = "NSToolbarItem"; label = "Audio"; ObjectID = "vam-Cb-HUd"; */
+"vam-Cb-HUd.label" = "Audio";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Audio"; ObjectID = "vam-Cb-HUd"; */
+"vam-Cb-HUd.paletteLabel" = "Audio";
+
+/* Class = "NSToolbarItem"; label = "Video"; ObjectID = "x3T-s2-LeS"; */
+"x3T-s2-LeS.label" = "Wideo";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Video"; ObjectID = "x3T-s2-LeS"; */
+"x3T-s2-LeS.paletteLabel" = "Wideo";
+
+/* Class = "NSToolbarItem"; label = "Burner"; ObjectID = "zOj-vf-U6C"; */
+"zOj-vf-U6C.label" = "Napęd optyczny";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Burner"; ObjectID = "zOj-vf-U6C"; */
+"zOj-vf-U6C.paletteLabel" = "Napęd optyczny";

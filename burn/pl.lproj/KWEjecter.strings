@@ -1,0 +1,21 @@
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "10"; */
+"10.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Item1"; ObjectID = "11"; */
+"11.title" = "Element1";
+
+/* Class = "NSMenuItem"; title = "Item2"; ObjectID = "12"; */
+"12.title" = "Element2";
+
+/* Class = "NSMenuItem"; title = "Item3"; ObjectID = "13"; */
+"13.title" = "Element3";
+
+/* Class = "NSButtonCell"; title = "Eject"; ObjectID = "21"; */
+"21.title" = "Wysuń";
+
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "22"; */
+"22.title" = "Anuluj";
+
+/* Class = "NSTextFieldCell"; title = "Eject Disc In:"; ObjectID = "25"; */
+"25.title" = "Wysuń płytę z:";
