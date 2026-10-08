@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UDSP</key>
+	<string>Obraz rzadki</string>
+	<key>Eject Disc</key>
+	<string>Wysuń płytę</string>
+	<key>Unsupported Toc file</key>
+	<string>Nieobsługiwany plik TOC</string>
+	<key>Finishing...</key>
+	<string>Kończenie…</string>
+	<key>%@ (Unknown error)</key>
+	<string>%@ (Nieznany błąd)</string>
+	<key>Mount Image</key>
+	<string>Zamontuj obraz</string>
+	<key>Can&apos;t determine disc format</key>
+	<string>Nie można określić formatu płyty</string>
+	<key>Finished converting</key>
+	<string>Konwersja zakończona</string>
+	<key>Failed to burn &apos;%@&apos;</key>
+	<string>Nie udało się nagrać &apos;%@&apos;</string>
+	<key>Copying disc</key>
+	<string>Kopiowanie płyty</string>
+	<key>Remuxing: </key>
+	<string>Ponowne multipleksowanie: </string>
+	<key>Closing session</key>
+	<string>Zamykanie sesji</string>
+	<key>Choose a location to save a temporary folder</key>
+	<string>Wybierz miejsce zapisu folderu tymczasowego</string>
+	<key>Finished burning</key>
+	<string>Nagrywanie zakończone</string>
+	<key>Some files specified in the %@ file are missing.</key>
+	<string>Brakuje niektórych plików wskazanych w pliku %@.</string>
+	<key>Writing track (%@)</key>
+	<string>Zapisywanie ścieżki (%@)</string>
+	<key>UDSB</key>
+	<string>Pakiet obrazu rzadkiego</string>
+	<key>Mounting: %@</key>
+	<string>Montowanie: %@</string>
+	<key>The PC (Joliet) or ISO9660 filesystem can only handle files smaller than 2GB</key>
+	<string>System plików PC (Joliet) lub ISO9660 obsługuje wyłącznie pliki mniejsze niż 2 GB</string>
+	<key>Burn failed to encode one file</key>
+	<string>Kodowanie jednego pliku przez Burn nie powiodło się</string>
+	<key>There was a problem authoring the DVD</key>
+	<string>Wystąpił problem podczas tworzenia płyty DVD</string>
+	<key>Copy</key>
+	<string>Kopiowanie</string>
+	<key>The Burn file is corrupt or a wrong filetype</key>
+	<string>Plik Burn jest uszkodzony lub ma nieprawidłowy typ</string>
+	<key>Burning &apos;%@&apos;</key>
+	<string>Nagrywanie &apos;%@&apos;</string>
+	<key>Waiting for the drive...</key>
+	<string>Oczekiwanie na napęd optyczny…</string>
+	<key>Creating image file</key>
+	<string>Tworzenie pliku obrazu</string>
+	<key>Failed to save Burn file</key>
+	<string>Nie udało się zapisać pliku Burn</string>
+	<key>Finished converting %ld files</key>
+	<string>Konwersja %ld plików zakończona</string>
+	<key>Preview</key>
+	<string>Podgląd</string>
+	<key>One incompatible file</key>
+	<string>Jeden niezgodny plik</string>
+	<key>Audio</key>
+	<string>Audio</string>
+	<key>Total size: %@</key>
+	<string>Łączny rozmiar: %@</string>
+	<key>One protected mp4 file</key>
+	<string>Jeden chroniony plik mp4</string>
+	<key>Opening track %ld</key>
+	<string>Otwieranie ścieżki %ld</string>
+	<key>%@ (Couldn&apos;t get attributes)</key>
+	<string>%@ (Nie można pobrać atrybutów)</string>
+	<key>File path: %@</key>
+	<string>Ścieżka pliku: %@</string>
+	<key>%ld files</key>
+	<string>%ld plików</string>
+	<key>Failed to create &apos;%@&apos;</key>
+	<string>Nie udało się utworzyć &apos;%@&apos;</string>
+	<key>Not enough space</key>
+	<string>Brak wystarczającej ilości miejsca</string>
+	<key>Choose a location to save a copy of the disc</key>
+	<string>Wybierz miejsce zapisu kopii płyty</string>
+	<key>Yes</key>
+	<string>Tak</string>
+	<key>Choose a location to save the re-muxed files</key>
+	<string>Wybierz miejsce zapisu plików po ponownym multipleksowaniu</string>
+	<key>%@ (No video)</key>
+	<string>%@ (Brak wideo)</string>
+	<key>Decoding sound: %@</key>
+	<string>Dekodowanie dźwięku: %@</string>
+	<key>UDIF</key>
+	<string>Obraz do odczytu/zapisu</string>
+	<key>UDTO</key>
+	<string>Obraz główny DVD/CD</string>
+	<key>Would you like to convert those files to %@?%@</key>
+	<string>Czy chcesz przekonwertować te pliki do %1$@?%2$@</string>
+	<key>Verifying...</key>
+	<string>Weryfikowanie…</string>
+	<key>Unmount</key>
+	<string>Odmontuj</string>
+	<key>Video</key>
+	<string>Wideo</string>
+	<key>Burn Temporary</key>
+	<string>Tymczasowy plik Burn</string>
+	<key>Choose a location to save the muxed file</key>
+	<string>Wybierz miejsce zapisu pliku po multipleksowaniu</string>
+	<key>Maximum Possible</key>
+	<string>Maksymalna dostępna</string>
+	<key>Failed converting</key>
+	<string>Konwersja nie powiodła się</string>
+	<key>Writing track %ld of %ld (%@)</key>
+	<string>Zapisywanie ścieżki %1$ld z %2$ld (%3$@)</string>
+	<key>Creating: </key>
+	<string>Tworzenie: </string>
+	<key>Burn</key>
+	<string>Burn</string>
+	<key>Authoring DVD...</key>
+	<string>Tworzenie płyty DVD…</string>
+	<key>Can&apos;t overwrite &apos;%@&apos; in &apos;%@&apos;</key>
+	<string>Nie można nadpisać &apos;%1$@&apos; w &apos;%2$@&apos;</string>
+	<key>Burning failed</key>
+	<string>Nagrywanie nie powiodło się</string>
+	<key>Processing: </key>
+	<string>Przetwarzanie: </string>
+	<key>Ready to copy</key>
+	<string>Gotowe do kopiowania</string>
+	<key>Some incompatible files</key>
+	<string>Niektóre pliki są niezgodne</string>
+	<key>Waiting for a disc to be inserted...</key>
+	<string>Oczekiwanie na włożenie płyty…</string>
+	<key>Creating DVD Theme</key>
+	<string>Tworzenie motywu DVD</string>
+	<key>There was a problem erasing the disc</key>
+	<string>Wystąpił problem podczas wymazywania płyty</string>
+	<key>Choose a location to save the %@ files</key>
+	<string>Wybierz miejsce zapisu plików %@</string>
+	<key>Failed to create temporary folder</key>
+	<string>Nie udało się utworzyć folderu tymczasowego</string>
+	<key>Rken</key>
+	<string>Obraz skompresowany</string>
+	<key>UDRW</key>
+	<string>Obraz do odczytu/zapisu</string>
+	<key>%@ (No audio/video)</key>
+	<string>%@ (Brak audio/wideo)</string>
+	<key>Generating DVD folder</key>
+	<string>Generowanie folderu DVD</string>
+	<key>The disc has been succesfully erased</key>
+	<string>Płyta została pomyślnie wymazana</string>
+	<key>%@ (No audio)</key>
+	<string>%@ (Brak audio)</string>
+	<key>Burner</key>
+	<string>Napęd optyczny</string>
+	<key>No disc</key>
+	<string>Brak płyty</string>
+	<key>Open...</key>
+	<string>Otwórz…</string>
+	<key>There was a problem copying the disc</key>
+	<string>Wystąpił problem podczas kopiowania płyty</string>
+	<key>UDCO</key>
+	<string>Obraz skompresowany</string>
+	<key>No discs, try inserting a cd/dvd.</key>
+	<string>Brak płyt — spróbuj włożyć płytę CD/DVD.</string>
+	<key>Scanning for disks...</key>
+	<string>Skanowanie w poszukiwaniu płyt…</string>
+	<key>Choose</key>
+	<string>Wybierz</string>
+	<key>Writing track</key>
+	<string>Zapisywanie ścieżki</string>
+	<key>Encoding: </key>
+	<string>Kodowanie: </string>
+	<key>Track %ld %@</key>
+	<string>Ścieżka %1$ld %2$@</string>
+	<key>These files can&apos;t be converted</key>
+	<string>Tych plików nie można przekonwertować</string>
+	<key>Finished converting 1 file</key>
+	<string>Konwersja 1 pliku zakończona</string>
+	<key>Total time: %@</key>
+	<string>Łączny czas: %@</string>
+	<key>A cue/bin file needs to be burned on a CD</key>
+	<string>Plik cue/bin należy nagrać na płycie CD</string>
+	<key>Format</key>
+	<string>Format</string>
+	<key>Mounting image failed</key>
+	<string>Montowanie obrazu nie powiodło się</string>
+	<key>Failed to eject</key>
+	<string>Nie udało się wysunąć</string>
+	<key>UDxx</key>
+	<string>Element zastępczy UDIF</string>
+	<key>Some protected mp4 files</key>
+	<string>Niektóre chronione pliki mp4</string>
+	<key>Erasing disc</key>
+	<string>Wymazywanie płyty</string>
+	<key>Rdxx</key>
+	<string>Obraz tylko do odczytu</string>
+	<key>There was a problem mounting the image</key>
+	<string>Wystąpił problem podczas montowania obrazu</string>
+	<key>Size</key>
+	<string>Rozmiar</string>
+	<key>Convert</key>
+	<string>Konwertuj</string>
+	<key>Maximum Possible (%.0fx)</key>
+	<string>Maksymalna dostępna (%.0fx)</string>
+	<key>UFBI</key>
+	<string>Całe urządzenie</string>
+	<key>%@ free</key>
+	<string>%@ wolnego</string>
+	<key>Save...</key>
+	<string>Zapisz…</string>
+	<key>SPARSEBUNDLE</key>
+	<string>Obraz w pakiecie rzadkim</string>
+	<key>Erasing failed</key>
+	<string>Wymazywanie nie powiodło się</string>
+	<key>Mounting disk image</key>
+	<string>Montowanie obrazu dysku</string>
+	<key>OK</key>
+	<string>OK</string>
+	<key>Eject</key>
+	<string>Wysuń</string>
+	<key>UDZO</key>
+	<string>Obraz skompresowany</string>
+	<key>Authoring failed</key>
+	<string>Tworzenie płyty nie powiodło się</string>
+	<key>Close</key>
+	<string>Zamknij</string>
+	<key>Ready to erase</key>
+	<string>Gotowe do wymazania</string>
+	<key>Checking files...</key>
+	<string>Sprawdzanie plików…</string>
+	<key>SPARSE</key>
+	<string>Obraz rzadki</string>
+	<key>Opening track</key>
+	<string>Otwieranie ścieżki</string>
+	<key>Burn failed to encode some files</key>
+	<string>Nagrywanie nie powiodło się podczas kodowania niektórych plików</string>
+	<key>DVD-Video</key>
+	<string>DVD-Video</string>
+	<key>General</key>
+	<string>Ogólne</string>
+	<key>Cue file</key>
+	<string>Plik cue</string>
+	<key>Checking file...</key>
+	<string>Sprawdzanie pliku…</string>
+	<key>Image not supported on Panther.
+
+To still use it:
+Mount the image and drop the mounted image in the window.</key>
+	<string>Obraz nie jest obsługiwany w systemie Panther.
+
+Aby nadal go używać:
+Zamontuj obraz i przeciągnij zamontowany obraz do okna.</string>
+	<key>
+(Note: there is a protected mp4 file which can&apos;t be converted)</key>
+	<string>
+(Uwaga: chroniony plik mp4, którego nie można przekonwertować)</string>
+	<key>&apos;%@&apos; was burned succesfully</key>
+	<string>&apos;%@&apos; został pomyślnie nagrany</string>
+	<key>This file can&apos;t be converted</key>
+	<string>Tego pliku nie można przekonwertować</string>
+	<key>No Recorder</key>
+	<string>Brak napędu optycznego</string>
+	<key>Ready to burn</key>
+	<string>Gotowe do nagrania</string>
+	<key>Mount</key>
+	<string>Zamontuj</string>
+	<key>UDRO</key>
+	<string>Obraz tylko do odczytu</string>
+	<key>Can&apos;t create &apos;%@&apos; in &apos;%@&apos;</key>
+	<string>Nie można utworzyć &apos;%1$@&apos; w &apos;%2$@&apos;</string>
+	<key>Cancel</key>
+	<string>Anuluj</string>
+	<key>Closing track %ld of %ld (%@)</key>
+	<string>Zamykanie ścieżki %1$ld z %2$ld (%3$@)</string>
+	<key>Advanced</key>
+	<string>Zaawansowane</string>
+	<key>Could not eject media from the drive</key>
+	<string>Nie można wysunąć nośnika z napędu optycznego</string>
+	<key>Data</key>
+	<string>Dane</string>
+	<key>Choose an image file</key>
+	<string>Wybierz plik obrazu</string>
+	<key>Title Menu</key>
+	<string>Menu tytułu</string>
+	<key>Creating image file &apos;%@&apos;</key>
+	<string>Tworzenie pliku obrazu &apos;%@&apos;</string>
+	<key>Scanning for files and folders</key>
+	<string>Skanowanie w poszukiwaniu plików i folderów</string>
+	<key>Invalid Burn file</key>
+	<string>Nieprawidłowy plik Burn</string>
+	<key>Image created</key>
+	<string>Obraz utworzony</string>
+	<key>Unmount Image</key>
+	<string>Odmontuj obraz</string>
+	<key>Missing files</key>
+	<string>Brakujące pliki</string>
+	<key>DC42</key>
+	<string>Obraz Disk Copy 4.2</string>
+	<key>%@ (Unknown format)</key>
+	<string>%@ (Nieznany format)</string>
+	<key>Failed to copy &apos;%@&apos; to &apos;%@&apos;. %@</key>
+	<string>Nie udało się skopiować &apos;%1$@&apos; do &apos;%2$@&apos;. %3$@</string>
+	<key>UNIV</key>
+	<string>Obraz hybrydowy</string>
+	<key>Failed to delete &apos;%@&apos;.</key>
+	<string>Nie udało się usunąć &apos;%@&apos;.</string>
+	<key>Open</key>
+	<string>Otwórz</string>
+	<key>Failed to write &apos;%@&apos; to &apos;%@&apos;</key>
+	<string>Nie udało się zapisać &apos;%1$@&apos; do &apos;%2$@&apos;</string>
+	<key>Time</key>
+	<string>Czas</string>
+	<key>Closing track (%@)</key>
+	<string>Zamykanie ścieżki (%@)</string>
+	<key>Audio CD</key>
+	<string>Audio CD</string>
+	<key>%@ (Unsupported audio)</key>
+	<string>%@ (Nieobsługiwany dźwięk)</string>
+	<key>To burn a Audio-CD the media should be a CD</key>
+	<string>Aby nagrać płytę Audio-CD, nośnikiem powinna być płyta CD</string>
+	<key>%@ Help</key>
+	<string>Pomoc: %@</string>
+	<key>RdWr</key>
+	<string>Obraz do odczytu/zapisu</string>
+	<key>Untitled Folder</key>
+	<string>Folder bez nazwy</string>
+	<key>Are you sure you want to cancel?</key>
+	<string>Czy na pewno chcesz anulować?</string>
+	<key>Would you like to convert that file to %@?%@</key>
+	<string>Czy chcesz przekonwertować ten plik do %1$@?%2$@</string>
+	<key>Finished erasing</key>
+	<string>Wymazywanie zakończone</string>
+	<key>Only Mode1 and Audio tracks are supported</key>
+	<string>Obsługiwane są tylko ścieżki Mode1 i Audio</string>
+	<key>Chapter Menu</key>
+	<string>Menu rozdziałów</string>
+	<key>Succesfully created a disk image</key>
+	<string>Obraz dysku został pomyślnie utworzony</string>
+	<key>Choose a location to save the image file</key>
+	<string>Wybierz miejsce zapisu pliku obrazu</string>
+	<key>Preparing to encode</key>
+	<string>Przygotowywanie do kodowania</string>
+	<key>No CD</key>
+	<string>Brak płyty CD</string>
+	<key>Toc file</key>
+	<string>Plik TOC</string>
+	<key>Image failed</key>
+	<string>Tworzenie obrazu nie powiodło się</string>
+	<key>ROCo</key>
+	<string>Obraz skompresowany</string>
+	<key>Untitled</key>
+	<string>Bez nazwy</string>
+	<key>Some files are to large</key>
+	<string>Niektóre pliki są zbyt duże</string>
+	<key>There was a problem creating the image</key>
+	<string>Wystąpił problem podczas tworzenia obrazu</string>
+	<key>No</key>
+	<string>Nie</string>
+	<key>Processing: %@ (%li of %li)</key>
+	<string>Przetwarzanie: %1$@ (%2$li z %3$li)</string>
+	<key>Unsupported Image</key>
+	<string>Nieobsługiwany obraz</string>
+	<key>Unknown disk image</key>
+	<string>Nieznany obraz dysku</string>
+	<key>Continue</key>
+	<string>Kontynuuj</string>
+	<key>Writing tracks</key>
+	<string>Zapisywanie ścieżek</string>
+	<key>UDBZ</key>
+	<string>Obraz skompresowany</string>
+	<key>Generating DVD folder: (%.0f%@)</key>
+	<string>Generowanie folderu DVD: (%1$.0f%2$@)</string>
+	<key>UDF / ISO9660 (only)</key>
+	<string>Tylko UDF / ISO9660</string>
+	<key>IPOD</key>
+	<string>Obraz iPoda</string>
+	<key>Still try to burn the disc?</key>
+	<string>Czy nadal próbować nagrać płytę?</string>
+	<key>Encoding file %li of %li to %@</key>
+	<string>Kodowanie pliku %1$i z %2$i do %3$@</string>
+	<key>Preparing...</key>
+	<string>Przygotowywanie…</string>
+	<key>After canceling the disc can&apos;t be used anymore</key>
+	<string>Po anulowaniu nie można już użyć płyty</string>
+	<key>Choose a location to save the burn file</key>
+	<string>Wybierz miejsce zapisu pliku Burn</string>
+	<key>Failed to install theme in the &apos;Application Support&apos; folder</key>
+	<string>Nie udało się zainstalować motywu w folderze &apos;Application Support&apos;</string>
+	<key>menu-help-mail-link</key>
+	<string>mailto:support@kiwifruitware.org?subject=Burn%20Support&amp;body=Burn%20version:%0DmacOS%20version:%0DSteps%20to%20reproduce:%0DScreenshots%20/%20Movies:</string>
+</dict>
+</plist>

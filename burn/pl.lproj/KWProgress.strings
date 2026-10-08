@@ -1,0 +1,9 @@
+
+/* Class = "NSTextFieldCell"; title = "Preparing to encode"; ObjectID = "33"; */
+"33.title" = "Przygotowanie do kodowania";
+
+/* Class = "NSTextFieldCell"; title = "Checking file…"; ObjectID = "34"; */
+"34.title" = "Sprawdzanie pliku…";
+
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "35"; */
+"35.title" = "Anuluj";

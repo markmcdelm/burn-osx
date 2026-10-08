@@ -1,0 +1,10 @@
+/* Basic info */
+NSHumanReadableCopyright = "Kiwi Fruitware 2023";
+CFBundleName = "Burn";
+CFBundleDisplayName = "Burn";
+CFBundleHelpBookName = "Pomoc Burn";
+
+/* File types */
+"Image document" = "Dokument obrazu";
+"Burn document" = "Dokument Burn";
+"Theme document" = "Dokument motywu";

@@ -1,0 +1,27 @@
+
+/* Class = "NSWindow"; title = "Disc Info"; ObjectID = "5"; */
+"5.title" = "Informacje o płycie";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "13"; */
+"13.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Item1"; ObjectID = "14"; */
+"14.title" = "Element 1";
+
+/* Class = "NSMenuItem"; title = "Item2"; ObjectID = "15"; */
+"15.title" = "Element 2";
+
+/* Class = "NSMenuItem"; title = "Item3"; ObjectID = "16"; */
+"16.title" = "Element 3";
+
+/* Class = "NSTextFieldCell"; title = "Free space:"; ObjectID = "28"; */
+"28.title" = "Wolne miejsce:";
+
+/* Class = "NSTextFieldCell"; title = "Writable:"; ObjectID = "32"; */
+"32.title" = "Możliwość zapisu:";
+
+/* Class = "NSTextFieldCell"; title = "Used space:"; ObjectID = "34"; */
+"34.title" = "Zajęte miejsce:";
+
+/* Class = "NSTextFieldCell"; title = "Kind:"; ObjectID = "36"; */
+"36.title" = "Typ:";

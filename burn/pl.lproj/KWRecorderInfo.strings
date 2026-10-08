@@ -1,0 +1,33 @@
+
+/* Class = "NSWindow"; title = "Recorder Info"; ObjectID = "5"; */
+"5.title" = "Informacje o napędzie optycznym";
+
+/* Class = "NSMenu"; title = "Pozostałe widoki"; ObjectID = "12"; */
+"12.title" = "Pozostałe widoki";
+
+/* Class = "NSMenuItem"; title = "Item1"; ObjectID = "13"; */
+"13.title" = "Element1";
+
+/* Class = "NSMenuItem"; title = "Item3"; ObjectID = "14"; */
+"14.title" = "Element3";
+
+/* Class = "NSMenuItem"; title = "Item2"; ObjectID = "15"; */
+"15.title" = "Element2";
+
+/* Class = "NSTextFieldCell"; title = "Connection:"; ObjectID = "36"; */
+"36.title" = "Połączenie:";
+
+/* Class = "NSTextFieldCell"; title = "Writes:"; ObjectID = "38"; */
+"38.title" = "Tryby zapisu:";
+
+/* Class = "NSTextFieldCell"; title = "Product:"; ObjectID = "42"; */
+"42.title" = "Produkt:";
+
+/* Class = "NSTextFieldCell"; title = "Vendor:"; ObjectID = "44"; */
+"44.title" = "Producent:";
+
+/* Class = "NSTextFieldCell"; title = "Cache:"; ObjectID = "46"; */
+"46.title" = "Pamięć podręczna:";
+
+/* Class = "NSTextFieldCell"; title = "Buffer Underrun Prevention:"; ObjectID = "48"; */
+"48.title" = "Ochrona przed opróżnieniem bufora:";
