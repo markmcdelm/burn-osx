@@ -481,6 +481,37 @@
     return succes;
 }
 
+///////////////////////////////
+// Save actions //
+//////////////////////////////
+
+- (void)openBurnDocument:(NSString *)path
+{
+	[super openBurnDocument:path];
+	
+	// TODO: workaround, we need a better way to store all data for Audio CD discs
+	// Currently only the files are stored :(
+	if (selectedTypeIndex == 0)
+	{
+		NSDictionary *previousTableData = [tableData copy];
+		[tableData removeAllObjects];
+		[tableView reloadData];
+		
+		NSMutableArray *paths = [NSMutableArray array];
+		for (NSDictionary *dictionary in previousTableData)
+		{
+			NSString *path = dictionary[@"Path"];
+			if (path != nil)
+			{
+				[paths addObject:path];
+			}
+		}
+		
+		[self checkFiles:paths];
+	}
+}
+
+
 ///////////////////////
 // Tableview actions //
 ///////////////////////
