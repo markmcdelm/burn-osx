@@ -98,6 +98,7 @@
 - (id)myTrackWithBurner:(KWBurner *)burner theme:(NSDictionary *)theme errorString:(NSString **)error;
 
 //Save actions
+- (NSDictionary *)extraData;
 //Open .burn document
 - (void)openBurnDocument:(NSString *)path;
 //Save .burn document

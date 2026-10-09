@@ -400,6 +400,17 @@
     return track;
 }
 
+- (DRTrack *)getAudioTrackWithProperties:(NSDictionary *)properties
+{
+	//Set disc: type 6 = custom audio cd
+    [self setType:6];
+
+    //Create our audio track
+    DRTrack *track = [[DRTrack alloc] initWithProducer:self];
+    [track setProperties:properties];
+    return track;
+}
+
 ////////////////////
 // Stream actions //
 ////////////////////

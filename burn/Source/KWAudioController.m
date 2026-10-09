@@ -484,30 +484,73 @@
 ///////////////////////////////
 // Save actions //
 //////////////////////////////
+///
+
+- (NSDictionary *)extraData
+{
+	NSMutableDictionary *trackProperties = [NSMutableDictionary dictionary];
+	for (NSString *key in [trackDictionary allKeys])
+	{
+		NSMutableDictionary *dictionary = [[(DRTrack *)trackDictionary[key] properties] mutableCopy];
+		
+		// Convert track length to string, since we can't store a DRMSF object in a plist
+		DRMSF *trackLength = dictionary[DRTrackLengthKey];
+		dictionary[DRTrackLengthKey] = [trackLength description];
+	
+		trackProperties[key] = dictionary;
+	}
+
+	return @{
+		@"KWCDTextProperties": [cdtext properties],
+		@"KWCDTextTrackDictionaries": [cdtext trackDictionaries],
+		@"KWTrackDictionaries": trackProperties
+	};
+}
 
 - (void)openBurnDocument:(NSString *)path
 {
 	[super openBurnDocument:path];
 	
-	// TODO: workaround, we need a better way to store all data for Audio CD discs
-	// Currently only the files are stored :(
 	if (selectedTypeIndex == 0)
 	{
-		NSDictionary *previousTableData = [tableData copy];
-		[tableData removeAllObjects];
-		[tableView reloadData];
+		NSDictionary *burnDocument = [NSDictionary dictionaryWithContentsOfFile:path];
+		NSDictionary *savedDictionary = [burnDocument objectForKey:@"KWProperties"];
+		NSDictionary *extraInformation = savedDictionary[@"Extra"];
 		
-		NSMutableArray *paths = [NSMutableArray array];
-		for (NSDictionary *dictionary in previousTableData)
+		if (extraInformation != nil)
 		{
-			NSString *path = dictionary[@"Path"];
-			if (path != nil)
+			cdtext = [DRCDTextBlock cdTextBlockWithLanguage:@"" encoding:DRCDTextEncodingISOLatin1Modified];
+			[cdtext setProperties:extraInformation[@"KWCDTextProperties"]];
+			[cdtext setTrackDictionaries:extraInformation[@"KWCDTextTrackDictionaries"]];
+			
+			for (NSDictionary *trackDictionaryKey in extraInformation[@"KWTrackDictionaries"])
 			{
-				[paths addObject:path];
+				// Convert track length back to original format
+				NSMutableDictionary *properties = [extraInformation[@"KWTrackDictionaries"][trackDictionaryKey] mutableCopy];
+				properties[DRTrackLengthKey] = [DRMSF msfWithString:properties[DRTrackLengthKey]];
+				DRTrack *track = [[KWTrackProducer alloc] getAudioTrackWithProperties:properties];
+				trackDictionary[trackDictionaryKey] = track;
 			}
 		}
-		
-		[self checkFiles:paths];
+		else
+		{
+			// Workaround for older .burn files
+			NSDictionary *previousTableData = [tableData copy];
+			[tableData removeAllObjects];
+			[tableView reloadData];
+			
+			NSMutableArray *paths = [NSMutableArray array];
+			for (NSDictionary *dictionary in previousTableData)
+			{
+				NSString *path = dictionary[@"Path"];
+				if (path != nil)
+				{
+					[paths addObject:path];
+				}
+			}
+			
+			[self checkFiles:paths];
+		}
 	}
 }
 

@@ -62,4 +62,11 @@
  */
 - (DRTrack *)getAudioTrackForPath:(NSString *)path;
 
+/**
+ *  Get an audio track with properties, used for loading burn files
+ *
+ *  @param properties Initial properties
+ */
+- (DRTrack *)getAudioTrackWithProperties:(NSDictionary *)properties;
+
 @end

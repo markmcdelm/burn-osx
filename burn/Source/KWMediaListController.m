@@ -585,10 +585,16 @@
 #pragma mark -
 #pragma mark •• Save actions
 
+- (NSDictionary *)extraData
+{
+	// Override if needed
+	return nil;
+}
+
 //Open .burn document
 - (void)openBurnDocument:(NSString *)path
-{    
-    NSDictionary *burnDocument = [NSDictionary dictionaryWithContentsOfFile:path];
+{
+	NSDictionary *burnDocument = [NSDictionary dictionaryWithContentsOfFile:path];
 
     [tableViewPopup setObjectValue:[burnDocument objectForKey:@"KWSubType"]];
 
@@ -600,20 +606,18 @@
 
     [tableData removeAllObjects];
 
-	    NSInteger i;
-	    for (i=0;i<[savedArray count];i++)
-	    {
-    	    NSDictionary *currentDictionary = [savedArray objectAtIndex:i];
-    	    NSString *path = [currentDictionary objectForKey:@"Path"];
-
-    	    if ([[NSFileManager defaultManager] fileExistsAtPath:path])
-    	    {
-	    	    [rowData addEntriesFromDictionary:currentDictionary];
-	    	    [rowData setObject:[[NSWorkspace sharedWorkspace] iconForFile:path] forKey:@"Icon"];
-	    	    [tableData addObject:[rowData mutableCopy]];
-	    	    [rowData removeAllObjects];
-    	    }
-	    }
+	for (NSDictionary *currentDictionary in savedArray)
+	{
+		NSString *path = [currentDictionary objectForKey:@"Path"];
+		
+		if ([[NSFileManager defaultManager] fileExistsAtPath:path])
+		{
+			[rowData addEntriesFromDictionary:currentDictionary];
+			[rowData setObject:[[NSWorkspace sharedWorkspace] iconForFile:path] forKey:@"Icon"];
+			[tableData addObject:[rowData mutableCopy]];
+			[rowData removeAllObjects];
+		}
+	}
 	    
     [tableView reloadData];
     
@@ -648,14 +652,21 @@
                 [tempArray replaceObjectAtIndex:i withObject:tempDict];
             }
         
-            NSDictionary *burnFileProperties = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:tempArray,[self->nameTextField stringValue], nil] forKeys:[NSArray arrayWithObjects:@"Files",@"Name", nil]];
+            NSMutableDictionary *burnFileProperties = [NSMutableDictionary dictionaryWithObjects:[NSArray arrayWithObjects:tempArray,[self->nameTextField stringValue], nil] forKeys:[NSArray arrayWithObjects:@"Files", @"Name", nil]];
+            NSDictionary *extraData = [self extraData];
+            if (extraData != nil)
+            {
+				burnFileProperties[@"Extra"] = extraData;
+            }
             
             NSInteger type = self->currentType;
             
-                if (self->currentType == 4)
-                type = 2;
+			if (self->currentType == 4)
+			{
+				type = 2;
+			}
             
-            NSDictionary *burnFile = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:[NSNumber numberWithInteger:type],[NSNumber numberWithInteger:[self->tableViewPopup indexOfSelectedItem]],burnFileProperties, nil] forKeys:[NSArray arrayWithObjects:@"KWType",@"KWSubType",@"KWProperties", nil]];
+            NSDictionary *burnFile = [NSDictionary dictionaryWithObjects:[NSArray arrayWithObjects:[NSNumber numberWithInteger:type],[NSNumber numberWithInteger:[self->tableViewPopup indexOfSelectedItem]],burnFileProperties, nil] forKeys:[NSArray arrayWithObjects:@"KWType", @"KWSubType", @"KWProperties", nil]];
             NSString *errorString;
             
             if ([KWCommonMethods writeDictionary:burnFile toFile:[[sheet URL] path] errorString:&errorString])
