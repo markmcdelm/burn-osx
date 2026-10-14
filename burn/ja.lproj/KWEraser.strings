@@ -1,16 +1,16 @@
 // Main Panel
 
 /* Class = "NSTextFieldCell"; title = "Erase Disc In:"; ObjectID = "39"; */
-"39.title" = "ディスク消去場所:";
+"39.title" = "消去するドライブ:";
 
 /* Class = "NSTextFieldCell"; title = "Erase Method:"; ObjectID = "41"; */
-"41.title" = "消去法:";
+"41.title" = "消去方法:";
 
 /* Class = "NSButtonCell"; title = "Quickly"; ObjectID = "17"; */
-"17.title" = "高速消去";
+"17.title" = "素早く";
 
 /* Class = "NSButtonCell"; title = "Completely"; ObjectID = "16"; */
-"16.title" = "完全消去";
+"16.title" = "完全";
 
 /* Class = "NSButtonCell"; title = "Close"; ObjectID = "37"; */
 "37.title" = "閉じる";

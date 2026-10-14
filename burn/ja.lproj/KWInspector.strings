@@ -1,12 +1,12 @@
 //  Inspector window
 
 /* Class = "NSWindow"; title = "Inspector"; ObjectID = "7"; */
-"7.title" = "インスペクター";
+"7.title" = "インスペクタ";
 
 // Empty View
 
 /* Class = "NSTextFieldCell"; title = "No Inspector"; ObjectID = "2292"; */
-"2292.title" = "インスペクターなし";
+"2292.title" = "インスペクタなし";
 
 // Data View
 
@@ -21,13 +21,13 @@
 "49.title" = "名前";
 
 /* Class = "NSTextFieldCell"; title = "Specified:"; ObjectID = "2145"; */
-"2145.title" = "仕様:";
+"2145.title" = "指定:";
 
 /* Class = "NSButtonCell"; title = "Hide Extension"; ObjectID = "2149"; */
-"2149.title" = "拡張子を隠す";
+"2149.title" = "拡張子を非表示";
 
 /* Class = "NSTextFieldCell"; title = "On Disc:"; ObjectID = "2146"; */
-"2146.title" = "ディスク:";
+"2146.title" = "ディスク上の名前:";
 
 
 /* Class = "NSMenuItem"; title = "Dates"; ObjectID = "50"; */
@@ -37,13 +37,13 @@
 "2157.title" = "作成日:";
 
 /* Class = "NSTextFieldCell"; title = "Content Mod Date:"; ObjectID = "2153"; */
-"2153.title" = "内容変更日:";
+"2153.title" = "変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Attribute Mod Date:"; ObjectID = "2150"; */
-"2150.title" = "属性変更日付:";
+"2150.title" = "属性変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Last Accessed Date:"; ObjectID = "2156"; */
-"2156.title" = "最終アクセス日:";
+"2156.title" = "最後に開いた日:";
 
 /* Class = "NSTextFieldCell"; title = "Backup Date:"; ObjectID = "2155"; */
 "2155.title" = "バックアップ日:";
@@ -55,13 +55,13 @@
 "51.title" = "アクセス権";
 
 /* Class = "NSTextFieldCell"; title = "UID:"; ObjectID = "2161"; */
-"2161.title" = "ユーザID:";
+"2161.title" = "UID:";
 
 /* Class = "NSTextFieldCell"; title = "GID:"; ObjectID = "2163"; */
-"2163.title" = "グループID:";
+"2163.title" = "GID:";
 
 /* Class = "NSTextFieldCell"; title = "owner:"; ObjectID = "84"; */
-"84.title" = "オーナー:";
+"84.title" = "所有者:";
 
 /* Class = "NSTextFieldCell"; title = "group:"; ObjectID = "85"; */
 "85.title" = "グループ:";
@@ -73,53 +73,53 @@
 "88.title" = "setgid";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "89"; */
-"89.title" = "読み";
+"89.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "sticky bit"; ObjectID = "90"; */
-"90.title" = "スティッキービット";
+"90.title" = "sticky bit";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "91"; */
-"91.title" = "書き";
+"91.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "92"; */
-"92.title" = "実行";
+"92.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "93"; */
-"93.title" = "読み";
+"93.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "94"; */
-"94.title" = "書き";
+"94.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "95"; */
-"95.title" = "読み";
+"95.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "96"; */
-"96.title" = "書き";
+"96.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "97"; */
-"97.title" = "実行";
+"97.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "98"; */
-"98.title" = "実行";
+"98.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "setuid"; ObjectID = "99"; */
 "99.title" = "setuid";
 
 
 /* Class = "NSMenuItem"; title = "Folder"; ObjectID = "52"; */
-"52.title" = "フォルダー";
+"52.title" = "フォルダ";
 
 /* Class = "NSTextFieldCell"; title = "Classic Options:"; ObjectID = "2180"; */
-"2180.title" = "Classicオプション:";
+"2180.title" = "Classic環境用オプション:";
 
 /* Class = "NSTextFieldCell"; title = "T:"; ObjectID = "2164"; */
 "2164.title" = "T:";
 
 /* Class = "NSTextFieldCell"; title = "View Type:"; ObjectID = "2168"; */
-"2168.title" = "ビューのタイプ:";
+"2168.title" = "表示形式:";
 
 /* Class = "NSTextFieldCell"; title = "Bounds:"; ObjectID = "2169"; */
-"2169.title" = "上下限:";
+"2169.title" = "表示範囲:";
 
 /* Class = "NSTextFieldCell"; title = "Scroll position:"; ObjectID = "2171"; */
 "2171.title" = "スクロール位置:";
@@ -144,7 +144,7 @@
 "502.title" = "ファイル";
 
 /* Class = "NSTextFieldCell"; title = "Classic Options:"; ObjectID = "2196"; */
-"2196.title" = "Classicオプション:";
+"2196.title" = "Classic環境用オプション:";
 
 /* Class = "NSTextFieldCell"; title = "Icon Position:"; ObjectID = "2183"; */
 "2183.title" = "アイコンの位置:";
@@ -159,7 +159,7 @@
 "2188.title" = "テキストエンコーディングのヒント:";
 
 /* Class = "NSTextFieldCell"; title = "Creator:"; ObjectID = "2191"; */
-"2191.title" = "創作者:";
+"2191.title" = "作成者:";
 
 /* Class = "NSTextFieldCell"; title = "Type:"; ObjectID = "2193"; */
 "2193.title" = "タイプ:";
@@ -173,29 +173,29 @@
 "173.label" = "ISO";
 
 /* Class = "NSButtonCell"; title = "Include in ISO 9960 Filesystem"; ObjectID = "2198"; */
-"2198.title" = "ISO 9660ファイルシステムに含める";
+"2198.title" = "ISO 9960ファイルシステムに含まれる";
 
 
 /* Class = "NSMenuItem"; title = "Names"; ObjectID = "183"; */
 "183.title" = "名前";
 
 /* Class = "NSTextFieldCell"; title = "ISO Level 1:"; ObjectID = "2224"; */
-"2224.title" = "ISO レベル 1:";
+"2224.title" = "ISOレベル1:";
 
 /* Class = "NSTextFieldCell"; title = "Specified:"; ObjectID = "2225"; */
-"2225.title" = "仕様:";
+"2225.title" = "指定:";
 
 /* Class = "NSTextFieldCell"; title = "ISO Level 2:"; ObjectID = "2226"; */
-"2226.title" = "ISO レベル 2:";
+"2226.title" = "ISOレベル2:";
 
 /* Class = "NSTextFieldCell"; title = "On Disc:"; ObjectID = "2227"; */
-"2227.title" = "ディスク:";
+"2227.title" = "ディスク上の名前:";
 
 /* Class = "NSTextFieldCell"; title = "Specified:"; ObjectID = "2229"; */
-"2229.title" = "仕様:";
+"2229.title" = "指定:";
 
 /* Class = "NSTextFieldCell"; title = "On Disc:"; ObjectID = "2232"; */
-"2232.title" = "ディスク:";
+"2232.title" = "ディスク上の名前:";
 
 
 /* Class = "NSMenuItem"; title = "Dates"; ObjectID = "184"; */
@@ -205,13 +205,13 @@
 "2213.title" = "作成日:";
 
 /* Class = "NSTextFieldCell"; title = "Content Mod Date:"; ObjectID = "2203"; */
-"2203.title" = "内容変更日:";
+"2203.title" = "変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Attribute Mod Date:"; ObjectID = "2202"; */
-"2202.title" = "属性変更日付:";
+"2202.title" = "属性変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Last Accessed Date:"; ObjectID = "2207"; */
-"2207.title" = "最終アクセス日:";
+"2207.title" = "最後に開いた日:";
 
 /* Class = "NSTextFieldCell"; title = "Backup Date:"; ObjectID = "2206"; */
 "2206.title" = "バックアップ日:";
@@ -223,20 +223,20 @@
 "2211.title" = "有効期限:";
 
 /* Class = "NSTextFieldCell"; title = "Recording Date:"; ObjectID = "2201"; */
-"2201.title" = "収録日:";
+"2201.title" = "記録日:";
 
 
 /* Class = "NSMenuItem"; title = "Permissions"; ObjectID = "185"; */
 "185.title" = "アクセス権";
 
 /* Class = "NSTextFieldCell"; title = "UID:"; ObjectID = "2216"; */
-"2216.title" = "ユーザID:";
+"2216.title" = "UID:";
 
 /* Class = "NSTextFieldCell"; title = "GID:"; ObjectID = "2218"; */
-"2218.title" = "グループID:";
+"2218.title" = "GID:";
 
 /* Class = "NSTextFieldCell"; title = "owner:"; ObjectID = "220"; */
-"220.title" = "オーナー:";
+"220.title" = "所有者:";
 
 /* Class = "NSTextFieldCell"; title = "group:"; ObjectID = "221"; */
 "221.title" = "グループ:";
@@ -245,28 +245,28 @@
 "222.title" = "その他:";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "229"; */
-"229.title" = "書き";
+"229.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "230"; */
-"230.title" = "実行";
+"230.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "231"; */
-"231.title" = "読み";
+"231.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "232"; */
-"232.title" = "書き";
+"232.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "233"; */
-"233.title" = "実行";
+"233.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "234"; */
-"234.title" = "読み";
+"234.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "235"; */
-"235.title" = "書き";
+"235.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "236"; */
-"236.title" = "実行";
+"236.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "setuid"; ObjectID = "237"; */
 "237.title" = "setuid";
@@ -275,17 +275,17 @@
 "238.title" = "setgid";
 
 /* Class = "NSButtonCell"; title = "sticky bit"; ObjectID = "239"; */
-"239.title" = "スティッキービット";
+"239.title" = "sticky bit";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "240"; */
-"240.title" = "読み";
+"240.title" = "読み出しのみ";
 
 
 /* Class = "NSMenuItem"; title = "Item"; ObjectID = "186"; */
-"186.title" = "アイテム";
+"186.title" = "項目";
 
 /* Class = "NSButtonCell"; title = "Make Item Invisible"; ObjectID = "2220"; */
-"2220.title" = "項目を見えなくする";
+"2220.title" = "項目を不可視にする";
 
 /* Class = "NSTextFieldCell"; title = "Version Number:"; ObjectID = "2221"; */
 "2221.title" = "バージョン番号:";
@@ -303,10 +303,10 @@
 "275.title" = "名前";
 
 /* Class = "NSTextFieldCell"; title = "Specified:"; ObjectID = "2244"; */
-"2244.title" = "仕様:";
+"2244.title" = "指定:";
 
 /* Class = "NSTextFieldCell"; title = "On Disc:"; ObjectID = "2245"; */
-"2245.title" = "ディスク:";
+"2245.title" = "ディスク上の名前:";
 
 
 /* Class = "NSMenuItem"; title = "Dates"; ObjectID = "276"; */
@@ -316,13 +316,13 @@
 "2257.title" = "作成日:";
 
 /* Class = "NSTextFieldCell"; title = "Content Mod Date:"; ObjectID = "2248"; */
-"2248.title" = "内容変更日:";
+"2248.title" = "変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Attribute Mod Date:"; ObjectID = "2246"; */
-"2246.title" = "属性変更日付:";
+"2246.title" = "属性変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Last Accessed Date:"; ObjectID = "2253"; */
-"2253.title" = "最終アクセス日:";
+"2253.title" = "最後に開いた日:";
 
 /* Class = "NSTextFieldCell"; title = "Backup Date:"; ObjectID = "2251"; */
 "2251.title" = "バックアップ日:";
@@ -334,26 +334,26 @@
 "2258.title" = "有効期限:";
 
 /* Class = "NSTextFieldCell"; title = "Recording Date:"; ObjectID = "2249"; */
-"2249.title" = "収録日:";
+"2249.title" = "記録日:";
 
 
 /* Class = "NSMenuItem"; title = "Permissions"; ObjectID = "277"; */
 "277.title" = "アクセス権";
 
 /* Class = "NSTextFieldCell"; title = "GID:"; ObjectID = "2238"; */
-"2238.title" = "グループID:";
+"2238.title" = "GID:";
 
 /* Class = "NSTextFieldCell"; title = "UID:"; ObjectID = "2240"; */
-"2240.title" = "ユーザID:";
+"2240.title" = "UID:";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "299"; */
-"299.title" = "読み";
+"299.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "300"; */
-"300.title" = "書き";
+"300.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "301"; */
-"301.title" = "実行";
+"301.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "setuid"; ObjectID = "302"; */
 "302.title" = "setuid";
@@ -362,28 +362,28 @@
 "303.title" = "setgid";
 
 /* Class = "NSButtonCell"; title = "sticky bit"; ObjectID = "304"; */
-"304.title" = "スティッキービット";
+"304.title" = "sticky bit";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "305"; */
-"305.title" = "読み";
+"305.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "306"; */
-"306.title" = "書き";
+"306.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "307"; */
-"307.title" = "実行";
+"307.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "308"; */
-"308.title" = "読み";
+"308.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "309"; */
-"309.title" = "書き";
+"309.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "310"; */
-"310.title" = "実行";
+"310.title" = "実行可能";
 
 /* Class = "NSTextFieldCell"; title = "owner:"; ObjectID = "312"; */
-"312.title" = "オーナー:";
+"312.title" = "所有者:";
 
 /* Class = "NSTextFieldCell"; title = "group:"; ObjectID = "313"; */
 "313.title" = "グループ:";
@@ -393,10 +393,10 @@
 
 
 /* Class = "NSMenuItem"; title = "Item"; ObjectID = "278"; */
-"278.title" = "アイテム";
+"278.title" = "項目";
 
 /* Class = "NSButtonCell"; title = "Make Item Invisible"; ObjectID = "2235"; */
-"2235.title" = "項目を見えなくする";
+"2235.title" = "項目を不可視にする";
 
 /* Class = "NSTextFieldCell"; title = "Version Number:"; ObjectID = "2236"; */
 "2236.title" = "バージョン番号:";
@@ -414,10 +414,10 @@
 "727.title" = "名前";
 
 /* Class = "NSTextFieldCell"; title = "On Disc:"; ObjectID = "2283"; */
-"2283.title" = "ディスク:";
+"2283.title" = "ディスク上の名前:";
 
 /* Class = "NSTextFieldCell"; title = "Specified:"; ObjectID = "2286"; */
-"2286.title" = "仕様:";
+"2286.title" = "指定:";
 
 
 /* Class = "NSMenuItem"; title = "Dates"; ObjectID = "728"; */
@@ -427,13 +427,13 @@
 "2278.title" = "作成日:";
 
 /* Class = "NSTextFieldCell"; title = "Content Mod Date:"; ObjectID = "2271"; */
-"2271.title" = "内容変更日:";
+"2271.title" = "変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Attribute Mod Date:"; ObjectID = "2269"; */
-"2269.title" = "属性変更日付:";
+"2269.title" = "属性変更日:";
 
 /* Class = "NSTextFieldCell"; title = "Last Accessed Date:"; ObjectID = "2275"; */
-"2275.title" = "最終アクセス日:";
+"2275.title" = "最後に開いた日:";
 
 /* Class = "NSTextFieldCell"; title = "Backup Date:"; ObjectID = "2273"; */
 "2273.title" = "バックアップ日:";
@@ -445,56 +445,56 @@
 "2276.title" = "有効期限:";
 
 /* Class = "NSTextFieldCell"; title = "Recording Date:"; ObjectID = "2267"; */
-"2267.title" = "収録日:";
+"2267.title" = "記録日:";
 
 
 /* Class = "NSMenuItem"; title = "Permissions"; ObjectID = "729"; */
 "729.title" = "アクセス権";
 
 /* Class = "NSTextFieldCell"; title = "UID:"; ObjectID = "2264"; */
-"2264.title" = "ユーザID:";
+"2264.title" = "UID:";
 
 /* Class = "NSTextFieldCell"; title = "GID:"; ObjectID = "2266"; */
-"2266.title" = "グループID:";
+"2266.title" = "GID:";
 
 /* Class = "NSButtonCell"; title = "sticky bit"; ObjectID = "737"; */
-"737.title" = "スティッキービット";
+"737.title" = "sticky bit";
 
 /* Class = "NSButtonCell"; title = "setgid"; ObjectID = "738"; */
 "738.title" = "setgid";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "739"; */
-"739.title" = "読み";
+"739.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "740"; */
-"740.title" = "書き";
+"740.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "741"; */
-"741.title" = "実行";
+"741.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "742"; */
-"742.title" = "読み";
+"742.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "743"; */
-"743.title" = "書き";
+"743.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "744"; */
-"744.title" = "実行";
+"744.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "745"; */
-"745.title" = "読み";
+"745.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "746"; */
-"746.title" = "書き";
+"746.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "747"; */
-"747.title" = "実行";
+"747.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "setuid"; ObjectID = "748"; */
 "748.title" = "setuid";
 
 /* Class = "NSTextFieldCell"; title = "owner:"; ObjectID = "751"; */
-"751.title" = "オーナー:";
+"751.title" = "所有者:";
 
 /* Class = "NSTextFieldCell"; title = "group:"; ObjectID = "752"; */
 "752.title" = "グループ:";
@@ -504,10 +504,10 @@
 
 
 /* Class = "NSMenuItem"; title = "Item"; ObjectID = "730"; */
-"730.title" = "アイテム";
+"730.title" = "項目";
 
 /* Class = "NSButtonCell"; title = "Make Item Invisible"; ObjectID = "2287"; */
-"2287.title" = "項目を見えなくする";
+"2287.title" = "項目を不可視にする";
 
 
 // Data disc view
@@ -519,7 +519,7 @@
 "2404.title" = "ボリューム名:";
 
 /* Class = "NSTextFieldCell"; title = "Checked Date:"; ObjectID = "2402"; */
-"2402.title" = "チェックされた日:";
+"2402.title" = "確認日:";
 
 
 /* Class = "NSTabViewItem"; label = "Icon"; ObjectID = "1880"; */
@@ -557,10 +557,10 @@
 "2417.title" = "スクロール位置:";
 
 /* Class = "NSTextFieldCell"; title = "Bounds:"; ObjectID = "2419"; */
-"2419.title" = "上下限:";
+"2419.title" = "表示範囲:";
 
 /* Class = "NSTextFieldCell"; title = "View Type:"; ObjectID = "2420"; */
-"2420.title" = "ビューのタイプ:";
+"2420.title" = "表示形式:";
 
 /* Class = "NSTextFieldCell"; title = "T:"; ObjectID = "2424"; */
 "2424.title" = "T:";
@@ -574,22 +574,22 @@
 "2441.title" = "ボリューム名:";
 
 /* Class = "NSButtonCell"; title = "Include Macintosh Extensions"; ObjectID = "2438"; */
-"2438.title" = "Macintosh拡張を含む";
+"2438.title" = "Macintoshの拡張規格を含める";
 
 /* Class = "NSButtonCell"; title = "Include Rock Ridge Extensions"; ObjectID = "2436"; */
-"2436.title" = "Rock Ridge拡張を含む";
+"2436.title" = "Rock Ridge拡張規格を含める";
 
 /* Class = "NSTextFieldCell"; title = "ISO Level:"; ObjectID = "2433"; */
-"2433.title" = "ISO レベル:";
+"2433.title" = "ISOレベル:";
 
 /* Class = "NSMenuItem"; title = "Level 1"; ObjectID = "1259"; */
-"1259.title" = "レベル 1";
+"1259.title" = "レベル1";
 
 /* Class = "NSMenuItem"; title = "Level 2"; ObjectID = "1260"; */
-"1260.title" = "レベル 2";
+"1260.title" = "レベル2";
 
 /* Class = "NSTextFieldCell"; title = "Volume Set:"; ObjectID = "2443"; */
-"2443.title" = "ボリューム・セット:";
+"2443.title" = "ボリュームセット:";
 
 /* Class = "NSTextFieldCell"; title = "Publisher:"; ObjectID = "2445"; */
 "2445.title" = "発行者:";
@@ -610,22 +610,22 @@
 "2455.title" = "発効日:";
 
 /* Class = "NSTextFieldCell"; title = "Copyright File:"; ObjectID = "2457"; */
-"2457.title" = "著作権ファイル:";
+"2457.title" = "著作権情報ファイル:";
 
 /* Class = "NSButtonCell"; title = "Choose…"; ObjectID = "2434"; */
-"2434.title" = "選択...";
+"2434.title" = "Choose…";
 
 /* Class = "NSTextFieldCell"; title = "Bibliographic File:"; ObjectID = "2459"; */
-"2459.title" = "目録ファイル:";
+"2459.title" = "書誌情報ファイル:";
 
 /* Class = "NSButtonCell"; title = "Choose…"; ObjectID = "2435"; */
-"2435.title" = "選択...";
+"2435.title" = "選択…";
 
 /* Class = "NSTextFieldCell"; title = "Abstract File:"; ObjectID = "2461"; */
-"2461.title" = "抽象的なファイル:";
+"2461.title" = "要約ファイル:";
 
 /* Class = "NSButtonCell"; title = "Choose…"; ObjectID = "2437"; */
-"2437.title" = "選択...";
+"2437.title" = "選択…";
 
 
 
@@ -644,7 +644,7 @@
 "2465.title" = "ボリューム名:";
 
 /* Class = "NSTextFieldCell"; title = "UDF version:"; ObjectID = "2462"; */
-"2462.title" = "UDFのバージョン:";
+"2462.title" = "UDFバージョン:";
 
 /* Class = "NSMenuItem"; title = "1.02"; ObjectID = "1347"; */
 "1347.title" = "1.02";
@@ -662,33 +662,33 @@
 "2471.title" = "アプリケーション識別子:";
 
 /* Class = "NSTextFieldCell"; title = "Primary Descriptor:"; ObjectID = "2473"; */
-"2473.title" = "第一の記述子:";
+"2473.title" = "主記述子:";
 
 /* Class = "NSTextFieldCell"; title = "Sequence Number:"; ObjectID = "2475"; */
-"2475.title" = "一連番号:";
+"2475.title" = "Sセット内連番:";
 
 /* Class = "NSTextFieldCell"; title = "Maximum Number:"; ObjectID = "2477"; */
-"2477.title" = "最大数:";
+"2477.title" = "最大枚数:";
 
 /* Class = "NSTextFieldCell"; title = "Interchange Level:"; ObjectID = "2479"; */
-"2479.title" = "置き換えレベル:";
+"2479.title" = "交換レベル:";
 
 /* Class = "NSTextFieldCell"; title = "Maximum Level:"; ObjectID = "2481"; */
 "2481.title" = "最大レベル:";
 
 /* Class = "NSTextFieldCell"; title = "Application Suffix:"; ObjectID = "2483"; */
-"2483.title" = "アプリケーション接尾語:";
+"2483.title" = "アプリケーションサフィックス:";
 
 /* Class = "NSTextFieldCell"; title = "Implementation Use:"; ObjectID = "2485"; */
-"2485.title" = "実装使用:";
+"2485.title" = "実装定義（固有データ領域）:";
 
 
 
 /* Class = "NSTabViewItem"; label = "All"; ObjectID = "1233"; */
-"1233.label" = "総て";
+"1233.label" = "すべて";
 
 /* Class = "NSTextFieldCell"; title = "Default Date:"; ObjectID = "2428"; */
-"2428.title" = "デフォルト日付:";
+"2428.title" = "デフォルトの日付:";
 
 /* Class = "NSTextFieldCell"; title = "Creation Date:"; ObjectID = "2430"; */
 "2430.title" = "作成日:";
@@ -697,16 +697,16 @@
 "2432.title" = "変更日:";
 
 /* Class = "NSTextFieldCell"; title = "UID:"; ObjectID = "2295"; */
-"2295.title" = "ユーザID:";
+"2295.title" = "UID:";
 
 /* Class = "NSTextFieldCell"; title = "GID:"; ObjectID = "2297"; */
-"2297.title" = "グループID:";
+"2297.title" = "GID:";
 
 /* Class = "NSButtonCell"; title = "setgid"; ObjectID = "1540"; */
 "1540.title" = "setgid";
 
 /* Class = "NSTextFieldCell"; title = "owner:"; ObjectID = "1542"; */
-"1542.title" = "オーナー:";
+"1542.title" = "所有者:";
 
 /* Class = "NSTextFieldCell"; title = "group:"; ObjectID = "1543"; */
 "1543.title" = "グループ:";
@@ -715,37 +715,37 @@
 "1544.title" = "その他:";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "1529"; */
-"1529.title" = "読み";
+"1529.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "1530"; */
-"1530.title" = "書き";
+"1530.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "1531"; */
-"1531.title" = "実行";
+"1531.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "1532"; */
-"1532.title" = "読み";
+"1532.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "1533"; */
-"1533.title" = "書き";
+"1533.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "1534"; */
-"1534.title" = "実行";
+"1534.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "read"; ObjectID = "1535"; */
-"1535.title" = "読み";
+"1535.title" = "読み出しのみ";
 
 /* Class = "NSButtonCell"; title = "write"; ObjectID = "1536"; */
-"1536.title" = "書き";
+"1536.title" = "読み/書き";
 
 /* Class = "NSButtonCell"; title = "execute"; ObjectID = "1537"; */
-"1537.title" = "実行";
+"1537.title" = "実行可能";
 
 /* Class = "NSButtonCell"; title = "setuid"; ObjectID = "1538"; */
 "1538.title" = "setuid";
 
 /* Class = "NSButtonCell"; title = "sticky bit"; ObjectID = "1539"; */
-"1539.title" = "スティッキービット";
+"1539.title" = "sticky bit";
 
 /* Class = "NSButtonCell"; title = "setuid"; ObjectID = "2487"; */
 "2487.title" = "setuid";
@@ -766,40 +766,40 @@
 // Audio View
 
 /* Class = "NSTextFieldCell"; title = "CD-Text for Track:"; ObjectID = "2326"; */
-"2326.title" = "CDテキストクラック:";
+"2326.title" = "トラックのCD-Text:";
 
 /* Class = "NSTextFieldCell"; title = "Title:"; ObjectID = "2302"; */
 "2302.title" = "タイトル:";
 
 /* Class = "NSTextFieldCell"; title = "Performer:"; ObjectID = "2306"; */
-"2306.title" = "出演者:";
+"2306.title" = "パフォーマー:";
 
 /* Class = "NSTextFieldCell"; title = "Composer:"; ObjectID = "2315"; */
-"2315.title" = "作曲家:";
+"2315.title" = "作曲者:";
 
 /* Class = "NSTextFieldCell"; title = "Songwriter:"; ObjectID = "2308"; */
-"2308.title" = "作詞家:";
+"2308.title" = "作詞者:";
 
 /* Class = "NSTextFieldCell"; title = "Arranger:"; ObjectID = "2304"; */
 "2304.title" = "編曲者:";
 
 /* Class = "NSTextFieldCell"; title = "Message / Notes:"; ObjectID = "2303"; */
-"2303.title" = "メッセージ/備考:";
+"2303.title" = "メッセージ/メモ:";
 
 /* Class = "NSTextFieldCell"; title = "Private Use:"; ObjectID = "2312"; */
-"2312.title" = "私用:";
+"2312.title" = "独自利用領域:";
 
 /* Class = "NSTextFieldCell"; title = "Features:"; ObjectID = "2327"; */
-"2327.title" = "特徴:";
+"2327.title" = "対応機能:";
 
 /* Class = "NSTextFieldCell"; title = "Gap before track:"; ObjectID = "2320"; */
-"2320.title" = "トラックの前のギャップ:";
+"2320.title" = "トラック前のギャップ:";
 
 /* Class = "NSTextFieldCell"; title = "seconds"; ObjectID = "2318"; */
 "2318.title" = "秒";
 
 /* Class = "NSButtonCell"; title = "Pre-emphasis of 50/15µs"; ObjectID = "2316"; */
-"2316.title" = "50/15µsのプリエンファシス";
+"2316.title" = "リエンファシス（50/15µs）";
 
 /* Class = "NSTextFieldCell"; title = "ISRC:"; ObjectID = "2329"; */
 "2329.title" = "ISRC:";
@@ -808,43 +808,43 @@
 "2328.title" = "無効";
 
 /* Class = "NSButtonCell"; title = "Also include in CD-Text"; ObjectID = "2322"; */
-"2322.title" = "CDテキストに含めることも";
+"2322.title" = "CD-Textにも含める";
 
 /* Class = "NSButtonCell"; title = "Index points"; ObjectID = "2319"; */
-"2319.title" = "インデックス・ポイント";
+"2319.title" = "インデックスポイント";
 
 
 // Audio Disc View
 
 /* Class = "NSTextFieldCell"; title = "CD-Text for Disc:"; ObjectID = "2354"; */
-"2354.title" = "CDテキスト:";
+"2354.title" = "ディスクのCD-Text:";
 
 /* Class = "NSTextFieldCell"; title = "Title:"; ObjectID = "2345"; */
 "2345.title" = "タイトル:";
 
 /* Class = "NSTextFieldCell"; title = "Performer:"; ObjectID = "2332"; */
-"2332.title" = "出演者:";
+"2332.title" = "パフォーマー:";
 
 /* Class = "NSTextFieldCell"; title = "Composer:"; ObjectID = "2344"; */
-"2344.title" = "作曲家:";
+"2344.title" = "作曲者:";
 
 /* Class = "NSTextFieldCell"; title = "Songwriter:"; ObjectID = "2340"; */
-"2340.title" = "作詞家:";
+"2340.title" = "作詞者:";
 
 /* Class = "NSTextFieldCell"; title = "Arranger:"; ObjectID = "2342"; */
 "2342.title" = "編曲者:";
 
 /* Class = "NSTextFieldCell"; title = "Message / Notes:"; ObjectID = "2337"; */
-"2337.title" = "メッセージ/備考:";
+"2337.title" = "メッセージ/メモ:";
 
 /* Class = "NSTextFieldCell"; title = "Disc Ident:"; ObjectID = "2336"; */
-"2336.title" = "ディスク識別:";
+"2336.title" = "ディスク識別子:";
 
 /* Class = "NSTextFieldCell"; title = "Genre Code:"; ObjectID = "2343"; */
 "2343.title" = "ジャンルコード:";
 
 /* Class = "NSMenuItem"; title = "Other..."; ObjectID = "1613"; */
-"1613.title" = "その他...";
+"1613.title" = "その他…";
 
 /* Class = "NSMenuItem"; title = "Rock"; ObjectID = "1614"; */
 "1614.title" = "ロック";
@@ -853,10 +853,10 @@
 "1615.title" = "ヒップホップ";
 
 /* Class = "NSTextFieldCell"; title = "Genre Name:"; ObjectID = "2331"; */
-"2331.title" = "ジャンル:";
+"2331.title" = "ジャンル名:";
 
 /* Class = "NSTextFieldCell"; title = "Private Use:"; ObjectID = "2348"; */
-"2348.title" = "私用:";
+"2348.title" = "独自利用領域:";
 
 /* Class = "NSTextFieldCell"; title = "MCN:"; ObjectID = "2355"; */
 "2355.title" = "MCN:";
@@ -874,7 +874,7 @@
 "2372.title" = "アーティスト:";
 
 /* Class = "NSTextFieldCell"; title = "Composer:"; ObjectID = "2376"; */
-"2376.title" = "作曲家:";
+"2376.title" = "作曲者:";
 
 /* Class = "NSTextFieldCell"; title = "Album:"; ObjectID = "2373"; */
 "2373.title" = "アルバム:";
@@ -889,16 +889,16 @@
 "2381.title" = "トラック番号:";
 
 /* Class = "NSTextFieldCell"; title = "of"; ObjectID = "2383"; */
-"2383.title" = "の";
+"2383.title" = "/";
 
 /* Class = "NSTextFieldCell"; title = "Disc Number:"; ObjectID = "2380"; */
 "2380.title" = "ディスク番号:";
 
 /* Class = "NSTextFieldCell"; title = "of"; ObjectID = "2386"; */
-"2386.title" = "の";
+"2386.title" = "/";
 
 /* Class = "NSTextFieldCell"; title = "Message / Notes:"; ObjectID = "2375"; */
-"2375.title" = "メッセージ/備考:";
+"2375.title" = "メッセージ/メモ:";
 
 
 /* Class = "NSTabViewItem"; label = "Artwork"; ObjectID = "1741"; */
@@ -917,16 +917,16 @@
 "2363.title" = "<";
 
 /* Class = "NSTextFieldCell"; title = "0 of 0"; ObjectID = "2364"; */
-"2364.title" = "0 of 0";
+"2364.title" = "0 / 0";
 
 
 // Video DVD View
 
 /* Class = "NSTextFieldCell"; title = "Chapters:"; ObjectID = "2390"; */
-"2390.title" = "見出し:";
+"2390.title" = "チャプタ:";
 
 /* Class = "NSTableColumn"; headerCell.title = "Time"; ObjectID = "1833"; */
-"1833.headerCell.title" = "時刻";
+"1833.headerCell.title" = "時間";
 
 /* Class = "NSTableColumn"; headerCell.title = "Title"; ObjectID = "1834"; */
 "1834.headerCell.title" = "タイトル";

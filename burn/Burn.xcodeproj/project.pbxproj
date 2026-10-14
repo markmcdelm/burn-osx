@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 45;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -440,6 +440,19 @@
 		FEAA06A025B4623C009ABA30 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		FEAA06A125B46250009ABA30 /* fr */ = {isa = PBXFileReference; lastKnownFileType = image.icns; name = fr; path = "fr.lproj/Copy document.icns"; sourceTree = "<group>"; };
 		FEAA06A325B4627B009ABA30 /* fr */ = {isa = PBXFileReference; lastKnownFileType = image.icns; name = fr; path = "fr.lproj/Theme document.icns"; sourceTree = "<group>"; };
+		FEB58598307E48530053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWInspector.strings; sourceTree = "<group>"; };
+		FEB58599307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/MainMenu.strings; sourceTree = "<group>"; };
+		FEB5859A307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWPreferences.strings; sourceTree = "<group>"; };
+		FEB5859B307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWProgress.strings; sourceTree = "<group>"; };
+		FEB5859C307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWBurner.strings; sourceTree = "<group>"; };
+		FEB5859D307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWEraser.strings; sourceTree = "<group>"; };
+		FEB5859E307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWEjecter.strings; sourceTree = "<group>"; };
+		FEB5859F307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWDiscScanner.strings; sourceTree = "<group>"; };
+		FEB585A0307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWRecorderInfo.strings; sourceTree = "<group>"; };
+		FEB585A1307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/KWDiscInfo.strings; sourceTree = "<group>"; };
+		FEB585A2307E48540053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = image.icns; name = ja; path = "ja.lproj/Burn document.icns"; sourceTree = "<group>"; };
+		FEB585A4307E48C30053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FEB585A5307E48CB0053DD21 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		FEC9BB7822C78CBF00A17077 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/KWInspector.xib; sourceTree = "<group>"; };
 		FEC9BB7922C78CBF00A17077 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/KWEraser.xib; sourceTree = "<group>"; };
 		FEC9BB7A22C78CBF00A17077 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/KWDiscInfo.xib; sourceTree = "<group>"; };
@@ -1263,6 +1276,7 @@
 				"zh-Hant",
 				fr,
 				pl,
+				ja,
 			);
 			mainGroup = 2A37F4AAFDCFA73011CA2CEA /* Burn */;
 			projectDirPath = "";
@@ -1480,6 +1494,7 @@
 				FE31512122CB852D00692452 /* zh-Hant */,
 				FEAA06A025B4623C009ABA30 /* fr */,
 				F8BFB33F302507C30004AD21 /* pl */,
+				FEB585A5307E48CB0053DD21 /* ja */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";
@@ -1506,6 +1521,7 @@
 				FED7357322C0132700397ABF /* nl */,
 				FE05CF52231F91C200D8C1E7 /* Base */,
 				F8BFB33A302507C30004AD21 /* pl */,
+				FEB585A2307E48540053DD21 /* ja */,
 			);
 			name = "Burn document.icns";
 			sourceTree = "<group>";
@@ -1576,6 +1592,7 @@
 				FE71452C22D249F000D58FA1 /* nl */,
 				FEAA069225B45CB1009ABA30 /* fr */,
 				F8BFB330302507C20004AD21 /* pl */,
+				FEB58598307E48530053DD21 /* ja */,
 			);
 			name = KWInspector.xib;
 			sourceTree = "<group>";
@@ -1595,6 +1612,7 @@
 				FE71454622D2A19600D58FA1 /* nl */,
 				FEAA069625B45CB2009ABA30 /* fr */,
 				F8BFB334302507C30004AD21 /* pl */,
+				FEB5859C307E48540053DD21 /* ja */,
 			);
 			name = KWBurner.xib;
 			sourceTree = "<group>";
@@ -1614,6 +1632,7 @@
 				FE7145B022D2AE0700D58FA1 /* nl */,
 				FEAA069725B45CB2009ABA30 /* fr */,
 				F8BFB335302507C30004AD21 /* pl */,
+				FEB5859D307E48540053DD21 /* ja */,
 			);
 			name = KWEraser.xib;
 			sourceTree = "<group>";
@@ -1633,6 +1652,7 @@
 				FE31513D22CB85E800692452 /* pt-BR */,
 				FEAA069525B45CB2009ABA30 /* fr */,
 				F8BFB333302507C20004AD21 /* pl */,
+				FEB5859B307E48540053DD21 /* ja */,
 			);
 			name = KWProgress.xib;
 			sourceTree = "<group>";
@@ -1652,6 +1672,7 @@
 				FE71457A22D2AA6800D58FA1 /* nl */,
 				FEAA069925B45CB2009ABA30 /* fr */,
 				F8BFB337302507C30004AD21 /* pl */,
+				FEB5859F307E48540053DD21 /* ja */,
 			);
 			name = KWDiscScanner.xib;
 			sourceTree = "<group>";
@@ -1671,6 +1692,7 @@
 				FE71456022D2A7B900D58FA1 /* nl */,
 				FEAA069B25B45CB2009ABA30 /* fr */,
 				F8BFB339302507C30004AD21 /* pl */,
+				FEB585A1307E48540053DD21 /* ja */,
 			);
 			name = KWDiscInfo.xib;
 			sourceTree = "<group>";
@@ -1690,6 +1712,7 @@
 				FE71459422D2AC8600D58FA1 /* nl */,
 				FEAA069825B45CB2009ABA30 /* fr */,
 				F8BFB336302507C30004AD21 /* pl */,
+				FEB5859E307E48540053DD21 /* ja */,
 			);
 			name = KWEjecter.xib;
 			sourceTree = "<group>";
@@ -1709,6 +1732,7 @@
 				FE31518E22CCE28500692452 /* zh-Hant */,
 				FEAA069425B45CB1009ABA30 /* fr */,
 				F8BFB332302507C20004AD21 /* pl */,
+				FEB5859A307E48540053DD21 /* ja */,
 			);
 			name = KWPreferences.xib;
 			sourceTree = "<group>";
@@ -1728,6 +1752,7 @@
 				FE30897D22D2B0DC00D1FDBF /* nl */,
 				FEAA069A25B45CB2009ABA30 /* fr */,
 				F8BFB338302507C30004AD21 /* pl */,
+				FEB585A0307E48540053DD21 /* ja */,
 			);
 			name = KWRecorderInfo.xib;
 			sourceTree = "<group>";
@@ -1747,6 +1772,7 @@
 				FE31515B22CB909000692452 /* zh-Hant */,
 				FEAA069325B45CB1009ABA30 /* fr */,
 				F8BFB331302507C20004AD21 /* pl */,
+				FEB58599307E48540053DD21 /* ja */,
 			);
 			name = MainMenu.xib;
 			sourceTree = "<group>";
@@ -1766,6 +1792,7 @@
 				FE84913723190FD90021E01C /* Base */,
 				FEAA069F25B45EF7009ABA30 /* fr */,
 				F8BFB33E302507C30004AD21 /* pl */,
+				FEB585A4307E48C30053DD21 /* ja */,
 			);
 			name = Localizable.strings;
 			sourceTree = "<group>";
