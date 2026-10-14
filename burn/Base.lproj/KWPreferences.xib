@@ -175,7 +175,7 @@
                         <outlet property="nextKeyView" destination="759" id="1715"/>
                     </connections>
                 </button>
-                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="760" customClass="KWAutoLayoutTextField">
+                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="760" customClass="KWAutoLayoutTextField">
                     <rect key="frame" x="17" y="9" width="386" height="14"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Turning this off will speed up things on slower computers" id="1901">
                         <font key="font" metaFont="smallSystem"/>
@@ -212,7 +212,7 @@
                         <action selector="setPreferenceOption:" target="-2" id="1758"/>
                     </connections>
                 </popUpButton>
-                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="752" customClass="KWAutoLayoutTextField">
+                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="752" customClass="KWAutoLayoutTextField">
                     <rect key="frame" x="17" y="122" width="113" height="16"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" tag="99" title="Default data type:" id="1898">
                         <font key="font" metaFont="system"/>
@@ -259,7 +259,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="129"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1059" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1059" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="101" width="95" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Default format:" id="1916">
                                             <font key="font" metaFont="system"/>
@@ -298,7 +298,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="129"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="959" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="959" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="101" width="51" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Pregap:" id="1912">
                                             <font key="font" metaFont="system"/>
@@ -306,7 +306,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="17" translatesAutoresizingMaskIntoConstraints="NO" id="960">
+                                    <textField verticalHuggingPriority="750" tag="17" translatesAutoresizingMaskIntoConstraints="NO" id="960">
                                         <rect key="frame" x="73" y="99" width="60" height="21"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="60" id="Lna-QJ-CpU"/>
@@ -327,7 +327,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1764"/>
                                         </connections>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="961" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="961" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="137" y="101" width="219" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Seconds" id="1914">
                                             <font key="font" metaFont="system"/>
@@ -365,7 +365,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="129"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="751" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="962" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="751" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="962" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="101" width="86" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Audio bitrate:" id="1905">
                                             <font key="font" metaFont="system"/>
@@ -373,7 +373,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="19" translatesAutoresizingMaskIntoConstraints="NO" id="963">
+                                    <textField verticalHuggingPriority="750" tag="19" translatesAutoresizingMaskIntoConstraints="NO" id="963">
                                         <rect key="frame" x="108" y="99" width="59" height="21"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="59" id="gIS-wH-R64"/>
@@ -394,7 +394,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1766"/>
                                         </connections>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="964" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="964" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="74" width="42" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Mode:" id="1907">
                                             <font key="font" metaFont="system"/>
@@ -418,7 +418,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1767"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="971">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="971">
                                         <rect key="frame" x="172" y="101" width="184" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1909">
                                             <font key="font" metaFont="system"/>
@@ -490,11 +490,11 @@
                     <tabViewItems>
                         <tabViewItem label="General" identifier="1" id="850">
                             <view key="view" autoresizesSubviews="NO" id="851">
-                                <rect key="frame" x="10" y="33" width="374" height="360"/>
+                                <rect key="frame" x="10" y="33" width="374" height="453"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="858" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="17" y="300" width="95" height="16"/>
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="858" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="17" y="393" width="95" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" tag="99" title="Default format:" id="1918">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -502,7 +502,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <popUpButton tag="24" imageHugsTitle="YES" horizontalHuggingPriority="249" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="859">
-                                        <rect key="frame" x="116" y="296" width="115" height="24"/>
+                                        <rect key="frame" x="116" y="389" width="115" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="VCD" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="864" id="1919">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -520,7 +520,7 @@
                                         </connections>
                                     </popUpButton>
                                     <popUpButton tag="23" imageHugsTitle="YES" horizontalHuggingPriority="249" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1691">
-                                        <rect key="frame" x="72" y="328" width="83" height="24"/>
+                                        <rect key="frame" x="72" y="421" width="83" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="PAL" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1694" id="1920">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -535,8 +535,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1770"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1695" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="332" width="50" height="16"/>
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1695" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="425" width="50" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Region:" id="1921">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -580,7 +580,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1772"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="872" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="872" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="425" width="84" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Audio codec:" id="1923">
                                             <font key="font" metaFont="system"/>
@@ -598,7 +598,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1773"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="27" translatesAutoresizingMaskIntoConstraints="NO" id="875">
+                                    <textField verticalHuggingPriority="750" tag="27" translatesAutoresizingMaskIntoConstraints="NO" id="875">
                                         <rect key="frame" x="126" y="389" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="hic-U2-hTq"/>
@@ -629,7 +629,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1775"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="29" translatesAutoresizingMaskIntoConstraints="NO" id="877">
+                                    <textField verticalHuggingPriority="750" tag="29" translatesAutoresizingMaskIntoConstraints="NO" id="877">
                                         <rect key="frame" x="126" y="359" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="aNc-rQ-oxg"/>
@@ -650,7 +650,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1776"/>
                                         </connections>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="878" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="878" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="214" y="393" width="142" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1928">
                                             <font key="font" metaFont="system"/>
@@ -658,7 +658,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="879" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="879" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="214" y="363" width="142" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1929">
                                             <font key="font" metaFont="system"/>
@@ -737,7 +737,7 @@
                                             <action selector="setTheme:" target="-2" id="1805"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField focusRingType="none" horizontalHuggingPriority="1000" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" preferredMaxLayoutWidth="200" translatesAutoresizingMaskIntoConstraints="NO" id="1628" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="1000" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" preferredMaxLayoutWidth="200" translatesAutoresizingMaskIntoConstraints="NO" id="1628" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="177" width="50" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Theme:" id="1938">
                                             <font key="font" metaFont="system"/>
@@ -745,7 +745,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" horizontalHuggingPriority="1000" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" preferredMaxLayoutWidth="200" translatesAutoresizingMaskIntoConstraints="NO" id="1629" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="1000" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" preferredMaxLayoutWidth="200" translatesAutoresizingMaskIntoConstraints="NO" id="1629" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="121" width="51" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Format:" id="1939">
                                             <font key="font" metaFont="system"/>
@@ -872,7 +872,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1784"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="884" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="884" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="425" width="84" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Audio codec:" id="1944">
                                             <font key="font" metaFont="system"/>
@@ -890,7 +890,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1785"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="39" translatesAutoresizingMaskIntoConstraints="NO" id="886">
+                                    <textField verticalHuggingPriority="750" tag="39" translatesAutoresizingMaskIntoConstraints="NO" id="886">
                                         <rect key="frame" x="126" y="389" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="EPY-Sz-Rb3"/>
@@ -921,7 +921,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1787"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="41" translatesAutoresizingMaskIntoConstraints="NO" id="888">
+                                    <textField verticalHuggingPriority="750" tag="41" translatesAutoresizingMaskIntoConstraints="NO" id="888">
                                         <rect key="frame" x="126" y="359" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="w0V-yW-FHh"/>
@@ -942,7 +942,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1788"/>
                                         </connections>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="889" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="889" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="214" y="393" width="39" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1949">
                                             <font key="font" metaFont="system"/>
@@ -950,7 +950,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="890" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="890" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="214" y="363" width="39" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1950">
                                             <font key="font" metaFont="system"/>
@@ -968,7 +968,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1789"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="43" translatesAutoresizingMaskIntoConstraints="NO" id="893">
+                                    <textField verticalHuggingPriority="750" tag="43" translatesAutoresizingMaskIntoConstraints="NO" id="893">
                                         <rect key="frame" x="74" y="329" width="52" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="52" id="gyt-kf-i9O"/>
@@ -999,7 +999,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1792"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="44" translatesAutoresizingMaskIntoConstraints="NO" id="896">
+                                    <textField verticalHuggingPriority="750" tag="44" translatesAutoresizingMaskIntoConstraints="NO" id="896">
                                         <rect key="frame" x="141" y="329" width="52" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="52" id="4Jz-dD-4L5"/>
@@ -1020,7 +1020,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1791"/>
                                         </connections>
                                     </textField>
-                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="898" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="898" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="197" y="333" width="159" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="pixels" id="1955">
                                             <font key="font" metaFont="system"/>
@@ -1028,7 +1028,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="899" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="899" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="128" y="333" width="11" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="x" id="1956">
                                             <font key="font" metaFont="system"/>
@@ -1036,7 +1036,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="46" translatesAutoresizingMaskIntoConstraints="NO" id="938">
+                                    <textField verticalHuggingPriority="750" tag="46" translatesAutoresizingMaskIntoConstraints="NO" id="938">
                                         <rect key="frame" x="110" y="299" width="47" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="47" id="pgf-1m-50V"/>
@@ -1154,7 +1154,7 @@
                         <action selector="setPreferenceOption:" target="-2" id="1802"/>
                     </connections>
                 </button>
-                <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1702" customClass="KWAutoLayoutTextField">
+                <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1702" customClass="KWAutoLayoutTextField">
                     <rect key="frame" x="342" y="136" width="60" height="16"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="pixels" id="1967">
                         <font key="font" metaFont="system"/>
@@ -1162,7 +1162,7 @@
                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                 </textField>
-                <textField focusRingType="none" verticalHuggingPriority="750" tag="50" translatesAutoresizingMaskIntoConstraints="NO" id="1700">
+                <textField verticalHuggingPriority="750" tag="50" translatesAutoresizingMaskIntoConstraints="NO" id="1700">
                     <rect key="frame" x="302" y="132" width="35" height="24"/>
                     <constraints>
                         <constraint firstAttribute="width" constant="35" id="3P2-kz-BfM"/>
@@ -1213,7 +1213,7 @@
                         <action selector="chooseFFMPEG:" target="-2" id="1824"/>
                     </connections>
                 </button>
-                <textField focusRingType="none" verticalHuggingPriority="750" tag="53" translatesAutoresizingMaskIntoConstraints="NO" id="1163">
+                <textField verticalHuggingPriority="750" tag="53" translatesAutoresizingMaskIntoConstraints="NO" id="1163">
                     <rect key="frame" x="20" y="20" width="237" height="22"/>
                     <constraints>
                         <constraint firstAttribute="width" constant="237" id="jLb-cX-Nt1"/>
@@ -1227,7 +1227,7 @@
                         <action selector="setPreferenceOption:" target="-2" id="1800"/>
                     </connections>
                 </textField>
-                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1160" customClass="KWAutoLayoutTextField">
+                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1160" customClass="KWAutoLayoutTextField">
                     <rect key="frame" x="17" y="50" width="385" height="14"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="This may not work, because of syntax differences" id="1961">
                         <font key="font" metaFont="smallSystem"/>
@@ -1287,7 +1287,7 @@
                     <box autoresizesSubviews="NO" title="Box" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="1655">
                         <rect key="frame" x="20" y="26" width="320" height="240"/>
                         <view key="contentView" id="nV7-qZ-K88">
-                            <rect key="frame" x="0.0" y="0.0" width="326" height="246"/>
+                            <rect key="frame" x="0.0" y="0.0" width="320" height="240"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <imageView translatesAutoresizingMaskIntoConstraints="NO" id="1649">
@@ -1306,7 +1306,6 @@
                             <constraint firstAttribute="height" constant="240" id="JSB-4d-U9T"/>
                             <constraint firstAttribute="width" constant="320" id="LuG-2V-L6A"/>
                         </constraints>
-                        <font key="titleFont" metaFont="message" size="11"/>
                     </box>
                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1659">
                         <rect key="frame" x="19" y="280" width="321" height="24"/>
@@ -1352,7 +1351,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="140"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1539" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1539" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="112" width="63" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Recorder:" id="1976">
                                             <font key="font" metaFont="system"/>
@@ -1360,7 +1359,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1540" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1540" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="91" width="338" height="14"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Used as default recorder if available" id="1977">
                                             <font key="font" metaFont="smallSystem"/>
@@ -1422,7 +1421,7 @@
                                             <action selector="setCompletionAction:" target="-2" id="1752"/>
                                         </connections>
                                     </matrix>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1850" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1850" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="67" width="338" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="After burning:" id="1980">
                                             <font key="font" metaFont="system"/>
@@ -1467,7 +1466,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1754"/>
                                         </connections>
                                     </button>
-                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1552" customClass="KWAutoLayoutTextField">
+                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1552" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="17" y="61" width="149" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Default DVD media:" id="1970">
                                             <font key="font" metaFont="system"/>
@@ -1475,7 +1474,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1558" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1558" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="17" y="90" width="149" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Default CD media:" id="1971">
                                             <font key="font" metaFont="system"/>
@@ -1483,7 +1482,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1568" customClass="KWAutoLayoutTextField">
+                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1568" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="17" y="32" width="149" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Media with no disc:" id="1972">
                                             <font key="font" metaFont="system"/>

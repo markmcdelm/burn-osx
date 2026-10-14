@@ -97,7 +97,7 @@
 "1862.title" = "DVD R(W) DL（9.4 GB）";
 
 /* Class = "NSTextFieldCell"; title = "Media with no disc:"; ObjectID = "1972"; */
-"1972.title" = "ディスクを使用しないメディア:";
+"1972.title" = "ディスクがないメディア:";
 
 /* Class = "NSMenuItem"; title = "No disc"; ObjectID = "1571"; */
 "1571.title" = "ディスクなし";

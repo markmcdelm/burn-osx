@@ -151,7 +151,7 @@
 	<key>%@ (No audio)</key>
 	<string>%@（オーディオなし）</string>
 	<key>Burner</key>
-	<string>書き込みドライブ</string>
+	<string>ドライブ</string>
 	<key>No disc</key>
 	<string>ディスクがみつかりません</string>
 	<key>Open...</key>
