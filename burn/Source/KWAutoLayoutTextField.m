@@ -31,7 +31,7 @@
     
     if (@available(macOS 10.11, *))
     {
-    
+		// Ignore
     }
     else
     {
@@ -50,7 +50,7 @@
     
     if (@available(macOS 10.11, *))
     {
-    
+		// Ignore
     }
     else
     {

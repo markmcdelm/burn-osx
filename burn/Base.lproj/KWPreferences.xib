@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="17701" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="24128" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="17701"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="24128"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -38,12 +38,12 @@
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="133" y="564" width="360" height="172"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1049"/>
             <view key="contentView" autoresizesSubviews="NO" id="736">
                 <rect key="frame" x="0.0" y="0.0" width="360" height="172"/>
                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
             </view>
-            <toolbar key="toolbar" implicitIdentifier="E3ABDEA6-2ABC-4410-9E08-DD227472E5F5" autosavesConfiguration="NO" allowsUserCustomization="NO" displayMode="iconAndLabel" sizeMode="regular" id="dnq-SL-vpR">
+            <toolbar key="toolbar" implicitIdentifier="E3ABDEA6-2ABC-4410-9E08-DD227472E5F5" autosavesConfiguration="NO" allowsUserCustomization="NO" showsBaselineSeparator="NO" displayMode="iconAndLabel" sizeMode="regular" id="dnq-SL-vpR">
                 <allowedToolbarItems>
                     <toolbarItem implicitItemIdentifier="0EA5213A-4CA2-400D-BCF9-96BD7A4E1C76" explicitItemIdentifier="General" label="General" paletteLabel="General" tag="-1" image="General" sizingBehavior="auto" autovalidates="NO" selectable="YES" id="fG8-d4-Y30">
                         <connections>
@@ -92,7 +92,7 @@
             <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
             <subviews>
                 <button tag="3" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1241">
-                    <rect key="frame" x="18" y="39" width="382" height="18"/>
+                    <rect key="frame" x="20" y="40" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Remember last popup items" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="3" inset="2" id="1892">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -102,7 +102,7 @@
                     </connections>
                 </button>
                 <button tag="2" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1068">
-                    <rect key="frame" x="18" y="61" width="382" height="18"/>
+                    <rect key="frame" x="20" y="62" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Remember last tab in main window" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="2" inset="2" id="1891">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -112,14 +112,14 @@
                     </connections>
                 </button>
                 <button verticalHuggingPriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="hW2-3d-XKr">
-                    <rect key="frame" x="18" y="19" width="292" height="16"/>
-                    <constraints>
-                        <constraint firstAttribute="height" constant="14" id="XeH-9C-GqH"/>
-                    </constraints>
+                    <rect key="frame" x="20" y="20" width="288" height="14"/>
                     <buttonCell key="cell" type="check" title="Automatically download and install updates " bezelStyle="regularSquare" imagePosition="left" inset="2" id="BVI-JN-KKP">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
                     </buttonCell>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="14" id="XeH-9C-GqH"/>
+                    </constraints>
                     <connections>
                         <action selector="toggleAutomaticUpdates:" target="-2" id="6Hd-Eu-k9S"/>
                     </connections>
@@ -144,7 +144,7 @@
             <autoresizingMask key="autoresizingMask"/>
             <subviews>
                 <button tag="12" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1719">
-                    <rect key="frame" x="18" y="96" width="382" height="18"/>
+                    <rect key="frame" x="20" y="97" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Show filepackages as folder" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="12" inset="2" id="1904">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -155,7 +155,7 @@
                     </connections>
                 </button>
                 <button tag="13" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1718">
-                    <rect key="frame" x="18" y="74" width="382" height="18"/>
+                    <rect key="frame" x="20" y="75" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Calculate filepackage sizes" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="13" inset="2" id="1903">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -165,7 +165,7 @@
                     </connections>
                 </button>
                 <button tag="14" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1498">
-                    <rect key="frame" x="18" y="52" width="382" height="18"/>
+                    <rect key="frame" x="20" y="53" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Calculate folder sizes" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="14" inset="2" id="1902">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -175,7 +175,7 @@
                         <outlet property="nextKeyView" destination="759" id="1715"/>
                     </connections>
                 </button>
-                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="760" customClass="KWAutoLayoutTextField">
+                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="760" customClass="KWAutoLayoutTextField">
                     <rect key="frame" x="17" y="9" width="386" height="14"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Turning this off will speed up things on slower computers" id="1901">
                         <font key="font" metaFont="smallSystem"/>
@@ -184,7 +184,7 @@
                     </textFieldCell>
                 </textField>
                 <button tag="15" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="759">
-                    <rect key="frame" x="18" y="30" width="382" height="18"/>
+                    <rect key="frame" x="20" y="31" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Calculate total size" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="15" inset="2" id="1900">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -193,8 +193,8 @@
                         <action selector="setPreferenceOption:" target="-2" id="1762"/>
                     </connections>
                 </button>
-                <popUpButton verticalHuggingPriority="750" tag="11" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="753">
-                    <rect key="frame" x="131" y="116" width="117" height="25"/>
+                <popUpButton tag="11" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="753">
+                    <rect key="frame" x="134" y="118" width="120" height="24"/>
                     <popUpButtonCell key="cell" type="push" title="Mac (HFS+)" bezelStyle="rounded" alignment="left" lineBreakMode="clipping" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="756" id="1899">
                         <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                         <font key="font" metaFont="menu"/>
@@ -212,7 +212,7 @@
                         <action selector="setPreferenceOption:" target="-2" id="1758"/>
                     </connections>
                 </popUpButton>
-                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="752" customClass="KWAutoLayoutTextField">
+                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="752" customClass="KWAutoLayoutTextField">
                     <rect key="frame" x="17" y="122" width="113" height="16"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" tag="99" title="Default data type:" id="1898">
                         <font key="font" metaFont="system"/>
@@ -259,7 +259,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="129"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1059" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1059" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="101" width="95" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Default format:" id="1916">
                                             <font key="font" metaFont="system"/>
@@ -267,8 +267,8 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <popUpButton verticalHuggingPriority="750" tag="16" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1060">
-                                        <rect key="frame" x="114" y="95" width="97" height="25"/>
+                                    <popUpButton tag="16" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1060">
+                                        <rect key="frame" x="117" y="97" width="106" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="Audio CD" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1063" id="1917">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -298,7 +298,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="129"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="959" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="959" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="101" width="51" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Pregap:" id="1912">
                                             <font key="font" metaFont="system"/>
@@ -306,7 +306,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" tag="17" translatesAutoresizingMaskIntoConstraints="NO" id="960">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="17" translatesAutoresizingMaskIntoConstraints="NO" id="960">
                                         <rect key="frame" x="73" y="99" width="60" height="21"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="60" id="Lna-QJ-CpU"/>
@@ -327,7 +327,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1764"/>
                                         </connections>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="961" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="961" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="137" y="101" width="219" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Seconds" id="1914">
                                             <font key="font" metaFont="system"/>
@@ -365,7 +365,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="129"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="751" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="962" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="751" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="962" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="101" width="86" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Audio bitrate:" id="1905">
                                             <font key="font" metaFont="system"/>
@@ -373,7 +373,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" tag="19" translatesAutoresizingMaskIntoConstraints="NO" id="963">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="19" translatesAutoresizingMaskIntoConstraints="NO" id="963">
                                         <rect key="frame" x="108" y="99" width="59" height="21"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="59" id="gIS-wH-R64"/>
@@ -394,7 +394,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1766"/>
                                         </connections>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="964" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="964" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="74" width="42" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Mode:" id="1907">
                                             <font key="font" metaFont="system"/>
@@ -402,7 +402,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <popUpButton verticalHuggingPriority="750" tag="20" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="966">
+                                    <popUpButton tag="20" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="966">
                                         <rect key="frame" x="63" y="68" width="78" height="25"/>
                                         <popUpButtonCell key="cell" type="push" title="Stereo" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="969" id="1908">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -418,7 +418,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1767"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="971">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="971">
                                         <rect key="frame" x="172" y="101" width="184" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1909">
                                             <font key="font" metaFont="system"/>
@@ -481,11 +481,11 @@
             <point key="canvasLocation" x="189" y="-61"/>
         </customView>
         <customView autoresizesSubviews="NO" id="768" userLabel="videoView">
-            <rect key="frame" x="0.0" y="0.0" width="420" height="422"/>
+            <rect key="frame" x="0.0" y="0.0" width="420" height="515"/>
             <autoresizingMask key="autoresizingMask"/>
             <subviews>
                 <tabView translatesAutoresizingMaskIntoConstraints="NO" id="849">
-                    <rect key="frame" x="13" y="10" width="394" height="406"/>
+                    <rect key="frame" x="13" y="10" width="394" height="499"/>
                     <font key="font" metaFont="system"/>
                     <tabViewItems>
                         <tabViewItem label="General" identifier="1" id="850">
@@ -493,16 +493,16 @@
                                 <rect key="frame" x="10" y="33" width="374" height="360"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="858" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="17" y="304" width="95" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" tag="99" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="858" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="17" y="300" width="95" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" tag="99" title="Default format:" id="1918">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <popUpButton horizontalHuggingPriority="249" verticalHuggingPriority="750" tag="24" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="859">
-                                        <rect key="frame" x="113" y="298" width="107" height="25"/>
+                                    <popUpButton tag="24" imageHugsTitle="YES" horizontalHuggingPriority="249" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="859">
+                                        <rect key="frame" x="116" y="296" width="115" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="VCD" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="864" id="1919">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -519,8 +519,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1771"/>
                                         </connections>
                                     </popUpButton>
-                                    <popUpButton horizontalHuggingPriority="249" verticalHuggingPriority="750" tag="23" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1691">
-                                        <rect key="frame" x="69" y="326" width="75" height="25"/>
+                                    <popUpButton tag="23" imageHugsTitle="YES" horizontalHuggingPriority="249" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1691">
+                                        <rect key="frame" x="72" y="328" width="83" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="PAL" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1694" id="1920">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -535,7 +535,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1770"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1695" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1695" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="332" width="50" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Region:" id="1921">
                                             <font key="font" metaFont="system"/>
@@ -561,11 +561,11 @@
                         </tabViewItem>
                         <tabViewItem label="DVD" identifier="2" id="852">
                             <view key="view" autoresizesSubviews="NO" id="853">
-                                <rect key="frame" x="10" y="33" width="374" height="360"/>
+                                <rect key="frame" x="10" y="33" width="374" height="453"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <popUpButton verticalHuggingPriority="750" tag="25" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="867">
-                                        <rect key="frame" x="104" y="327" width="66" height="25"/>
+                                    <popUpButton tag="25" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="867">
+                                        <rect key="frame" x="106" y="421" width="75" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="MP2" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="870" id="1922">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -580,16 +580,16 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1772"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="872" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="332" width="84" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="872" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="425" width="84" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Audio codec:" id="1923">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <button horizontalHuggingPriority="251" tag="26" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="873">
-                                        <rect key="frame" x="18" y="302" width="100" height="18"/>
+                                    <button tag="26" imageHugsTitle="YES" horizontalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="873">
+                                        <rect key="frame" x="20" y="393" width="100" height="16"/>
                                         <buttonCell key="cell" type="check" title="Video bitrate" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="26" inset="2" id="1924">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -598,8 +598,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1773"/>
                                         </connections>
                                     </button>
-                                    <textField verticalHuggingPriority="750" tag="27" translatesAutoresizingMaskIntoConstraints="NO" id="875">
-                                        <rect key="frame" x="122" y="301" width="84" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="27" translatesAutoresizingMaskIntoConstraints="NO" id="875">
+                                        <rect key="frame" x="126" y="389" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="hic-U2-hTq"/>
                                         </constraints>
@@ -620,7 +620,7 @@
                                         </connections>
                                     </textField>
                                     <button tag="28" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="876">
-                                        <rect key="frame" x="18" y="275" width="100" height="18"/>
+                                        <rect key="frame" x="20" y="363" width="100" height="16"/>
                                         <buttonCell key="cell" type="check" title="Audio bitrate" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="28" inset="2" id="1926">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -629,8 +629,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1775"/>
                                         </connections>
                                     </button>
-                                    <textField verticalHuggingPriority="750" tag="29" translatesAutoresizingMaskIntoConstraints="NO" id="877">
-                                        <rect key="frame" x="122" y="274" width="84" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="29" translatesAutoresizingMaskIntoConstraints="NO" id="877">
+                                        <rect key="frame" x="126" y="359" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="aNc-rQ-oxg"/>
                                         </constraints>
@@ -650,16 +650,16 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1776"/>
                                         </connections>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="878" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="210" y="303" width="146" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="878" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="214" y="393" width="142" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1928">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="879" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="210" y="276" width="146" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="879" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="214" y="363" width="142" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1929">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -667,10 +667,10 @@
                                         </textFieldCell>
                                     </textField>
                                     <box autoresizesSubviews="NO" verticalHuggingPriority="750" boxType="separator" translatesAutoresizingMaskIntoConstraints="NO" id="1225">
-                                        <rect key="frame" x="12" y="239" width="350" height="5"/>
+                                        <rect key="frame" x="12" y="322" width="350" height="5"/>
                                     </box>
                                     <button tag="33" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1230">
-                                        <rect key="frame" x="18" y="177" width="338" height="18"/>
+                                        <rect key="frame" x="20" y="256" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Re-mux external MPEG2 streams" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="33" inset="2" id="1930">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -679,8 +679,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1780"/>
                                         </connections>
                                     </button>
-                                    <button verticalHuggingPriority="752" tag="32" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1236">
-                                        <rect key="frame" x="18" y="197" width="338" height="18"/>
+                                    <button tag="32" imageHugsTitle="YES" verticalHuggingPriority="752" translatesAutoresizingMaskIntoConstraints="NO" id="1236">
+                                        <rect key="frame" x="20" y="278" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Mux separate audio and video files" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="32" inset="2" id="1931">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -689,8 +689,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1779"/>
                                         </connections>
                                     </button>
-                                    <button verticalHuggingPriority="753" tag="31" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1266">
-                                        <rect key="frame" x="18" y="217" width="338" height="18"/>
+                                    <button tag="31" imageHugsTitle="YES" verticalHuggingPriority="753" translatesAutoresizingMaskIntoConstraints="NO" id="1266">
+                                        <rect key="frame" x="20" y="300" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Force MPEG2 encoding" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="31" inset="2" id="1932">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -699,8 +699,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1778"/>
                                         </connections>
                                     </button>
-                                    <button verticalHuggingPriority="751" tag="30" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1491">
-                                        <rect key="frame" x="18" y="248" width="338" height="18"/>
+                                    <button tag="30" imageHugsTitle="YES" verticalHuggingPriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="1491">
+                                        <rect key="frame" x="20" y="333" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Force 4:3 aspect" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="30" inset="2" id="1933">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -710,10 +710,10 @@
                                         </connections>
                                     </button>
                                     <box autoresizesSubviews="NO" verticalHuggingPriority="750" boxType="separator" translatesAutoresizingMaskIntoConstraints="NO" id="1618">
-                                        <rect key="frame" x="12" y="148" width="350" height="5"/>
+                                        <rect key="frame" x="12" y="223" width="350" height="5"/>
                                     </box>
-                                    <button verticalHuggingPriority="751" tag="35" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1620">
-                                        <rect key="frame" x="18" y="126" width="338" height="18"/>
+                                    <button tag="35" imageHugsTitle="YES" verticalHuggingPriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="1620">
+                                        <rect key="frame" x="20" y="201" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Use DVD theme:" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="35" inset="2" id="1934">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -722,11 +722,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1782"/>
                                         </connections>
                                     </button>
-                                    <popUpButton horizontalHuggingPriority="249" verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1621">
-                                        <rect key="frame" x="80" y="97" width="135" height="25"/>
-                                        <constraints>
-                                            <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="130" id="f8z-7d-RCZ"/>
-                                        </constraints>
+                                    <popUpButton imageHugsTitle="YES" horizontalHuggingPriority="249" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1621">
+                                        <rect key="frame" x="20" y="145" width="92" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="Default" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" enabled="NO" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1624" id="1935">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -740,24 +737,24 @@
                                             <action selector="setTheme:" target="-2" id="1805"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1628" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="102" width="60" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="1000" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" preferredMaxLayoutWidth="200" translatesAutoresizingMaskIntoConstraints="NO" id="1628" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="177" width="50" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Theme:" id="1938">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1629" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="73" width="60" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="1000" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" preferredMaxLayoutWidth="200" translatesAutoresizingMaskIntoConstraints="NO" id="1629" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="121" width="51" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Format:" id="1939">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <popUpButton verticalHuggingPriority="750" tag="36" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1630">
-                                        <rect key="frame" x="80" y="68" width="135" height="25"/>
+                                    <popUpButton tag="36" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1630">
+                                        <rect key="frame" x="20" y="89" width="92" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="Normal" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" enabled="NO" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1632" id="1940">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -772,18 +769,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1783"/>
                                         </connections>
                                     </popUpButton>
-                                    <button verticalHuggingPriority="750" tag="102" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1644">
-                                        <rect key="frame" x="103" y="34" width="88" height="32"/>
-                                        <buttonCell key="cell" type="push" title="Preview" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" tag="102" inset="2" id="1941">
-                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                            <font key="font" metaFont="system"/>
-                                        </buttonCell>
-                                        <connections>
-                                            <action selector="showPreview:" target="-2" id="1804"/>
-                                        </connections>
-                                    </button>
                                     <button tag="34" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1725">
-                                        <rect key="frame" x="18" y="157" width="338" height="18"/>
+                                        <rect key="frame" x="20" y="234" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Loop DVD-Video discs" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="34" inset="2" id="1942">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -792,65 +779,73 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1781"/>
                                         </connections>
                                     </button>
+                                    <button tag="102" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1644">
+                                        <rect key="frame" x="30" y="45" width="72" height="24"/>
+                                        <buttonCell key="cell" type="push" title="Preview" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" tag="102" inset="2" id="1941">
+                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                        </buttonCell>
+                                        <connections>
+                                            <action selector="showPreview:" target="-2" id="1804"/>
+                                        </connections>
+                                    </button>
                                 </subviews>
                                 <constraints>
                                     <constraint firstItem="1225" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="12" id="2WQ-Ue-CVq"/>
                                     <constraint firstItem="1725" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="3Tt-2p-cDn"/>
                                     <constraint firstItem="879" firstAttribute="leading" secondItem="877" secondAttribute="trailing" constant="6" id="44i-PV-bBF"/>
-                                    <constraint firstItem="1621" firstAttribute="top" secondItem="1620" secondAttribute="bottom" constant="7" id="4hm-im-tXW"/>
+                                    <constraint firstItem="1629" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" symbolic="YES" id="4SD-Mm-NR6"/>
+                                    <constraint firstItem="1644" firstAttribute="centerX" secondItem="1630" secondAttribute="centerX" id="5WB-6B-HrD"/>
                                     <constraint firstAttribute="trailing" secondItem="1725" secondAttribute="trailing" constant="20" id="5ee-b2-gb6"/>
-                                    <constraint firstItem="1629" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="7XK-TN-ZqR"/>
-                                    <constraint firstItem="1621" firstAttribute="leading" secondItem="1628" secondAttribute="trailing" constant="6" id="8rd-jk-tSi"/>
+                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="1621" secondAttribute="trailing" constant="20" symbolic="YES" id="6MV-CV-h1n"/>
                                     <constraint firstItem="879" firstAttribute="centerY" secondItem="877" secondAttribute="centerY" id="AfL-aa-1Hp"/>
                                     <constraint firstItem="1266" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="Bhj-PE-EC8"/>
-                                    <constraint firstItem="1628" firstAttribute="centerY" secondItem="1621" secondAttribute="centerY" id="EBb-NI-sma"/>
                                     <constraint firstItem="877" firstAttribute="leading" secondItem="876" secondAttribute="trailing" constant="6" id="ECe-0d-sQL"/>
+                                    <constraint firstItem="1629" firstAttribute="top" secondItem="1621" secondAttribute="bottom" constant="8" symbolic="YES" id="EMr-yQ-28M"/>
                                     <constraint firstItem="1230" firstAttribute="top" secondItem="1236" secondAttribute="bottom" constant="6" id="FBc-8D-Jir"/>
                                     <constraint firstItem="872" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="FM1-AH-bvU"/>
-                                    <constraint firstItem="1630" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="82" id="Fex-AC-yDx"/>
-                                    <constraint firstItem="1644" firstAttribute="centerX" secondItem="1630" secondAttribute="centerX" id="H4Z-NH-dmV"/>
                                     <constraint firstItem="878" firstAttribute="centerY" secondItem="875" secondAttribute="centerY" id="HBs-Z8-4Hi"/>
+                                    <constraint firstItem="1630" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" symbolic="YES" id="HNx-jV-hxL"/>
                                     <constraint firstItem="1491" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="Hbc-7D-dWx"/>
                                     <constraint firstItem="1236" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="JJR-Zo-6ke"/>
+                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="1630" secondAttribute="trailing" constant="20" symbolic="YES" id="LK2-2w-Jlm"/>
                                     <constraint firstItem="873" firstAttribute="centerY" secondItem="875" secondAttribute="centerY" id="LtB-kO-lrY"/>
                                     <constraint firstItem="873" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="MbX-wr-Wwv"/>
-                                    <constraint firstItem="1629" firstAttribute="centerY" secondItem="1630" secondAttribute="centerY" id="Ng7-VU-gsw"/>
+                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="1629" secondAttribute="trailing" constant="20" symbolic="YES" id="PL5-ds-Yea"/>
                                     <constraint firstItem="1618" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="12" id="PwO-fG-szt"/>
-                                    <constraint firstItem="1630" firstAttribute="top" secondItem="1621" secondAttribute="bottom" constant="8" id="RYN-6I-2sq"/>
                                     <constraint firstItem="872" firstAttribute="top" secondItem="853" secondAttribute="top" constant="12" id="Sq4-Pu-6eV"/>
-                                    <constraint firstItem="1644" firstAttribute="top" secondItem="1630" secondAttribute="bottom" constant="9" id="X1L-72-wbs"/>
+                                    <constraint firstItem="1644" firstAttribute="top" secondItem="1630" secondAttribute="bottom" constant="20" id="Tj6-et-jLG"/>
                                     <constraint firstItem="876" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="XLF-W8-inb"/>
                                     <constraint firstItem="876" firstAttribute="centerY" secondItem="877" secondAttribute="centerY" id="Xfh-2i-iP7"/>
                                     <constraint firstItem="1266" firstAttribute="top" secondItem="1225" secondAttribute="bottom" constant="8" id="Z08-7N-lwM"/>
                                     <constraint firstAttribute="trailing" secondItem="1618" secondAttribute="trailing" constant="12" id="ZGS-82-2Xh"/>
                                     <constraint firstItem="1236" firstAttribute="top" secondItem="1266" secondAttribute="bottom" constant="6" id="ZYs-ju-mrh"/>
+                                    <constraint firstItem="1628" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" symbolic="YES" id="aRh-JC-Qms"/>
                                     <constraint firstItem="1725" firstAttribute="top" secondItem="1230" secondAttribute="bottom" constant="6" id="ahU-7F-Xyj"/>
-                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="1621" secondAttribute="trailing" constant="20" id="aoj-WN-bTZ"/>
+                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="1628" secondAttribute="trailing" constant="20" symbolic="YES" id="cP9-86-Shb"/>
                                     <constraint firstAttribute="trailing" secondItem="1491" secondAttribute="trailing" constant="20" id="d0o-Ol-YtE"/>
                                     <constraint firstAttribute="trailing" secondItem="1225" secondAttribute="trailing" constant="12" id="dqj-Gb-y8Q"/>
                                     <constraint firstItem="875" firstAttribute="top" secondItem="867" secondAttribute="bottom" constant="8" id="drp-Td-0Dj"/>
+                                    <constraint firstItem="1621" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" symbolic="YES" id="e4e-ci-aNy"/>
                                     <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="867" secondAttribute="trailing" constant="20" id="e6c-BP-o5e"/>
                                     <constraint firstAttribute="trailing" secondItem="879" secondAttribute="trailing" constant="20" id="fF0-lY-2iJ"/>
                                     <constraint firstAttribute="trailing" secondItem="1620" secondAttribute="trailing" constant="20" id="faM-Wx-Son"/>
                                     <constraint firstItem="1618" firstAttribute="top" secondItem="1725" secondAttribute="bottom" constant="8" id="gae-xP-MAx"/>
                                     <constraint firstItem="1230" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="lm2-VB-oNb"/>
-                                    <constraint firstItem="1628" firstAttribute="width" relation="greaterThanOrEqual" secondItem="1629" secondAttribute="width" id="m3J-9k-MJC"/>
-                                    <constraint firstItem="1628" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="n0X-Uf-3Bd"/>
                                     <constraint firstItem="875" firstAttribute="leading" secondItem="873" secondAttribute="trailing" constant="6" id="nZc-qM-6Im"/>
-                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="1630" secondAttribute="trailing" constant="20" id="oFb-Wt-FMk"/>
+                                    <constraint firstItem="1621" firstAttribute="top" secondItem="1628" secondAttribute="bottom" constant="8" symbolic="YES" id="oGV-1p-TEU"/>
                                     <constraint firstItem="877" firstAttribute="top" secondItem="875" secondAttribute="bottom" constant="6" id="pLe-AH-BCx"/>
                                     <constraint firstAttribute="trailing" secondItem="1236" secondAttribute="trailing" constant="20" id="pch-Ab-tYd"/>
                                     <constraint firstAttribute="trailing" secondItem="1230" secondAttribute="trailing" constant="20" id="qqz-xI-VLh"/>
                                     <constraint firstItem="1620" firstAttribute="top" secondItem="1618" secondAttribute="bottom" constant="8" id="qre-74-TTa"/>
-                                    <constraint firstItem="1630" firstAttribute="leading" secondItem="1629" secondAttribute="trailing" constant="6" id="qun-Ci-YID"/>
+                                    <constraint firstItem="1630" firstAttribute="top" secondItem="1629" secondAttribute="bottom" constant="8" symbolic="YES" id="r9e-4w-wZZ"/>
+                                    <constraint firstItem="1628" firstAttribute="top" secondItem="1620" secondAttribute="bottom" constant="8" symbolic="YES" id="sgQ-F2-ILn"/>
                                     <constraint firstItem="867" firstAttribute="centerY" secondItem="872" secondAttribute="centerY" id="tGs-WY-fMT"/>
                                     <constraint firstItem="1491" firstAttribute="top" secondItem="877" secondAttribute="bottom" constant="10" id="tbc-pl-jD2"/>
-                                    <constraint firstItem="1630" firstAttribute="width" relation="greaterThanOrEqual" secondItem="1621" secondAttribute="width" id="wCb-pm-cX6"/>
                                     <constraint firstAttribute="trailing" secondItem="878" secondAttribute="trailing" constant="20" id="xWL-I9-i7y"/>
                                     <constraint firstItem="1225" firstAttribute="top" secondItem="1491" secondAttribute="bottom" constant="8" id="xog-OC-IdC"/>
                                     <constraint firstItem="878" firstAttribute="leading" secondItem="875" secondAttribute="trailing" constant="6" id="yRx-Ow-yds"/>
                                     <constraint firstItem="1620" firstAttribute="leading" secondItem="853" secondAttribute="leading" constant="20" id="ySr-6o-KiR"/>
-                                    <constraint firstItem="1630" firstAttribute="leading" secondItem="1629" secondAttribute="trailing" constant="6" id="ypz-MB-B7U"/>
                                     <constraint firstItem="867" firstAttribute="leading" secondItem="872" secondAttribute="trailing" constant="6" id="zJP-Cx-f9x"/>
                                     <constraint firstAttribute="trailing" secondItem="1266" secondAttribute="trailing" constant="20" id="zi4-aO-sHa"/>
                                 </constraints>
@@ -858,11 +853,11 @@
                         </tabViewItem>
                         <tabViewItem label="DivX" identifier="" id="854">
                             <view key="view" autoresizesSubviews="NO" id="855">
-                                <rect key="frame" x="10" y="33" width="374" height="360"/>
+                                <rect key="frame" x="10" y="33" width="374" height="453"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <popUpButton verticalHuggingPriority="750" tag="37" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="880">
-                                        <rect key="frame" x="104" y="327" width="66" height="25"/>
+                                    <popUpButton tag="37" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="880">
+                                        <rect key="frame" x="106" y="421" width="76" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="MP3" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="882" id="1943">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -877,8 +872,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1784"/>
                                         </connections>
                                     </popUpButton>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="884" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="332" width="84" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="884" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="425" width="84" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Audio codec:" id="1944">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -886,7 +881,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <button tag="38" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="885">
-                                        <rect key="frame" x="18" y="302" width="100" height="18"/>
+                                        <rect key="frame" x="20" y="393" width="100" height="16"/>
                                         <buttonCell key="cell" type="check" title="Video bitrate" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="38" inset="2" id="1945">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -895,8 +890,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1785"/>
                                         </connections>
                                     </button>
-                                    <textField verticalHuggingPriority="750" tag="39" translatesAutoresizingMaskIntoConstraints="NO" id="886">
-                                        <rect key="frame" x="122" y="301" width="84" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="39" translatesAutoresizingMaskIntoConstraints="NO" id="886">
+                                        <rect key="frame" x="126" y="389" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="EPY-Sz-Rb3"/>
                                         </constraints>
@@ -917,7 +912,7 @@
                                         </connections>
                                     </textField>
                                     <button tag="40" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="887">
-                                        <rect key="frame" x="18" y="275" width="100" height="18"/>
+                                        <rect key="frame" x="20" y="363" width="100" height="16"/>
                                         <buttonCell key="cell" type="check" title="Audio bitrate" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="40" inset="2" id="1947">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -926,8 +921,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1787"/>
                                         </connections>
                                     </button>
-                                    <textField verticalHuggingPriority="750" tag="41" translatesAutoresizingMaskIntoConstraints="NO" id="888">
-                                        <rect key="frame" x="122" y="274" width="84" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="41" translatesAutoresizingMaskIntoConstraints="NO" id="888">
+                                        <rect key="frame" x="126" y="359" width="84" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="84" id="w0V-yW-FHh"/>
                                         </constraints>
@@ -947,16 +942,16 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1788"/>
                                         </connections>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="889" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="210" y="303" width="40" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="889" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="214" y="393" width="39" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1949">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="890" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="210" y="276" width="40" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="890" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="214" y="363" width="39" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Kbit/s" id="1950">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -964,7 +959,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <button tag="42" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="892">
-                                        <rect key="frame" x="18" y="248" width="48" height="18"/>
+                                        <rect key="frame" x="20" y="333" width="48" height="16"/>
                                         <buttonCell key="cell" type="check" title="Size" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="42" inset="2" id="1951">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -973,8 +968,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1789"/>
                                         </connections>
                                     </button>
-                                    <textField verticalHuggingPriority="750" tag="43" translatesAutoresizingMaskIntoConstraints="NO" id="893">
-                                        <rect key="frame" x="70" y="247" width="52" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="43" translatesAutoresizingMaskIntoConstraints="NO" id="893">
+                                        <rect key="frame" x="74" y="329" width="52" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="52" id="gyt-kf-i9O"/>
                                         </constraints>
@@ -995,7 +990,7 @@
                                         </connections>
                                     </textField>
                                     <button tag="45" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="895">
-                                        <rect key="frame" x="18" y="221" width="84" height="18"/>
+                                        <rect key="frame" x="20" y="303" width="84" height="16"/>
                                         <buttonCell key="cell" type="check" title="Framerate" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="45" inset="2" id="1953">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -1004,8 +999,8 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1792"/>
                                         </connections>
                                     </button>
-                                    <textField verticalHuggingPriority="750" tag="44" translatesAutoresizingMaskIntoConstraints="NO" id="896">
-                                        <rect key="frame" x="137" y="247" width="52" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="44" translatesAutoresizingMaskIntoConstraints="NO" id="896">
+                                        <rect key="frame" x="141" y="329" width="52" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="52" id="4Jz-dD-4L5"/>
                                         </constraints>
@@ -1025,24 +1020,24 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1791"/>
                                         </connections>
                                     </textField>
-                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="898" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="193" y="249" width="163" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="898" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="197" y="333" width="159" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="pixels" id="1955">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="899" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="124" y="249" width="11" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="899" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="128" y="333" width="11" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="x" id="1956">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" tag="46" translatesAutoresizingMaskIntoConstraints="NO" id="938">
-                                        <rect key="frame" x="106" y="220" width="47" height="21"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" tag="46" translatesAutoresizingMaskIntoConstraints="NO" id="938">
+                                        <rect key="frame" x="110" y="299" width="47" height="24"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="47" id="pgf-1m-50V"/>
                                         </constraints>
@@ -1063,7 +1058,7 @@
                                         </connections>
                                     </textField>
                                     <button tag="47" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1237">
-                                        <rect key="frame" x="18" y="191" width="338" height="18"/>
+                                        <rect key="frame" x="20" y="270" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Allow MSMPEG4 on DivX discs" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="47" inset="2" id="1958">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -1073,7 +1068,7 @@
                                         </connections>
                                     </button>
                                     <button tag="48" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1238">
-                                        <rect key="frame" x="18" y="171" width="338" height="18"/>
+                                        <rect key="frame" x="20" y="248" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Force DivX encoding" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="48" inset="2" id="1959">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -1083,7 +1078,7 @@
                                         </connections>
                                     </button>
                                     <box autoresizesSubviews="NO" verticalHuggingPriority="750" boxType="separator" translatesAutoresizingMaskIntoConstraints="NO" id="1239">
-                                        <rect key="frame" x="12" y="211" width="350" height="5"/>
+                                        <rect key="frame" x="12" y="290" width="350" height="5"/>
                                     </box>
                                 </subviews>
                                 <constraints>
@@ -1143,14 +1138,14 @@
                 <constraint firstAttribute="trailing" secondItem="849" secondAttribute="trailing" constant="20" id="crs-zD-pcs"/>
                 <constraint firstItem="849" firstAttribute="top" secondItem="768" secondAttribute="top" constant="12" id="fW9-iI-TgO"/>
             </constraints>
-            <point key="canvasLocation" x="-43" y="-151"/>
+            <point key="canvasLocation" x="-43" y="-104.5"/>
         </customView>
         <customView autoresizesSubviews="NO" id="1154" userLabel="advancedView">
-            <rect key="frame" x="0.0" y="-7" width="420" height="169"/>
+            <rect key="frame" x="0.0" y="-10" width="420" height="172"/>
             <autoresizingMask key="autoresizingMask"/>
             <subviews>
                 <button tag="54" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1739">
-                    <rect key="frame" x="18" y="106" width="382" height="18"/>
+                    <rect key="frame" x="20" y="110" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Allow overburning (use with care)" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="54" inset="2" id="1968">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -1159,16 +1154,16 @@
                         <action selector="setPreferenceOption:" target="-2" id="1802"/>
                     </connections>
                 </button>
-                <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1702" customClass="KWAutoLayoutTextField">
-                    <rect key="frame" x="344" y="133" width="58" height="16"/>
+                <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1702" customClass="KWAutoLayoutTextField">
+                    <rect key="frame" x="342" y="136" width="60" height="16"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="pixels" id="1967">
                         <font key="font" metaFont="system"/>
                         <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                 </textField>
-                <textField verticalHuggingPriority="750" tag="50" translatesAutoresizingMaskIntoConstraints="NO" id="1700">
-                    <rect key="frame" x="304" y="131" width="35" height="21"/>
+                <textField focusRingType="none" verticalHuggingPriority="750" tag="50" translatesAutoresizingMaskIntoConstraints="NO" id="1700">
+                    <rect key="frame" x="302" y="132" width="35" height="24"/>
                     <constraints>
                         <constraint firstAttribute="width" constant="35" id="3P2-kz-BfM"/>
                     </constraints>
@@ -1188,8 +1183,8 @@
                         <action selector="setPreferenceOption:" target="-2" id="1797"/>
                     </connections>
                 </textField>
-                <button verticalHuggingPriority="751" tag="49" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1699">
-                    <rect key="frame" x="18" y="132" width="280" height="18"/>
+                <button tag="49" imageHugsTitle="YES" verticalHuggingPriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="1699">
+                    <rect key="frame" x="20" y="136" width="276" height="16"/>
                     <buttonCell key="cell" type="check" title="Save borders on video discs with a size of" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="49" inset="2" id="1965">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -1198,8 +1193,8 @@
                         <action selector="setPreferenceOption:" target="-2" id="1796"/>
                     </connections>
                 </button>
-                <button verticalHuggingPriority="751" tag="51" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1683">
-                    <rect key="frame" x="18" y="84" width="382" height="18"/>
+                <button tag="51" imageHugsTitle="YES" verticalHuggingPriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="1683">
+                    <rect key="frame" x="20" y="88" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Turn on logging" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="51" inset="2" id="1964">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -1208,8 +1203,8 @@
                         <action selector="setPreferenceOption:" target="-2" id="1798"/>
                     </connections>
                 </button>
-                <button verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1164">
-                    <rect key="frame" x="258" y="13" width="88" height="32"/>
+                <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1164">
+                    <rect key="frame" x="265" y="19" width="78" height="24"/>
                     <buttonCell key="cell" type="push" title="Choose.." bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1963">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                         <font key="font" metaFont="system"/>
@@ -1218,8 +1213,8 @@
                         <action selector="chooseFFMPEG:" target="-2" id="1824"/>
                     </connections>
                 </button>
-                <textField verticalHuggingPriority="750" tag="53" translatesAutoresizingMaskIntoConstraints="NO" id="1163">
-                    <rect key="frame" x="20" y="20" width="237" height="19"/>
+                <textField focusRingType="none" verticalHuggingPriority="750" tag="53" translatesAutoresizingMaskIntoConstraints="NO" id="1163">
+                    <rect key="frame" x="20" y="20" width="237" height="22"/>
                     <constraints>
                         <constraint firstAttribute="width" constant="237" id="jLb-cX-Nt1"/>
                     </constraints>
@@ -1232,16 +1227,16 @@
                         <action selector="setPreferenceOption:" target="-2" id="1800"/>
                     </connections>
                 </textField>
-                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1160" customClass="KWAutoLayoutTextField">
-                    <rect key="frame" x="17" y="47" width="385" height="14"/>
+                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1160" customClass="KWAutoLayoutTextField">
+                    <rect key="frame" x="17" y="50" width="385" height="14"/>
                     <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="This may not work, because of syntax differences" id="1961">
                         <font key="font" metaFont="smallSystem"/>
                         <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                 </textField>
-                <button verticalHuggingPriority="751" tag="52" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1159">
-                    <rect key="frame" x="18" y="61" width="382" height="18"/>
+                <button tag="52" imageHugsTitle="YES" verticalHuggingPriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="1159">
+                    <rect key="frame" x="20" y="65" width="380" height="16"/>
                     <buttonCell key="cell" type="check" title="Use custom ffmpeg" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="52" inset="2" id="1960">
                         <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                         <font key="font" metaFont="system"/>
@@ -1284,15 +1279,15 @@
             <windowStyleMask key="styleMask" titled="YES" closable="YES" resizable="YES" utility="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="15" y="289" width="360" height="320"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1049"/>
             <view key="contentView" autoresizesSubviews="NO" misplaced="YES" id="1648">
                 <rect key="frame" x="0.0" y="0.0" width="360" height="320"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <box autoresizesSubviews="NO" title="Box" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="1655">
-                        <rect key="frame" x="17" y="22" width="326" height="246"/>
+                        <rect key="frame" x="20" y="26" width="320" height="240"/>
                         <view key="contentView" id="nV7-qZ-K88">
-                            <rect key="frame" x="3" y="3" width="320" height="240"/>
+                            <rect key="frame" x="0.0" y="0.0" width="326" height="246"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <imageView translatesAutoresizingMaskIntoConstraints="NO" id="1649">
@@ -1311,9 +1306,10 @@
                             <constraint firstAttribute="height" constant="240" id="JSB-4d-U9T"/>
                             <constraint firstAttribute="width" constant="320" id="LuG-2V-L6A"/>
                         </constraints>
+                        <font key="titleFont" metaFont="message" size="11"/>
                     </box>
-                    <popUpButton verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1659">
-                        <rect key="frame" x="16" y="276" width="328" height="25"/>
+                    <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1659">
+                        <rect key="frame" x="19" y="280" width="321" height="24"/>
                         <popUpButtonCell key="cell" type="push" title="Title Menu" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1851" id="1982">
                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="menu"/>
@@ -1356,7 +1352,7 @@
                                 <rect key="frame" x="10" y="33" width="374" height="140"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1539" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1539" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="18" y="112" width="63" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Recorder:" id="1976">
                                             <font key="font" metaFont="system"/>
@@ -1364,16 +1360,16 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1540" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="93" width="338" height="14"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1540" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="91" width="338" height="14"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="Used as default recorder if available" id="1977">
                                             <font key="font" metaFont="smallSystem"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <popUpButton verticalHuggingPriority="750" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1541">
-                                        <rect key="frame" x="84" y="106" width="74" height="25"/>
+                                    <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1541">
+                                        <rect key="frame" x="87" y="108" width="83" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="Item1" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1544" id="1978">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="menu"/>
@@ -1390,7 +1386,7 @@
                                         </connections>
                                     </popUpButton>
                                     <button tag="6" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1546">
-                                        <rect key="frame" x="18" y="44" width="336" height="18"/>
+                                        <rect key="frame" x="20" y="43" width="334" height="16"/>
                                         <buttonCell key="cell" type="check" title="Verify burned data" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="6" inset="2" id="1979">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -1400,9 +1396,9 @@
                                         </connections>
                                     </button>
                                     <matrix verticalHuggingPriority="750" allowsEmptySelection="NO" autorecalculatesCellSize="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1547">
-                                        <rect key="frame" x="20" y="22" width="334" height="18"/>
+                                        <rect key="frame" x="20" y="20" width="334" height="16"/>
                                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
-                                        <size key="cellSize" width="166" height="18"/>
+                                        <size key="cellSize" width="166" height="16"/>
                                         <size key="intercellSpacing" width="1" height="2"/>
                                         <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="1983">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -1426,8 +1422,8 @@
                                             <action selector="setCompletionAction:" target="-2" id="1752"/>
                                         </connections>
                                     </matrix>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1850" customClass="KWAutoLayoutTextField">
-                                        <rect key="frame" x="18" y="69" width="338" height="16"/>
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1850" customClass="KWAutoLayoutTextField">
+                                        <rect key="frame" x="18" y="67" width="338" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" title="After burning:" id="1980">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -1471,7 +1467,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1754"/>
                                         </connections>
                                     </button>
-                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1552" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1552" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="17" y="61" width="149" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Default DVD media:" id="1970">
                                             <font key="font" metaFont="system"/>
@@ -1479,7 +1475,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1558" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1558" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="17" y="90" width="149" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Default CD media:" id="1971">
                                             <font key="font" metaFont="system"/>
@@ -1487,7 +1483,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1568" customClass="KWAutoLayoutTextField">
+                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1568" customClass="KWAutoLayoutTextField">
                                         <rect key="frame" x="17" y="32" width="149" height="16"/>
                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Media with no disc:" id="1972">
                                             <font key="font" metaFont="system"/>
@@ -1495,7 +1491,7 @@
                                             <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <popUpButton verticalHuggingPriority="750" tag="10" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1569">
+                                    <popUpButton tag="10" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1569">
                                         <rect key="frame" x="162" y="26" width="175" height="25"/>
                                         <popUpButtonCell key="cell" type="push" title="No disc" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1571" id="1973">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -1512,7 +1508,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1757"/>
                                         </connections>
                                     </popUpButton>
-                                    <popUpButton verticalHuggingPriority="750" tag="9" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1857">
+                                    <popUpButton tag="9" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1857">
                                         <rect key="frame" x="162" y="55" width="175" height="25"/>
                                         <popUpButtonCell key="cell" type="push" title="DVD R(W) (1.4 GB)" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1864" id="1974">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -1532,7 +1528,7 @@
                                             <action selector="setPreferenceOption:" target="-2" id="1886"/>
                                         </connections>
                                     </popUpButton>
-                                    <popUpButton verticalHuggingPriority="750" tag="8" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1865">
+                                    <popUpButton tag="8" imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="1865">
                                         <rect key="frame" x="162" y="84" width="175" height="25"/>
                                         <popUpButtonCell key="cell" type="push" title="700 MB (80 minutes)" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="1867" id="1975">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>

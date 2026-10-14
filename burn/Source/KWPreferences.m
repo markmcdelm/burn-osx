@@ -208,7 +208,9 @@
     [myWindow setFrameUsingName:@"Preferences"];
 
     if ([standardDefaults boolForKey:@"KWFirstRun"] == YES)
+    {
 	    [myWindow setFrameOrigin:NSMakePoint(500,[[NSScreen mainScreen] frame].size.height - [myWindow frame].size.height - 54)];
+	}
 }
 
 - (void)saveFrame
