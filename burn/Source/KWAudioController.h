@@ -21,10 +21,13 @@
     IBOutlet KWMediaPlayButton *playButton;
     IBOutlet id nextButton;
     IBOutlet id stopButton;
+    IBOutlet NSButton *moveTrackUpButton;
+    IBOutlet NSButton *moveTrackDownButton;
     
     //Options menu
     IBOutlet id audioOptionsPopup;
     IBOutlet id mp3OptionsPopup;
+    IBOutlet NSMenuItem *filenameTrackTitlesItem;
     
     //Variables
     NSMutableArray *audioTableData;
@@ -36,6 +39,7 @@
     NSInteger playingSong;
     NSInteger display;
     BOOL pause;
+    BOOL useFilenameTrackTitles;
     NSTimer *displayTimer;
     KWDVDAuthorizer *DVDAuthorizer;
     
@@ -52,6 +56,9 @@
 //Main actions
 - (void)addFile:(id)file isSelfEncoded:(BOOL)selfEncoded;
 - (IBAction)changeDiscName:(id)sender;
+- (IBAction)moveTracksUp:(id)sender;
+- (IBAction)moveTracksDown:(id)sender;
+- (IBAction)toggleFilenameTrackTitles:(id)sender;
 
 //Disc creation actions
 //Create a track for burning

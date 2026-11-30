@@ -101,6 +101,8 @@
     // Double clicking will start a song
     [tableView setDoubleAction:@selector(play:)];
     [tableView setTarget:self];
+    [moveTrackUpButton setToolTip:NSLocalizedString(@"Move Track Up", nil)];
+    [moveTrackDownButton setToolTip:NSLocalizedString(@"Move Track Down", nil)];
     
     // Set save popup title
     selectedTypeIndex = [[[NSUserDefaults standardUserDefaults] objectForKey:@"KWDefaultAudioType"] intValue];
@@ -302,6 +304,14 @@
     	    
 	    if (currentDropRow > -1)
 	    {
+            if (selectedTypeIndex == 0 && currentDropRow < [tableData count])
+            {
+                NSMutableArray *trackDictionaries = [[cdtext trackDictionaries] mutableCopy];
+                NSDictionary *newTrackText = [trackDictionaries lastObject];
+                [trackDictionaries removeLastObject];
+                [trackDictionaries insertObject:newTrackText atIndex:currentDropRow + 1];
+                [cdtext setTrackDictionaries:trackDictionaries];
+            }
     	    [tableData insertObject:[rowData copy] atIndex:currentDropRow];
     	    currentDropRow = currentDropRow + 1;
 	    }
@@ -332,6 +342,60 @@
     {
         [cdtext setObject:name forKey:DRCDTextTitleKey ofTrack:0];
     }
+}
+
+- (IBAction)accessOptions:(id)sender
+{
+    if (selectedTypeIndex != 0)
+    {
+        [super accessOptions:sender];
+        return;
+    }
+
+    [[audioOptionsPopup itemAtIndex:1] setState:[self shouldIncludeCDText] ? NSOnState : NSOffState];
+    [filenameTrackTitlesItem setState:useFilenameTrackTitles ? NSOnState : NSOffState];
+    [audioOptionsPopup performClick:self];
+}
+
+- (IBAction)setOption:(id)sender
+{
+    if (selectedTypeIndex == 0 && [sender state] == NSOnState)
+        useFilenameTrackTitles = NO;
+
+    [super setOption:sender];
+}
+
+- (IBAction)toggleFilenameTrackTitles:(id)sender
+{
+    useFilenameTrackTitles = !useFilenameTrackTitles;
+}
+
+- (BOOL)shouldIncludeCDText
+{
+    return useFilenameTrackTitles || [[NSUserDefaults standardUserDefaults] boolForKey:@"KWUseCDText"];
+}
+
+- (DRCDTextBlock *)cdTextForOutput
+{
+    if (!useFilenameTrackTitles)
+        return cdtext;
+
+    DRCDTextBlock *outputText = [DRCDTextBlock cdTextBlockWithLanguage:@"" encoding:DRCDTextEncodingISOLatin1Modified];
+    [outputText setProperties:[cdtext properties]];
+    NSArray *originalText = [cdtext trackDictionaries];
+    NSMutableArray *outputTracks = [NSMutableArray arrayWithCapacity:[audioTableData count] + 1];
+    [outputTracks addObject:[originalText firstObject] ?: @{}];
+    [audioTableData enumerateObjectsUsingBlock:^(NSDictionary *track, NSUInteger row, BOOL *stop)
+    {
+        NSUInteger textIndex = row + 1;
+        NSMutableDictionary *trackText = textIndex < [originalText count]
+            ? [originalText[textIndex] mutableCopy] : [NSMutableDictionary dictionary];
+        NSString *filename = [track[@"Path"] lastPathComponent];
+        trackText[DRCDTextTitleKey] = [filename stringByDeletingPathExtension];
+        [outputTracks addObject:trackText];
+    }];
+    [outputText setTrackDictionaries:outputTracks];
+    return outputText;
 }
 
 ///////////////////////////
@@ -422,13 +486,14 @@
     }
     else
     {
-        if ([[NSUserDefaults standardUserDefaults] boolForKey:@"KWUseCDText"] == YES && cdtext)
+        DRCDTextBlock *outputText = [self shouldIncludeCDText] ? [self cdTextForOutput] : nil;
+        if (outputText)
         {
             NSMutableDictionary *burnProperties = [NSMutableDictionary dictionary];
         
-            [burnProperties setObject:cdtext forKey:DRCDTextKey];
+            [burnProperties setObject:outputText forKey:DRCDTextKey];
         
-            id mcn = [cdtext objectForKey:DRCDTextMCNISRCKey ofTrack:0];
+            id mcn = [outputText objectForKey:DRCDTextMCNISRCKey ofTrack:0];
             if (mcn)
             {
                 [burnProperties setObject:mcn forKey:DRMediaCatalogNumberKey];
@@ -503,6 +568,7 @@
 	return @{
 		@"KWCDTextProperties": [cdtext properties],
 		@"KWCDTextTrackDictionaries": [cdtext trackDictionaries],
+		@"KWUseFilenameTrackTitles": @(useFilenameTrackTitles),
 		@"KWTrackDictionaries": trackProperties
 	};
 }
@@ -516,6 +582,7 @@
 		NSDictionary *burnDocument = [NSDictionary dictionaryWithContentsOfFile:path];
 		NSDictionary *savedDictionary = [burnDocument objectForKey:@"KWProperties"];
 		NSDictionary *extraInformation = savedDictionary[@"Extra"];
+		useFilenameTrackTitles = [extraInformation[@"KWUseFilenameTrackTitles"] boolValue];
 		
 		if (extraInformation != nil)
 		{
@@ -564,6 +631,8 @@
 
 - (void)tableViewSelectionDidChange:(NSNotification *)notification
 {
+    [self updateTrackMoveButtons];
+
     NSInteger selrow = [tableViewPopup indexOfSelectedItem];
 
     NSNotificationCenter *defaultCenter = [NSNotificationCenter defaultCenter];
@@ -582,6 +651,63 @@
 	    else
     	    [defaultCenter postNotificationName:@"KWChangeInspector" object:tableView userInfo:[NSDictionary dictionaryWithObjectsAndKeys:@"KWAudioMP3",@"Type", nil]];
     }
+}
+
+- (void)updateTrackMoveButtons
+{
+    NSIndexSet *selection = [tableView selectedRowIndexes];
+    NSUInteger lastRow = [selection lastIndex];
+    NSUInteger trackCount = [audioTableData count];
+    BOOL hasSelection = selectedTypeIndex == 0 && lastRow < trackCount;
+    [moveTrackUpButton setEnabled:hasSelection && [selection firstIndex] > 0];
+    [moveTrackDownButton setEnabled:hasSelection && lastRow + 1 < trackCount];
+}
+
+- (void)moveSelectedTracksBy:(NSInteger)offset
+{
+    NSIndexSet *selection = [tableView selectedRowIndexes];
+    NSMutableIndexSet *destination = [selection mutableCopy];
+    NSMutableArray *trackDictionaries = [[cdtext trackDictionaries] mutableCopy];
+    if (trackDictionaries == nil)
+        trackDictionaries = [NSMutableArray array];
+
+    // CD-Text entry zero describes the disc. The remaining entries follow track order.
+    while ([trackDictionaries count] <= [audioTableData count])
+        [trackDictionaries addObject:@{}];
+
+    NSDictionary *playingTrack = nil;
+    if ([self audioPlayer] != nil && playingSong >= 0 && playingSong < [audioTableData count])
+        playingTrack = audioTableData[playingSong];
+
+    NSEnumerationOptions order = offset > 0 ? NSEnumerationReverse : 0;
+    [selection enumerateIndexesWithOptions:order usingBlock:^(NSUInteger row, BOOL *stop)
+    {
+        NSUInteger newRow = (NSInteger)row + offset;
+        [self->audioTableData exchangeObjectAtIndex:row withObjectAtIndex:newRow];
+        [trackDictionaries exchangeObjectAtIndex:row + 1 withObjectAtIndex:newRow + 1];
+    }];
+    [cdtext setTrackDictionaries:trackDictionaries];
+    [destination shiftIndexesStartingAtIndex:0 by:offset];
+    if (playingTrack != nil)
+        playingSong = [audioTableData indexOfObjectIdenticalTo:playingTrack];
+
+    [tableView reloadData];
+    [tableView selectRowIndexes:destination byExtendingSelection:NO];
+    [tableView scrollRowToVisible:offset < 0 ? [destination firstIndex] : [destination lastIndex]];
+    [self updateTrackMoveButtons];
+    [self updateDisplay:nil];
+}
+
+- (IBAction)moveTracksUp:(id)sender
+{
+    if ([moveTrackUpButton isEnabled])
+        [self moveSelectedTracksBy:-1];
+}
+
+- (IBAction)moveTracksDown:(id)sender
+{
+    if ([moveTrackDownButton isEnabled])
+        [self moveSelectedTracksBy:1];
 }
 
 //Set the current tableview and tabledata to the selected popup item
@@ -665,6 +791,7 @@
     
     //get the tableview and set the total time
     [self setDisplay:self];
+    [self updateTrackMoveButtons];
     
     //Save the popup if needed
     NSUserDefaults *standardDefaults = [NSUserDefaults standardUserDefaults];
@@ -1069,6 +1196,8 @@
 //Set total size or time
 - (void)setTotal
 {
+    [self updateTrackMoveButtons];
+
     if ([tableViewPopup indexOfSelectedItem] == 0)
     {
 	    [totalText setStringValue:[NSString stringWithFormat:NSLocalizedString(@"Total time: %@", nil), [self totalTime]]];
@@ -1151,9 +1280,9 @@
 - (NSString *)cueStringWithBinFile:(NSString *)binFile
 {
     NSString *cueFile = [NSString stringWithFormat:@"FILE \"%@\" BINARY", binFile];
-    NSUserDefaults *standardDefaults = [NSUserDefaults standardUserDefaults];
+    DRCDTextBlock *outputText = [self shouldIncludeCDText] ? [self cdTextForOutput] : nil;
     
-    if ([standardDefaults objectForKey:@"KWUseCDText"])
+    if (outputText)
     {
 	    NSArray *keys = [cueMappings allKeys];
     
@@ -1162,7 +1291,7 @@
 	    {
     	    NSString *key = [keys objectAtIndex:i];
     	    NSString *cueString = [cueMappings objectForKey:key];
-    	    id object = [cdtext objectForKey:key ofTrack:0];
+            id object = [outputText objectForKey:key ofTrack:0];
 	    
     	    if (object && ![[NSString stringWithFormat:@"%@", object] isEqualTo:@""] && (![cueString isEqualTo:@"MESSAGE"] || [(NSString *)object length] > 1))
     	    {
@@ -1173,12 +1302,12 @@
     	    }
 	    }
     
-	    id ident = [cdtext objectForKey:DRCDTextDiscIdentKey ofTrack:0];
+        id ident = [outputText objectForKey:DRCDTextDiscIdentKey ofTrack:0];
     
 	    if (ident)
     	    cueFile = [NSString stringWithFormat:@"%@\nDISC_ID %@", cueFile, ident];
 	    
-	    id mcn = [cdtext objectForKey:DRCDTextMCNISRCKey ofTrack:0];
+        id mcn = [outputText objectForKey:DRCDTextMCNISRCKey ofTrack:0];
     
 	    if (mcn)
     	    cueFile = [NSString stringWithFormat:@"%@\nUPC_EAN %@", cueFile, mcn];
@@ -1191,7 +1320,7 @@
 	    NSInteger trackNumber = x + 1;
 	    cueFile = [NSString stringWithFormat:@"%@\n  TRACK %2li AUDIO", cueFile, trackNumber];
 	    
-	    if ([standardDefaults objectForKey:@"KWUseCDText"])
+	    if (outputText)
 	    {
     	    NSArray *keys = [cueMappings allKeys];
 	    
@@ -1200,7 +1329,7 @@
     	    {
 	    	    NSString *key = [keys objectAtIndex:i];
 	    	    NSString *cueString = [cueMappings objectForKey:key];
-	    	    id object = [cdtext objectForKey:key ofTrack:trackNumber];
+                id object = [outputText objectForKey:key ofTrack:trackNumber];
 	    
 	    	    if (object && ![[NSString stringWithFormat:@"%@", object] isEqualTo:@""] && (![cueString isEqualTo:@"MESSAGE"] || [(NSString *)object length] > 1))
 	    	    {
@@ -1211,17 +1340,17 @@
 	    	    }
     	    }
 	    
-    	    id isrc = [cdtext objectForKey:DRTrackISRCKey ofTrack:trackNumber];
+            id isrc = [outputText objectForKey:DRTrackISRCKey ofTrack:trackNumber];
     
     	    if (isrc)
 	    	    cueFile = [NSString stringWithFormat:@"%@\n    ISRC %@", cueFile, isrc];
 	    
-    	    id mcn = [cdtext objectForKey:DRCDTextMCNISRCKey ofTrack:trackNumber];
+            id mcn = [outputText objectForKey:DRCDTextMCNISRCKey ofTrack:trackNumber];
     
     	    if (mcn)
 	    	    cueFile = [NSString stringWithFormat:@"%@\n    CATALOG %@", cueFile, mcn];
     	    
-    	    id preemphasis = [cdtext objectForKey:DRAudioPreEmphasisKey ofTrack:trackNumber];
+            id preemphasis = [outputText objectForKey:DRAudioPreEmphasisKey ofTrack:trackNumber];
     
     	    if (preemphasis)
 	    	    cueFile = [NSString stringWithFormat:@"%@\n    FLAGS PRE", cueFile];
