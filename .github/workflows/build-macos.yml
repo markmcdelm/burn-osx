@@ -1,0 +1,36 @@
+name: Build Burn for macOS
+
+on:
+  pull_request:
+    branches: [develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build universal app
+        run: |
+          /usr/libexec/PlistBuddy -c 'Delete :SUFeedURL' burn/Info.plist
+          /usr/libexec/PlistBuddy -c 'Add :SUEnableAutomaticChecks bool false' burn/Info.plist
+          xcodebuild -project burn/Burn.xcodeproj -scheme Burn -configuration Release \
+            -destination 'generic/platform=macOS' -derivedDataPath build \
+            'ARCHS=arm64 x86_64' ONLY_ACTIVE_ARCH=NO \
+            CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= \
+            PRODUCT_BUNDLE_IDENTIFIER=com.markmcdelm.Burn build
+      - name: Verify and package preview
+        run: |
+          app=build/Build/Products/Release/Burn.app
+          lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/Burn"
+          codesign --verify --deep --strict --verbose=2 "$app"
+          ditto -c -k --keepParent "$app" Burn-preview.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Burn-macOS-preview
+          path: Burn-preview.zip
+          if-no-files-found: error
