@@ -13,9 +13,12 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
+      - name: Check out source
+        run: |
+          git init
+          git fetch --no-tags --depth=1 --no-recurse-submodules \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git -c submodule.recurse=false checkout --detach FETCH_HEAD
       - name: Build universal app
         run: |
           /usr/libexec/PlistBuddy -c 'Delete :SUFeedURL' burn/Info.plist
