@@ -1,0 +1,33 @@
+name: Publish Burn preview
+
+on:
+  push:
+    branches: [audio-cd-track-controls]
+    paths: [.github/workflows/publish-burn-preview.yml]
+
+jobs:
+  publish:
+    if: github.repository == 'markmcdelm/burn-osx'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Publish the verified macOS preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=v3.1.10-preview.1
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "The preview release already exists."
+            exit 1
+          fi
+          gh run download 46532440847 --repo "$GITHUB_REPOSITORY" --name Burn-macOS-preview
+          unzip -tq Burn-preview.zip
+          gh release create "$tag" Burn-preview.zip \
+            --repo "$GITHUB_REPOSITORY" \
+            --target 0c7890b279423714dd2de135334a2b8464c62e5b \
+            --title "Burn 3.1.10 Preview 1" \
+            --prerelease \
+            --notes "This community preview adds Up and Down controls for Audio CD tracks and an option to use filenames for CD-Text titles. The ZIP contains a universal app for Apple silicon and Intel Macs running macOS 11 or later. The build is ad hoc signed and has not been notarized or tested with a physical CD burner."
