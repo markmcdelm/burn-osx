@@ -259,6 +259,13 @@
 //Create a track for burning
 - (id)myTrackWithBurner:(KWBurner *)burner theme:(NSDictionary *)theme errorString:(NSString **)error
 {
+    NSString *missingFiles = [self missingSourceFilesMessage];
+    if (missingFiles != nil)
+    {
+        *error = missingFiles;
+        return @1;
+    }
+
 	if (selectedTypeIndex == 2)
 	{
 		NSString *discName = [self discName];

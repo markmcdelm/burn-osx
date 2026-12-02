@@ -93,6 +93,7 @@
 - (void)burn:(id)sender;
 //Save a image
 - (void)saveImage:(id)sender;
+- (NSString *)missingSourceFilesMessage;
 //Bogusmethod used in subclass
 - (id)myTrackWithBurner:(KWBurner *)burner errorString:(NSString **)error;
 - (id)myTrackWithBurner:(KWBurner *)burner theme:(NSDictionary *)theme errorString:(NSString **)error;

@@ -448,6 +448,13 @@
 {
     //Stop the music before burning
     [self stop:self];
+
+    NSString *missingFiles = [self missingSourceFilesMessage];
+    if (missingFiles != nil)
+    {
+        *error = missingFiles;
+        return @1;
+    }
    
     if (selectedTypeIndex == 2)
     {
@@ -543,7 +550,13 @@
         NSMutableArray *tracks = [[NSMutableArray alloc] init];
         for (NSDictionary *dictionary in audioTableData)
         {
-            [tracks addObject:trackDictionary[dictionary[@"TrackID"]]];
+            DRTrack *track = trackDictionary[dictionary[@"TrackID"]];
+            if (track == nil)
+            {
+                *error = NSLocalizedString(@"Reopen the Burn file to load the restored audio tracks.", nil);
+                return @1;
+            }
+            [tracks addObject:track];
         }
 	    
 	    return tracks;
@@ -591,6 +604,9 @@
 
 - (NSDictionary *)extraData
 {
+	if (selectedTypeIndex != 0)
+		return nil;
+
 	NSMutableDictionary *trackProperties = [NSMutableDictionary dictionary];
 	for (NSString *key in [trackDictionary allKeys])
 	{
@@ -613,50 +629,70 @@
 
 - (void)openBurnDocument:(NSString *)path
 {
-	[super openBurnDocument:path];
-	
-	if (selectedTypeIndex == 0)
-	{
-		NSDictionary *burnDocument = [NSDictionary dictionaryWithContentsOfFile:path];
-		NSDictionary *savedDictionary = [burnDocument objectForKey:@"KWProperties"];
-		NSDictionary *extraInformation = savedDictionary[@"Extra"];
-		useFilenameTrackTitles = [extraInformation[@"KWUseFilenameTrackTitles"] boolValue];
-		
-		if (extraInformation != nil)
-		{
-			cdtext = [DRCDTextBlock cdTextBlockWithLanguage:@"" encoding:DRCDTextEncodingISOLatin1Modified];
-			[cdtext setProperties:extraInformation[@"KWCDTextProperties"]];
-			[cdtext setTrackDictionaries:extraInformation[@"KWCDTextTrackDictionaries"]];
-			
-			for (NSDictionary *trackDictionaryKey in extraInformation[@"KWTrackDictionaries"])
-			{
-				// Convert track length back to original format
-				NSMutableDictionary *properties = [extraInformation[@"KWTrackDictionaries"][trackDictionaryKey] mutableCopy];
-				properties[DRTrackLengthKey] = [DRMSF msfWithString:properties[DRTrackLengthKey]];
-				DRTrack *track = [[KWTrackProducer alloc] getAudioTrackWithProperties:properties];
-				trackDictionary[trackDictionaryKey] = track;
-			}
-		}
-		else
-		{
-			// Workaround for older .burn files
-			NSDictionary *previousTableData = [tableData copy];
-			[tableData removeAllObjects];
-			[tableView reloadData];
-			
-			NSMutableArray *paths = [NSMutableArray array];
-			for (NSDictionary *dictionary in previousTableData)
-			{
-				NSString *path = dictionary[@"Path"];
-				if (path != nil)
-				{
-					[paths addObject:path];
-				}
-			}
-			
-			[self checkFiles:paths];
-		}
-	}
+    [super openBurnDocument:path];
+
+    if (selectedTypeIndex != 0)
+        return;
+
+    NSDictionary *burnDocument = [NSDictionary dictionaryWithContentsOfFile:path];
+    NSDictionary *extraInformation = burnDocument[@"KWProperties"][@"Extra"];
+    useFilenameTrackTitles = [extraInformation[@"KWUseFilenameTrackTitles"] boolValue];
+    [trackDictionary removeAllObjects];
+
+    if (extraInformation == nil && [self missingSourceFilesMessage] == nil && [audioTableData count] > 0)
+    {
+        // Reimport older projects that did not save track properties.
+        NSArray *paths = [audioTableData valueForKey:@"Path"];
+        cdtext = nil;
+        [audioTableData removeAllObjects];
+        [tableView reloadData];
+        [self checkFiles:paths];
+        return;
+    }
+
+    cdtext = [DRCDTextBlock cdTextBlockWithLanguage:@"" encoding:DRCDTextEncodingISOLatin1Modified];
+    if (extraInformation[@"KWCDTextProperties"] != nil)
+        [cdtext setProperties:extraInformation[@"KWCDTextProperties"]];
+
+    NSMutableArray *trackText = [extraInformation[@"KWCDTextTrackDictionaries"] mutableCopy] ?: [NSMutableArray array];
+    while ([trackText count] <= [audioTableData count])
+        [trackText addObject:@{}];
+    [cdtext setTrackDictionaries:trackText];
+    if ([cdtext objectForKey:DRCDTextTitleKey ofTrack:0] == nil)
+        [cdtext setObject:[nameTextField stringValue] forKey:DRCDTextTitleKey ofTrack:0];
+
+    NSDictionary *savedTracks = extraInformation[@"KWTrackDictionaries"];
+    for (NSMutableDictionary *row in audioTableData)
+    {
+        NSString *trackID = row[@"TrackID"];
+        if (trackID == nil)
+        {
+            trackID = [[NSUUID UUID] UUIDString];
+            row[@"TrackID"] = trackID;
+        }
+
+        NSString *sourcePath = row[@"Path"];
+        NSMutableDictionary *properties = [savedTracks[trackID] mutableCopy];
+        KWTrackProducer *producer = [[KWTrackProducer alloc] init];
+        if (properties != nil)
+        {
+            properties[DRTrackLengthKey] = [DRMSF msfWithString:properties[DRTrackLengthKey]];
+            properties[@"KWAudioPath"] = sourcePath;
+            trackDictionary[trackID] = [producer getAudioTrackWithProperties:properties];
+        }
+        else if ([[NSFileManager defaultManager] fileExistsAtPath:sourcePath])
+        {
+            DRTrack *track = [producer getAudioTrackForPath:sourcePath];
+            NSMutableDictionary *properties = [[track properties] mutableCopy];
+            float pregap = [[NSUserDefaults standardUserDefaults] floatForKey:@"KWDefaultPregap"];
+            properties[DRPreGapLengthKey] = @((unsigned)(pregap * 75.0));
+            [track setProperties:properties];
+            trackDictionary[trackID] = track;
+        }
+    }
+
+    [self setTotal];
+    [self updateTrackMoveButtons];
 }
 
 
@@ -917,6 +953,11 @@
 
                 NSURL *url = [[NSURL alloc] initFileURLWithPath:tableData[playingSong][@"Path"]];
                 audioPlayer = [[AVAudioPlayer alloc] initWithContentsOfURL:url error:nil];
+                if (audioPlayer == nil)
+                {
+                    NSBeep();
+                    return;
+                }
                 [audioPlayer setDelegate:self];
                 [self setAudioPlayer:audioPlayer];
                 
@@ -955,7 +996,7 @@
     if (audioPlayer != nil)
     {
         [audioPlayer stop];
-        audioPlayer = nil;
+        [self setAudioPlayer:nil];
         
         [[NSOperationQueue mainQueue] addOperationWithBlock:^
         {
@@ -979,6 +1020,12 @@
     AVAudioPlayer *audioPlayer = [self audioPlayer];
     if (audioPlayer != nil)
     {
+        if (playingSong > 0 && ![[NSFileManager defaultManager] fileExistsAtPath:tableData[playingSong - 1][@"Path"]])
+        {
+            NSBeep();
+            return;
+        }
+
         //Only fire if the player is already playing
         if ([playButton isPlaying])
         {
@@ -1029,6 +1076,12 @@
     AVAudioPlayer *audioPlayer = [self audioPlayer];
     if (audioPlayer != nil)
     {
+        if (playingSong + 1 < [tableData count] && ![[NSFileManager defaultManager] fileExistsAtPath:tableData[playingSong + 1][@"Path"]])
+        {
+            NSBeep();
+            return;
+        }
+
         //Only fire if the player is already playing
         if ([playButton isPlaying])
         {
@@ -1069,7 +1122,7 @@
 //When the movie has stopped there will be a notification, we go to the next song if there is any
 - (void)audioPlayerDidFinishPlaying:(AVAudioPlayer *)player successfully:(BOOL)flag
 {
-    if (playingSong + 1 < [tableData count])
+    if (playingSong + 1 < [tableData count] && [[NSFileManager defaultManager] fileExistsAtPath:tableData[playingSong + 1][@"Path"]])
     {
         AVAudioPlayer *audioPlayer = [self audioPlayer];
         //Stop previous movie
@@ -1433,7 +1486,13 @@
     NSMutableArray *tracks = [[NSMutableArray alloc] init];
     for (NSDictionary *dictionary in audioTableData)
     {
-        [tracks addObject:trackDictionary[dictionary[@"TrackID"]]];
+        DRTrack *track = trackDictionary[dictionary[@"TrackID"]];
+        if (track == nil)
+        {
+            // Keep inspector indexes aligned for unavailable tracks in older projects.
+            track = [[KWTrackProducer alloc] getAudioTrackWithProperties:@{}];
+        }
+        [tracks addObject:track];
     }
 
     return tracks;

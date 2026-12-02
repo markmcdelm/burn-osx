@@ -578,6 +578,24 @@
     return nil;
 }
 
+- (NSString *)missingSourceFilesMessage
+{
+    NSMutableOrderedSet<NSString *> *missingPaths = [NSMutableOrderedSet orderedSet];
+    NSFileManager *fileManager = [NSFileManager defaultManager];
+    for (NSDictionary *row in tableData)
+    {
+        NSString *path = row[@"Path"];
+        if (![fileManager fileExistsAtPath:path])
+            [missingPaths addObject:path];
+    }
+
+    if ([missingPaths count] == 0)
+        return nil;
+
+    NSString *summary = [NSString stringWithFormat:NSLocalizedString(@"Some files specified in the %@ file are missing.", nil), @"burn"];
+    return [NSString stringWithFormat:@"%@\n\n%@", summary, [[missingPaths array] componentsJoinedByString:@"\n"]];
+}
+
 //////////////////
 // Save actions //
 //////////////////
@@ -602,30 +620,29 @@
     NSArray *savedArray = [savedDictionary objectForKey:@"Files"];
     
     [self tableViewPopup:self];
-    NSMutableDictionary *rowData = [NSMutableDictionary dictionary];
-
     [tableData removeAllObjects];
 
-	for (NSDictionary *currentDictionary in savedArray)
-	{
-		NSString *path = [currentDictionary objectForKey:@"Path"];
-		
-		if ([[NSFileManager defaultManager] fileExistsAtPath:path])
-		{
-			[rowData addEntriesFromDictionary:currentDictionary];
-			[rowData setObject:[[NSWorkspace sharedWorkspace] iconForFile:path] forKey:@"Icon"];
-			[tableData addObject:[rowData mutableCopy]];
-			[rowData removeAllObjects];
-		}
-	}
-	    
+    for (NSDictionary *savedRow in savedArray)
+    {
+        NSString *sourcePath = savedRow[@"Path"];
+        if (![sourcePath isKindOfClass:[NSString class]] || [sourcePath length] == 0)
+            continue;
+
+        NSMutableDictionary *row = [savedRow mutableCopy];
+        row[@"Icon"] = [[NSWorkspace sharedWorkspace] iconForFile:sourcePath];
+        [tableData addObject:row];
+    }
+
+    [self sortIfNeeded];
     [tableView reloadData];
     
     [self setTotal];
 
     [nameTextField setStringValue:[savedDictionary objectForKey:@"Name"]];
     
-    [self sortIfNeeded];
+    NSString *missingFiles = [self missingSourceFilesMessage];
+    if (missingFiles != nil)
+        [KWCommonMethods standardAlertWithMessageText:NSLocalizedString(@"Missing files", nil) withInformationText:missingFiles withParentWindow:mainWindow];
 }
 
 //Save .burn document
