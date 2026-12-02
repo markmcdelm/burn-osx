@@ -13,7 +13,7 @@
 #import "KWTrackProducer.h"
 #import <AVFoundation/AVFoundation.h>
 
-@interface KWAudioController() <AVAudioPlayerDelegate>
+@interface KWAudioController() <AVAudioPlayerDelegate, NSMenuItemValidation>
 
 @property (nonatomic, strong) AVAudioPlayer *audioPlayer;
 
@@ -368,6 +368,44 @@
 - (IBAction)toggleFilenameTrackTitles:(id)sender
 {
     useFilenameTrackTitles = !useFilenameTrackTitles;
+}
+
+- (BOOL)validateMenuItem:(NSMenuItem *)menuItem
+{
+    if ([menuItem action] == @selector(exportTracklist:))
+        return selectedTypeIndex == 0 && [audioTableData count] > 0;
+
+    return YES;
+}
+
+- (IBAction)exportTracklist:(id)sender
+{
+    NSUInteger trackCount = [audioTableData count];
+    if (selectedTypeIndex != 0 || trackCount == 0)
+        return;
+
+    NSArray *trackText = [[self cdTextForOutput] trackDictionaries];
+    NSMutableString *tracklist = [NSMutableString string];
+    // CD-Text entry zero is the disc title.
+    for (NSUInteger trackNumber = 1; trackNumber <= trackCount; trackNumber++)
+    {
+        NSString *title = trackNumber < [trackText count] ? trackText[trackNumber][DRCDTextTitleKey] : nil;
+        NSString *line = [[title componentsSeparatedByCharactersInSet:[NSCharacterSet newlineCharacterSet]] componentsJoinedByString:@" "];
+        [tracklist appendFormat:@"%lu. %@\n", (unsigned long)trackNumber, line ?: @""];
+    }
+
+    NSSavePanel *sheet = [NSSavePanel savePanel];
+    [sheet setAllowedFileTypes:@[@"txt"]];
+    [sheet setNameFieldStringValue:NSLocalizedString(@"Tracklist.txt", nil)];
+    [sheet beginSheetModalForWindow:mainWindow completionHandler:^(NSModalResponse result)
+    {
+        if (result != NSModalResponseOK)
+            return;
+
+        NSError *error = nil;
+        if (![tracklist writeToURL:[sheet URL] atomically:YES encoding:NSUTF8StringEncoding error:&error])
+            [NSApp presentError:error];
+    }];
 }
 
 - (BOOL)shouldIncludeCDText

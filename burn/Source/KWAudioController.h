@@ -59,6 +59,7 @@
 - (IBAction)moveTracksUp:(id)sender;
 - (IBAction)moveTracksDown:(id)sender;
 - (IBAction)toggleFilenameTrackTitles:(id)sender;
+- (IBAction)exportTracklist:(id)sender;
 
 //Disc creation actions
 //Create a track for burning

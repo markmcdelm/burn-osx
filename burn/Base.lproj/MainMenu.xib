@@ -989,6 +989,12 @@ CA
                                                                 <action selector="toggleFilenameTrackTitles:" target="793" id="fTT-01-Act"/>
                                                             </connections>
                                                         </menuItem>
+                                                        <menuItem isSeparatorItem="YES" id="tLE-01-Sep"/>
+                                                        <menuItem title="Export Tracklist…" id="tLE-01-Itm">
+                                                            <connections>
+                                                                <action selector="exportTracklist:" target="793" id="tLE-01-Act"/>
+                                                            </connections>
+                                                        </menuItem>
                                                     </items>
                                                 </menu>
                                             </popUpButtonCell>
